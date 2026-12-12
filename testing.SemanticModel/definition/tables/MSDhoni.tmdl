@@ -1,0 +1,130 @@
+table MSDhoni
+	lineageTag: e410659c-11fe-4d24-941f-28a6e912ced5
+
+	column Match
+		dataType: int64
+		formatString: 0
+		lineageTag: 46942bba-3878-4ea8-990f-f814aa1d7430
+		summarizeBy: sum
+		sourceColumn: Match
+
+		annotation SummarizationSetBy = Automatic
+
+	column Innings_Count
+		dataType: int64
+		formatString: 0
+		lineageTag: 27313ad3-5e12-41cf-a41c-6b33e0f1f1cb
+		summarizeBy: sum
+		sourceColumn: Innings_Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6f7071fd-ec69-42b7-bbf7-6d5e2fc4c398
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 481e38d6-5ae0-4a49-822a-6b3ae108f1da
+			defaultHierarchy: LocalDateTable_24acd221-115f-4c91-b529-700e9a4fb8b7.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 61c86dcf-13ca-4b93-bf6e-b48a79d205a6
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Innings
+		dataType: int64
+		formatString: 0
+		lineageTag: 115d9240-dae6-4052-96dc-5517f6077e99
+		summarizeBy: sum
+		sourceColumn: Innings
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batting Position'
+		dataType: string
+		lineageTag: 6ea04307-b6c8-418e-972f-f30f55753c22
+		summarizeBy: none
+		sourceColumn: Batting Position
+
+		annotation SummarizationSetBy = Automatic
+
+	column Versus
+		dataType: string
+		lineageTag: 77d94023-3532-457c-b8a9-199555e2ce6d
+		summarizeBy: none
+		sourceColumn: Versus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ground
+		dataType: string
+		lineageTag: e521f73b-a64b-4c7e-8d6e-84ea5ab47719
+		summarizeBy: none
+		sourceColumn: Ground
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dissmissal Type'
+		dataType: string
+		lineageTag: 30045932-200b-453a-9b6f-2881686099a1
+		summarizeBy: none
+		sourceColumn: Dissmissal Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 230f4b35-32e4-482d-bc71-6b8b04b2ab8e
+		summarizeBy: sum
+		sourceColumn: Runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Balls Faced'
+		dataType: int64
+		formatString: 0
+		lineageTag: 156037bf-02ce-4425-9ce1-b9509884e815
+		summarizeBy: sum
+		sourceColumn: Balls Faced
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Strike Rate'
+		dataType: double
+		lineageTag: b360e0e6-4899-4916-9d35-d11fb3889964
+		summarizeBy: sum
+		sourceColumn: Strike Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition MSDhoni = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(Web.Contents("https://dilytics365-my.sharepoint.com/personal/lyenduri_dilytics_com/Documents/MSD_IPL.xlsx"), null, true),
+				    MSDhoni_Sheet = Source{[Item="MSDhoni",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(MSDhoni_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Match", Int64.Type}, {"Innings_Count", Int64.Type}, {"Date", type date}, {"Year", Int64.Type}, {"Innings", Int64.Type}, {"Batting Position", type text}, {"Versus", type text}, {"Ground", type text}, {"Dissmissal Type", type text}, {"Runs", Int64.Type}, {"Balls Faced", Int64.Type}, {"Strike Rate", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
