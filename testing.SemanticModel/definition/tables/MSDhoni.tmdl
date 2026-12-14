@@ -1,6 +1,108 @@
 table MSDhoni
 	lineageTag: e410659c-11fe-4d24-941f-28a6e912ced5
 
+	measure 'Total Runs' = SUM('MSDhoni'[Runs])
+		formatString: #,0
+		displayFolder: 1 Core
+		lineageTag: f660831e-d710-4c40-87b8-d7c03fdaf499
+
+	measure 'Total Balls Faced' = SUM('MSDhoni'[Balls Faced])
+		formatString: #,0
+		displayFolder: 1 Core
+		lineageTag: 92a90859-abf6-4bf3-b5ee-b906702548d2
+
+	measure 'Total Matches' = DISTINCTCOUNT('MSDhoni'[Match])
+		formatString: #,0
+		displayFolder: 1 Core
+		lineageTag: 0e245b29-25d8-4c45-b2e0-9d29d3f0e1a3
+
+	measure 'Total Innings' = CALCULATE(COUNTROWS('MSDhoni'), NOT(ISBLANK('MSDhoni'[Runs])))
+		formatString: #,0
+		displayFolder: 1 Core
+		lineageTag: 5302e936-64a7-4b35-944e-344ad864142b
+
+	measure 'Batting Average' =
+			VAR _Outs = CALCULATE(COUNTROWS('MSDhoni'), 'MSDhoni'[Dissmissal Type] <> "Not Out", NOT(ISBLANK('MSDhoni'[Dissmissal Type])))
+			RETURN DIVIDE([Total Runs], _Outs)
+		formatString: 0.00
+		displayFolder: 2 Averages
+		lineageTag: 92994a00-e656-4b84-aeff-2076b5d06a42
+
+	measure 'Overall Strike Rate' = DIVIDE([Total Runs], [Total Balls Faced]) * 100
+		formatString: 0.00
+		displayFolder: 2 Averages
+		lineageTag: ea0b66fd-ce98-433f-b9a7-588d541c8ac7
+
+	measure 'Avg Runs per Innings' = DIVIDE([Total Runs], [Total Innings])
+		formatString: 0.00
+		displayFolder: 2 Averages
+		lineageTag: 37eb83cb-abd4-450c-bc4c-c76560e5b65a
+
+	measure 'Avg Balls per Innings' = DIVIDE([Total Balls Faced], [Total Innings])
+		formatString: 0.00
+		displayFolder: 2 Averages
+		lineageTag: ccf5a8a4-2dff-4b89-b322-d25f0ec535c3
+
+	measure 'Avg Strike Rate (Row Level)' = AVERAGE('MSDhoni'[Strike Rate])
+		formatString: 0.00
+		displayFolder: 2 Averages
+		lineageTag: 01ad8f82-6daf-418d-8046-38b35b59aa89
+
+	measure 'Runs per Match' = DIVIDE([Total Runs], [Total Matches])
+		formatString: 0.00
+		displayFolder: 2 Averages
+		lineageTag: 2792e905-8927-44a5-b98a-3bb96043f688
+
+	measure 'Highest Score' = MAX('MSDhoni'[Runs])
+		formatString: #,0
+		displayFolder: 3 Milestones
+		lineageTag: d9326367-13a7-467b-a738-81a9d32b4ea3
+
+	measure Fifties = CALCULATE(COUNTROWS('MSDhoni'), 'MSDhoni'[Runs] >= 50, 'MSDhoni'[Runs] < 100)
+		formatString: #,0
+		displayFolder: 3 Milestones
+		lineageTag: 35e07915-75ac-4e2d-a809-65d9e879df46
+
+	measure Hundreds = CALCULATE(COUNTROWS('MSDhoni'), 'MSDhoni'[Runs] >= 100)
+		formatString: #,0
+		displayFolder: 3 Milestones
+		lineageTag: acb17898-32a8-4079-a86d-4c50e69ba38e
+
+	measure Ducks = CALCULATE(COUNTROWS('MSDhoni'), 'MSDhoni'[Runs] = 0, 'MSDhoni'[Dissmissal Type] <> "Not Out")
+		formatString: #,0
+		displayFolder: 3 Milestones
+		lineageTag: 53ec99b4-b1bc-4055-8c7c-af3b18694635
+
+	measure 'Not Outs' = CALCULATE(COUNTROWS('MSDhoni'), 'MSDhoni'[Dissmissal Type] = "Not Out")
+		formatString: #,0
+		displayFolder: 3 Milestones
+		lineageTag: e059fa89-bcdd-47ce-bb83-eb0c8877f143
+
+	measure 'Distinct Opponents' = DISTINCTCOUNT('MSDhoni'[Versus])
+		formatString: #,0
+		displayFolder: 4 Insights
+		lineageTag: 6dbef99a-8b87-4daf-817b-6918183c5e96
+
+	measure 'Distinct Grounds' = DISTINCTCOUNT('MSDhoni'[Ground])
+		formatString: #,0
+		displayFolder: 4 Insights
+		lineageTag: ff612dce-0cd3-4f31-b352-5d666cbb7720
+
+	measure 'Avg Batting Position' = AVERAGE('MSDhoni'[Batting Position])
+		formatString: 0.0
+		displayFolder: 4 Insights
+		lineageTag: 49aae33f-7d49-4f43-928b-986ad96f2fbc
+
+	measure 'Runs Previous Year' = CALCULATE([Total Runs], 'MSDhoni'[Year] = MAX('MSDhoni'[Year]) - 1)
+		formatString: #,0
+		displayFolder: 5 Time
+		lineageTag: 3c45be56-453d-4a3f-8cfe-4c3b7948f908
+
+	measure 'Runs YoY %' = DIVIDE([Total Runs] - [Runs Previous Year], [Runs Previous Year])
+		formatString: 0.0%
+		displayFolder: 5 Time
+		lineageTag: dd0b8fdf-dc82-46cf-8055-cdbcdda9775b
+
 	column Match
 		dataType: int64
 		formatString: 0

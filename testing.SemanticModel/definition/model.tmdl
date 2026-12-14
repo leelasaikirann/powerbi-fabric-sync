@@ -10,7 +10,7 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_QueryOrder = ["MSDhoni"]
 
-annotation PBI_ProTooling = ["DevMode"]
+annotation __TEdtr = 1
 
 ref table MSDhoni
 ref table DateTableTemplate_52154e34-f30d-4f87-9370-18bef7d5806d
