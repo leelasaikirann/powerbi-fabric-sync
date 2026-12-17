@@ -12,6 +12,8 @@ annotation PBI_QueryOrder = ["MSDhoni"]
 
 annotation __TEdtr = 1
 
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table MSDhoni
 ref table DateTableTemplate_52154e34-f30d-4f87-9370-18bef7d5806d
 ref table LocalDateTable_24acd221-115f-4c91-b529-700e9a4fb8b7
