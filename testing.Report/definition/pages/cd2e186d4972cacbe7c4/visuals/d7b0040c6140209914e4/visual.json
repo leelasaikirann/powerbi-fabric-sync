@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "d7b0040c6140209914e4",
+  "position": {
+    "x": 10.078740157480315,
+    "y": 122.6246719160105,
+    "z": 0,
+    "height": 236.85039370078738,
+    "width": 1269.9212598425197,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MSDhoni"
+                    }
+                  },
+                  "Property": "Total Balls Faced"
+                }
+              },
+              "queryRef": "MSDhoni.Total Balls Faced",
+              "nativeQueryRef": "Total Balls Faced"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MSDhoni"
+                    }
+                  },
+                  "Property": "Total Innings"
+                }
+              },
+              "queryRef": "MSDhoni.Total Innings",
+              "nativeQueryRef": "Total Innings"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MSDhoni"
+                    }
+                  },
+                  "Property": "Total Matches"
+                }
+              },
+              "queryRef": "MSDhoni.Total Matches",
+              "nativeQueryRef": "Total Matches"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MSDhoni"
+                    }
+                  },
+                  "Property": "Total Runs"
+                }
+              },
+              "queryRef": "MSDhoni.Total Runs",
+              "nativeQueryRef": "Total Runs"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "MSDhoni"
+                  }
+                },
+                "Property": "Total Balls Faced"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e14226eb3740cb0a1024",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MSDhoni"
+              }
+            },
+            "Property": "Total Balls Faced"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "38930c12b2305ad78cb7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MSDhoni"
+              }
+            },
+            "Property": "Total Innings"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d4d32ebacdeb16029e24",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MSDhoni"
+              }
+            },
+            "Property": "Total Matches"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b8d106ffb80272c5bd7c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MSDhoni"
+              }
+            },
+            "Property": "Total Runs"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
