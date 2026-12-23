@@ -1,0 +1,649 @@
+table Product
+	lineageTag: c8e741d1-ee96-438b-920d-4e7162e8fc37
+
+	column DW_PRODUCT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8f1540b8-b3e3-435b-b066-6e3ca3c4f645
+		summarizeBy: none
+		sourceColumn: DW_PRODUCT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEGRATION_ID
+		dataType: string
+		isHidden
+		lineageTag: 4734e6c4-7c0a-4615-8b55-f4212137bef5
+		summarizeBy: none
+		sourceColumn: INTEGRATION_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Domain Name'
+		dataType: string
+		isHidden
+		lineageTag: aaccb1f3-c8cb-44b3-8aaa-2e53a4b03fba
+		summarizeBy: none
+		sourceColumn: Domain Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: 1009f468-74a7-4311-8f71-5908a76163bd
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 2698c5bc-5346-413a-a8e1-b17bde826cde
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 02229882-38b4-4f03-a09b-a224df913ccf
+			defaultHierarchy: LocalDateTable_6ed1966d-fac4-43c4-aff8-f9baf2d514b0.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: bdc30854-5171-4c21-9c81-114289f59468
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: b844a236-fe0a-405a-851b-d98c7c073cf3
+			defaultHierarchy: LocalDateTable_b777f8c2-51e0-46c9-8d25-ac9c4bef25b6.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Product SKU'
+		dataType: string
+		lineageTag: abebd895-9ff4-4a6f-bcd5-a16efb3ea0df
+		summarizeBy: none
+		sourceColumn: Product SKU
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Description'
+		dataType: string
+		lineageTag: ac49a890-05e5-488f-bb0a-42e2818f47e2
+		summarizeBy: none
+		sourceColumn: Product Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Primary UOM'
+		dataType: string
+		lineageTag: bdd1063c-e6cf-472a-84d9-13aed844b736
+		summarizeBy: none
+		sourceColumn: Product Primary UOM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Item Category Group'
+		dataType: string
+		lineageTag: 30e12cff-e689-4658-aef0-5c42cf7d9359
+		summarizeBy: none
+		sourceColumn: Product Item Category Group
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Item Category Description'
+		dataType: string
+		lineageTag: bc12960b-bf60-4005-8bdb-6f1ddc7fade4
+		summarizeBy: none
+		sourceColumn: Product Item Category Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Division'
+		dataType: string
+		lineageTag: 692472e2-6770-4a2c-8fe3-8f5af135c435
+		summarizeBy: none
+		sourceColumn: Product Division
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Division Description'
+		dataType: string
+		lineageTag: c85477ce-9abc-4e26-bab1-547f63b691f3
+		summarizeBy: none
+		sourceColumn: Product Division Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Material Group'
+		dataType: string
+		lineageTag: 7dd553e7-56ec-4db2-bff0-893ee13c89ec
+		summarizeBy: none
+		sourceColumn: Product Material Group
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Material Group Description'
+		dataType: string
+		lineageTag: d63eef4c-f120-4038-a5f9-7be79059c86b
+		summarizeBy: none
+		sourceColumn: Product Material Group Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Ext Product SKU'
+		dataType: string
+		lineageTag: 47a90e4b-4611-40fe-a6be-7ca3a9e75748
+		summarizeBy: none
+		sourceColumn: Product Ext Product SKU
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Catalog Number'
+		dataType: string
+		lineageTag: 96ab8ff8-80b8-42d4-8849-c5d081ea3e95
+		summarizeBy: none
+		sourceColumn: Product Catalog Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Material Type'
+		dataType: string
+		lineageTag: aa952a1f-2c77-4147-8b74-1d3eef5a28ea
+		summarizeBy: none
+		sourceColumn: Material Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Material Type Description'
+		dataType: string
+		lineageTag: 1f077ee9-3f69-4ff4-b6e4-395eb88b0722
+		summarizeBy: none
+		sourceColumn: Material Type Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Global Item Code'
+		dataType: string
+		lineageTag: 6bc50b1e-83f8-4b99-8ebb-b4d943e9e785
+		summarizeBy: none
+		sourceColumn: Product Global Item Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Purchasing Group'
+		dataType: string
+		lineageTag: d2f67ece-a265-4dc3-9a32-8fe392ed84cb
+		summarizeBy: none
+		sourceColumn: Product Purchasing Group
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Purchasing Group Name'
+		dataType: string
+		lineageTag: 8a39a21c-5cf3-428f-8619-aeddabf7f078
+		summarizeBy: none
+		sourceColumn: Product Purchasing Group Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Header Material Status'
+		dataType: string
+		lineageTag: 9721fc20-7e6c-47ca-9fe6-055f59c192ba
+		summarizeBy: none
+		sourceColumn: Product Header Material Status
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Header Material Status Description'
+		dataType: string
+		lineageTag: 80d2f898-34ea-4bfe-a70e-8841c99c068c
+		summarizeBy: none
+		sourceColumn: Product Header Material Status Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Valuation Type'
+		dataType: string
+		lineageTag: 06648ed2-379b-49a3-819e-b36e99983590
+		summarizeBy: none
+		sourceColumn: Product Valuation Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Valuation Area'
+		dataType: string
+		lineageTag: f238a17c-6fc7-43d5-9198-8e2fd2ae61c0
+		summarizeBy: none
+		sourceColumn: Product Valuation Area
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Barcode'
+		dataType: string
+		lineageTag: 011f18f5-5bad-4376-8e95-3af5bcab6d3b
+		summarizeBy: none
+		sourceColumn: Product Barcode
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Purchasing UOM'
+		dataType: string
+		lineageTag: cc2a90c3-ded9-46f7-9577-142f7df8ceca
+		summarizeBy: none
+		sourceColumn: Product Purchasing UOM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Primary UOM Count'
+		dataType: double
+		lineageTag: 4551e2db-808b-455b-bfd4-af7b9e1b4c20
+		summarizeBy: sum
+		sourceColumn: Product Primary UOM Count
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Product Unit Cost'
+		dataType: double
+		lineageTag: fc10f7e1-30fa-4977-b1ba-ba6c9814ea33
+		summarizeBy: sum
+		sourceColumn: Product Unit Cost
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Product S&OP Level 1'
+		dataType: string
+		lineageTag: 63682324-f833-40ad-b445-da3a1613c21a
+		summarizeBy: none
+		sourceColumn: Product S&OP Level 1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product S&OP Level 2'
+		dataType: string
+		lineageTag: 64a08107-23b0-4bed-b971-e0597c137a01
+		summarizeBy: none
+		sourceColumn: Product S&OP Level 2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOURCE_SYSTEM_NAME
+		dataType: string
+		isHidden
+		lineageTag: 3e801bc2-fdd4-4760-82c8-0203a2821ae1
+		summarizeBy: none
+		sourceColumn: SOURCE_SYSTEM_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 1 Category Code'
+		dataType: string
+		lineageTag: 0d9e21fb-d7a2-4911-9230-460477e13789
+		summarizeBy: none
+		sourceColumn: Prod Level 1 Category Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 1 Category Description'
+		dataType: string
+		lineageTag: 45575b3e-32f9-45a8-8d71-0123fd0e1156
+		summarizeBy: none
+		sourceColumn: Prod Level 1 Category Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 2 Class Code'
+		dataType: string
+		lineageTag: f0e69d5a-10ed-4607-b424-8312772203ab
+		summarizeBy: none
+		sourceColumn: Prod Level 2 Class Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 2 Class Description'
+		dataType: string
+		lineageTag: 3bc7c11f-26e8-4006-a8ed-583cc5346386
+		summarizeBy: none
+		sourceColumn: Prod Level 2 Class Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 3 Group Code'
+		dataType: string
+		lineageTag: 01b9d2bd-b2ba-48a9-922b-f95459ac0556
+		summarizeBy: none
+		sourceColumn: Prod Level 3 Group Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 3 Group Description'
+		dataType: string
+		lineageTag: 5cab0416-5675-40af-827e-02f9a7150dfa
+		summarizeBy: none
+		sourceColumn: Prod Level 3 Group Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 4 Type Code'
+		dataType: string
+		lineageTag: 22a88da8-bf3a-4b19-94a0-468c5c916e7e
+		summarizeBy: none
+		sourceColumn: Prod Level 4 Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 4 Type Description'
+		dataType: string
+		lineageTag: 16c3909c-6dd4-4985-bbf5-d90c5c5a6245
+		summarizeBy: none
+		sourceColumn: Prod Level 4 Type Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 5 Family Code'
+		dataType: string
+		lineageTag: ce22f6d5-ab07-446c-96c8-c6078fde2a40
+		summarizeBy: none
+		sourceColumn: Prod Level 5 Family Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prod Level 5 Family Description'
+		dataType: string
+		lineageTag: d6e77720-af45-48e7-a52e-44dfce11482c
+		summarizeBy: none
+		sourceColumn: Prod Level 5 Family Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Turns Status' =
+			
+			VAR CurrentProduct =
+			    'PRODUCT'[DW_PRODUCT_KEY]
+			
+			VAR SoldUnits =
+			    CALCULATE(
+			        SUM('02 Sales Invoice'[Invoiced Qty( Base UOM)]),
+			        '02 Sales Invoice'[Sales Order Type Code] IN {"ZOR", "ZSMP"},
+			        DATESINPERIOD(
+			            'Date - Global'[Global Date],
+			            TODAY(),
+			            -12,
+			            MONTH
+			        ),
+			        TREATAS(
+			            {CurrentProduct},
+			            '02 Sales Invoice'[DW_PRODUCT_KEY]
+			        )
+			    )
+			
+			VAR StockUnits =
+			    CALCULATE(
+			        SUM('04 Inventory Balance'[Quantity On Hand]),
+			        '04 Inventory Balance'[Special Stock Indicator] = "T"
+			            || '04 Inventory Balance'[CUSTOMER TYPE CODE] = "REP",
+			        TREATAS(
+			            {CurrentProduct},
+			            '04 Inventory Balance'[DW_PRODUCT_KEY]
+			        )
+			    )
+			
+			VAR Turns =
+			    DIVIDE(SoldUnits, StockUnits, 0)
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Turns >= 4, "Fast-moving",
+			        Turns >= 3, "OK",
+			        "Slow-moving: review"
+			    )
+		lineageTag: ec3669d3-c122-467a-991e-9216562f9cbc
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Trunk Turns Status' =
+			
+			VAR CurrentProduct =
+			    'PRODUCT'[DW_PRODUCT_KEY]
+			
+			VAR SoldUnits =
+			    CALCULATE(
+			        SUM('02 Sales Invoice'[Invoiced Qty( Base UOM)]),
+			        '02 Sales Invoice'[Sales Order Type Code] IN {"ZOR", "ZSMP"},
+			        DATESINPERIOD(
+			            'Date - Global'[Global Date],
+			            TODAY(),
+			            -12,
+			            MONTH
+			        ),
+			        TREATAS(
+			            {CurrentProduct},
+			            '02 Sales Invoice'[DW_PRODUCT_KEY]
+			        )
+			    )
+			
+			VAR StockUnits =
+			    CALCULATE(
+			        SUM('04 Inventory Balance'[Quantity On Hand]),
+			        '04 Inventory Balance'[Special Stock Indicator] = "T"
+			            || '04 Inventory Balance'[CUSTOMER TYPE CODE] = "REP",
+			        TREATAS(
+			            {CurrentProduct},
+			            '04 Inventory Balance'[DW_PRODUCT_KEY]
+			        )
+			    )
+			
+			VAR Turns =
+			    DIVIDE(SoldUnits, StockUnits, 0)
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        Turns >= 4, "Fast-moving",
+			        Turns >= 3, "OK",
+			        "Slow-moving: review"
+			    )
+		lineageTag: ff979cc3-1ce2-4473-966a-c9a58ff525fe
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Product Hierarchy'
+		lineageTag: 46850a79-31bf-452e-b5ab-0f1d506b1e91
+
+		level 'Prod Level 1 Category Description'
+			lineageTag: 06a525bf-848e-4be5-9740-8108dafb3b8e
+			column: 'Prod Level 1 Category Description'
+
+		level 'Prod Level 2 Class Description'
+			lineageTag: 22b087fa-0575-4d12-96b2-5cabbb55256b
+			column: 'Prod Level 2 Class Description'
+
+		level 'Prod Level 3 Group Description'
+			lineageTag: 3fb696d6-fe6e-4ee6-b291-1794e0a3781f
+			column: 'Prod Level 3 Group Description'
+
+		level 'Prod Level 4 Type Description'
+			lineageTag: 6e27330d-1326-4002-a467-07954f988c70
+			column: 'Prod Level 4 Type Description'
+
+		level 'Prod Level 5 Family Description'
+			lineageTag: 86bd88e2-cde0-4b61-958c-8422ec9e3319
+			column: 'Prod Level 5 Family Description'
+
+	partition Product = m
+		mode: import
+		source = ```
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name = "DWH"]}[Data],
+				    dbo_D_PRODUCT = DWH{[Schema = "dbo", Item = "D_PRODUCT"]}[Data],
+				
+				    #"Renamed Columns" = Table.RenameColumns(dbo_D_PRODUCT, {
+				        {"PRODUCT_DESC", "Product Description"}, 
+				        {"BATCH_NUMBER", "Product Batch Number"}, 
+				        {"CATALOG_NUM", "Product Catalog Number"},
+				        {"EXT_PRODUCT_SKU", "Product Ext Product SKU"}, 
+				        {"BARCODE", "Product Barcode"},
+				        {"MV_NA_COMPGROUP", "Product MV NA Company Group"},
+				        {"MV_NA_COMPGROUP_CATEGORY", "Product MV NA Company Group Category"},
+				        {"PRIMARY_UOM_COUNT", "Product Primary UOM Count"},
+				        {"GL_CATEGORY", "Product GL Category"}, 
+				        {"GL_CATEGORY_DESC", "Product GL Category Description"}, 
+				        {"GLOBAL_ITEM_CODE", "Product Global Item Code"}, 
+				        {"HEADER_MATERIAL_STATUS", "Product Header Material Status"}, 
+				        {"HEADER_MATERIAL_STATUS_DESC", "Product Header Material Status Description"}, 
+				        {"ITEM_CATEGORY_DESC", "Product Item Category Description"}, 
+				        {"ITEM_CATEGORY_GROUP", "Product Item Category Group"}, 
+				        {"MATERIAL_GROUP", "Product Material Group"}, 
+				        {"MATERIAL_GROUP_DESC", "Product Material Group Description"},
+				        {"PRIMARY_UOM", "Product Primary UOM"}, 
+				        {"PURCHASING_GROUP", "Product Purchasing Group"}, 
+				        {"PURCHASING_GROUP_NAME", "Product Purchasing Group Name"},
+				        {"SERIAL_NO_PROFILE", "Product Serial No Profile"}, 
+				        {"TMAT_BUSINESS_UNIT", "Business Unit Code"},
+				        {"TMAT_BUSINESS_UNIT_DESC", "Business Unit Description"}, 
+				        {"TMAT_CLASS_GPC_CODE", "Class GPC Code"}, 
+				        {"TMAT_CLASS_GPC_CODE_DESC", "Class GPC Code Description"}, 
+				        {"TMAT_HIERARCHY", "Product TMAT Hierarchy"},
+				        {"TMAT_REGIONAL_GLOBAL_GROUP", "Regional Global Group"}, 
+				        {"TMAT_REGIONAL_GLOBAL_GROUP_DESC", "Regional Global Group Description"}, 
+				        {"TMAT_SEGMENT_PROFIT_CENTER", "Segment Profit Center Code"},
+				        {"TMAT_SEGMENT_PROFIT_CENTER_DESC", "Segment Profit Center Description"},
+				        {"TMAT_TC_GROUP", "TC Group Code"},
+				        {"TMAT_TC_GROUP_DESC", "TC Group Description"}, 
+				        {"HIERARCHY", "Prod Hierarchy"},
+				        {"PROD_CATEGORY", "Prod Level 1 Category Code"}, 
+				        {"PROD_CATEGORY_DESC", "Prod Level 1 Category Description"}, 
+				        {"PROD_CLASS", "Prod Level 2 Class Code"}, 
+				        {"PROD_CLASS_DESC", "Prod Level 2 Class Description"}, 
+				        {"PROD_FAMILY", "Prod Level 5 Family Code"}, 
+				        {"PROD_FAMILY_DESC", "Prod Level 5 Family Description"}, 
+				        {"PROD_GROUP", "Prod Level 3 Group Code"}, 
+				        {"PROD_GROUP_DESC", "Prod Level 3 Group Description"}, 
+				        {"PROD_MARKETING_1_CODE", "Marketing 1 Code"},
+				        {"PROD_MARKETING_1_DESC", "Marketing 1 Description"}, 
+				        {"PROD_MARKETING_2_CODE", "Marketing 2 Code"}, 
+				        {"PROD_MARKETING_2_DESC", "Marketing 2 Description"}, 
+				        {"PROD_TYPE", "Prod Level 4 Type Code"}, 
+				        {"PROD_TYPE_DESC", "Prod Level 4 Type Description"},
+				        {"VALUATION_AREA", "Product Valuation Area"}, 
+				        {"VALUATION_TYPE", "Product Valuation Type"},
+				        {"PRODUCT_DIVISION", "Product Division"}, 
+				        {"PRODUCT_DIVISION_DESC", "Product Division Description"}, 
+				        {"PRODUCT_SKU", "Product SKU"},
+				        {"PURCHASING_UOM", "Product Purchasing UOM"},
+				        {"SNOP_LEVEL_1", "Product S&OP Level 1"},
+				        {"SNOP_LEVEL_2", "Product S&OP Level 2"},
+				        {"UNIT_COST", "Product Unit Cost"},
+				        {"BATCH_NUM", "Product Batch Number"}
+				    }, MissingField.Ignore),
+				
+				    #"Renamed Columns1" = Table.RenameColumns(
+				        #"Renamed Columns",
+				        {
+				            {"ABC_INDICATOR", "Abc Indicator"},
+				            {"MRP_CONTROLLER_CODE", "MRP Controller Code"},
+				            {"MRP_CONTROLLER_CODE_DESC", "MRP Controller Code Description"},
+				            {"SAFETY_TARGET", "Safety Target"},
+				            {"Product GL Category", "Material Type"},
+				            {"Product GL Category Description", "Material Type Description"}
+				        },
+				        MissingField.Ignore
+				    ),
+				    #"Renamed Columns2" = Table.RenameColumns(#"Renamed Columns1",{{"DOMAIN_NAME", "Domain Name"}})
+				in
+				    #"Renamed Columns2"
+				```
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,627 @@
+table Batch
+	lineageTag: 0c8c47dc-b5d7-45ec-954c-b5656839f872
+
+	column DW_BATCH_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5963ecbb-3d35-470e-abd3-3c10f0f8db83
+		summarizeBy: none
+		sourceColumn: DW_BATCH_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Domain
+		dataType: string
+		isHidden
+		lineageTag: 1f2d876f-3925-49d4-ad93-53c9f8fa97e0
+		summarizeBy: none
+		sourceColumn: Domain
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column integration_id
+		dataType: string
+		isHidden
+		lineageTag: 1039c609-fcda-40ed-967c-200804533cc6
+		summarizeBy: none
+		sourceColumn: integration_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOURCE_SYSTEM_NAME
+		dataType: string
+		isHidden
+		lineageTag: 3458fdbb-9960-4a1e-a149-b1b5a82012b8
+		summarizeBy: none
+		sourceColumn: SOURCE_SYSTEM_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6c4102df-a034-4386-86ec-c1b8a660a148
+		summarizeBy: count
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 3da630be-4551-47a3-85fa-a0c96138654c
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: abfd6a43-3251-4ac2-ac3f-a9d9f8336b96
+			defaultHierarchy: LocalDateTable_1ffef876-cefc-4679-b112-3caa94e472ba.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: b79b16f1-3535-4f67-85e3-519cb07f09bb
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: a13e6e20-3f6c-463f-8f87-5838c877d9b9
+			defaultHierarchy: LocalDateTable_90a27460-3460-4eb7-b3a1-6334e1b500f4.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: e6704952-fd9a-4a83-97cc-7b7fdddacf43
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Material Number'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 6b0045b6-4a8e-4b74-a48c-309a00a721c4
+		summarizeBy: none
+		sourceColumn: Batch Material Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Number'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 9b79fc51-f19f-4d81-8781-c311bea44704
+		summarizeBy: none
+		sourceColumn: Batch Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Plant ID'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 49d1f733-1ba3-4365-a5b7-2633a919387c
+		summarizeBy: none
+		sourceColumn: Batch Plant ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch GR Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Batch Details
+		lineageTag: f350343e-f357-4f35-a8ba-082530605e8f
+		summarizeBy: none
+		sourceColumn: Batch GR Date
+
+		variation Variation
+			isDefault
+			relationship: 4633cd95-d959-4564-a18f-a648030e0fd0
+			defaultHierarchy: LocalDateTable_fae419d8-d4ab-46ba-9204-9103f4eaec45.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Batch Days To Expiry'
+		dataType: int64
+		formatString: 0
+		displayFolder: Batch Details
+		lineageTag: ec9b1f93-4e33-4c9c-9a4a-00d64120c239
+		summarizeBy: sum
+		sourceColumn: Batch Days To Expiry
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Remaining Shelf Life Percent'
+		dataType: double
+		displayFolder: Batch Details
+		lineageTag: 8ebcaeb8-9ed6-4d70-bb3d-35b3043ee7cc
+		summarizeBy: sum
+		sourceColumn: Batch Remaining Shelf Life Percent
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Batch Is Expired'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 32410f47-f314-4f03-924d-fa6f76b21c11
+		summarizeBy: none
+		sourceColumn: Batch Is Expired
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Is Short Shelf Life'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: c456dc47-d130-41aa-be30-405ec69a91d8
+		summarizeBy: none
+		sourceColumn: Batch Is Short Shelf Life
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Revision'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 61ce4b3a-69f2-40d8-97e8-74f13cae150e
+		summarizeBy: none
+		sourceColumn: Batch Revision
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Country of Origin'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 6ac0964e-5c8a-499f-b3b1-4e3444472489
+		summarizeBy: none
+		sourceColumn: Batch Country of Origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Part ID'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: bdcd0b1b-afac-434f-a8e8-4a551230ae38
+		summarizeBy: none
+		sourceColumn: Batch Part ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Lot Z'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 9399ca0b-8eb0-44b7-9a0e-38b099b0e01d
+		summarizeBy: none
+		sourceColumn: Batch Lot Z
+
+		annotation SummarizationSetBy = Automatic
+
+	column Lot
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: ca6bbade-23f9-4373-ad25-5634757d012d
+		summarizeBy: none
+		sourceColumn: Lot
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Restricted Status'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: f1c7e03e-ef1a-46a1-94d8-294b1e736ed1
+		summarizeBy: none
+		sourceColumn: Batch Restricted Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Active Status'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 1aa8fcf6-7b10-41f8-b9b7-b3b69f599e53
+		summarizeBy: none
+		sourceColumn: Batch Active Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Status'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: abddb802-cd5b-492a-b70c-a160b5554c8e
+		summarizeBy: none
+		sourceColumn: Batch Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Has Restricted Use'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 306ee540-a2a4-428e-a62f-fa877bade3ec
+		summarizeBy: none
+		sourceColumn: Batch Has Restricted Use
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Receipt Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Batch Details
+		lineageTag: 022c26ec-a394-4d5f-8fa4-f38e95343ba4
+		summarizeBy: none
+		sourceColumn: Batch Receipt Date
+
+		variation Variation
+			isDefault
+			relationship: b599b07f-86b5-465f-ae6f-7f3b08d01b35
+			defaultHierarchy: LocalDateTable_8eb863e1-22a9-4b4d-8240-e642a3c25d0e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Batch Expire Date'
+		dataType: dateTime
+		formatString: Short Date
+		displayFolder: Batch Details
+		lineageTag: 5ab42b51-d1fa-45f1-8f4c-912a64bece65
+		summarizeBy: none
+		sourceColumn: Batch Expire Date
+
+		variation Variation
+			isDefault
+			relationship: 94249f32-ee36-4e26-aede-018f92644fe0
+			defaultHierarchy: LocalDateTable_c48420cc-2a97-4a46-a61e-d51543393fee.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Batch Inspection Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Batch Details
+		lineageTag: df0758f4-8886-48a9-b1fd-59ed280e58c6
+		summarizeBy: none
+		sourceColumn: Batch Inspection Date
+
+		variation Variation
+			isDefault
+			relationship: c01e8b32-d867-4873-a149-a2298b248c85
+			defaultHierarchy: LocalDateTable_416457db-3045-4e18-8548-c96ffb288ebc.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Batch Inspection Result'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 04500bcb-d8c8-4011-80ba-ce049e434916
+		summarizeBy: none
+		sourceColumn: Batch Inspection Result
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Vendor Number'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 3ea5aa3d-98fd-41aa-9f9c-0bf56ffa2776
+		summarizeBy: none
+		sourceColumn: Batch Vendor Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Supplier Lot Number'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: eb9d8ffd-f302-4560-a800-69caf4e293d8
+		summarizeBy: none
+		sourceColumn: Batch Supplier Lot Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Supplier Number'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: f68ba51d-02b9-4bf0-8c70-4048c43087d3
+		summarizeBy: none
+		sourceColumn: Batch Supplier Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Sterilization Lot'
+		dataType: string
+		displayFolder: Batch Details
+		lineageTag: 684994b0-ff93-4a63-aa11-affd84b99845
+		summarizeBy: none
+		sourceColumn: Batch Sterilization Lot
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Manufacture Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Batch Details
+		lineageTag: b9336bec-5632-411a-88c4-4419a8b4da86
+		summarizeBy: none
+		sourceColumn: Batch Manufacture Date
+
+		variation Variation
+			isDefault
+			relationship: 51165380-fc9b-4cb4-b9d4-866e931f1cea
+			defaultHierarchy: LocalDateTable_d5535a5e-985b-4bf7-9aaf-f5e0bb1323a4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Days to Expiry' =
+			
+			VAR ExpiryDate =
+			    'Batch'[Batch Expire Date]
+			RETURN
+			    IF (
+			        ISBLANK ( ExpiryDate ),
+			        BLANK (),
+			        DATEDIFF ( TODAY (), ExpiryDate, DAY )
+			    )
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: 05a5f4d4-ccd2-4660-b684-059157772ec1
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Shelf Life Expiry Bucket' =
+			
+			VAR DaysToExpiry =
+			    'Batch'[Days to Expiry]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( DaysToExpiry ), "Unknown/No Expiry Date",
+			        DaysToExpiry <= 0, "Expired",
+			        DaysToExpiry <= 30, "0 to 1 Month",
+			        DaysToExpiry <= 91, "1 to 3 Months",
+			        DaysToExpiry <= 183, "3 to 6 Months",
+			        DaysToExpiry <= 365, "6 to 12 Months",
+			        DaysToExpiry <= 548, "12 to 18 Months",
+			        DaysToExpiry <= 731, "18 to 24 Months",
+			        DaysToExpiry <= 1096, "24 to 36 Months",
+			        ">36 Months"
+			    )
+		displayFolder: Batch Expiry
+		lineageTag: 432cb008-e29e-42ed-8388-09579bceb4b3
+		summarizeBy: none
+		sortByColumn: 'Expiry Bucket Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expiry Bucket Sort' =
+			
+			VAR DaysToExpiry =
+			    'Batch'[Days to Expiry]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( DaysToExpiry ), 10,
+			        DaysToExpiry <= 0, 1,
+			        DaysToExpiry <= 30, 2,
+			        DaysToExpiry <= 91, 3,
+			        DaysToExpiry <= 183, 4,
+			        DaysToExpiry <= 365, 5,
+			        DaysToExpiry <= 548, 6,
+			        DaysToExpiry <= 731, 7,
+			        DaysToExpiry <= 1096, 8,
+			        9
+			    )
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: 0add7751-d756-4516-a835-1e5ff2fce19f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expire Year-Month' =
+			
+			IF (
+			    ISBLANK ( 'Batch'[Batch Expire Date] ),
+			    BLANK (),
+			    FORMAT ( 'Batch'[Batch Expire Date], "YYYY" ) & "-" & FORMAT ( 'Batch'[Batch Expire Date], "MMM" )
+			)
+		displayFolder: Batch Expiry
+		lineageTag: d490673e-caf0-493f-a44f-5d95404315f5
+		summarizeBy: none
+		sortByColumn: 'Expire Year-Month Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expire Year' =
+			
+			YEAR ( 'Batch'[Batch Expire Date] )
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: 02531d6a-67e4-4cc7-840d-eba352d5acbc
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expire Month' =
+			
+			FORMAT ( 'Batch'[Batch Expire Date], "MMM" )
+		displayFolder: Batch Expiry
+		lineageTag: 44a181e6-5d02-4992-8a7c-00131c83f7b7
+		summarizeBy: none
+		sortByColumn: 'Expire Month Number'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expire Month Number' =
+			
+			MONTH ( 'Batch'[Batch Expire Date] )
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: fdb155ad-4c62-4c5d-adfb-48a0a40e4f73
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expire Year-Month Sort' =
+			
+			YEAR ( 'Batch'[Batch Expire Date] ) * 100 + MONTH ( 'Batch'[Batch Expire Date] )
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: 8dd95e92-6212-4c44-9588-f9bef9a364db
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days Till Exp Bucket' =
+			
+			VAR DaysToExpiry = DATEDIFF(TODAY(), 'Batch'[Batch Expire Date], DAY)
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK('Batch'[Batch Expire Date]), "Unknown",
+			    DaysToExpiry <= 0, "Expired",
+			    DaysToExpiry <= 365, "Less than 1y",
+			    DaysToExpiry <= 730, "1-2y",
+			    DaysToExpiry <= 1095, "2-3y",
+			    ">3y"
+			)
+		displayFolder: Batch Expiry
+		lineageTag: 1e641f89-ea63-4b22-9b2e-51bdd473c7bd
+		summarizeBy: none
+		sortByColumn: 'Days Till Exp Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days Till Exp Sort' =
+			
+			VAR DaysToExpiry = DATEDIFF(TODAY(), 'Batch'[Batch Expire Date], DAY)
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    ISBLANK('Batch'[Batch Expire Date]), 99,
+			    DaysToExpiry <= 0, 1,      -- "Expired"
+			    DaysToExpiry <= 365, 2,    -- "Less than 1y"
+			    DaysToExpiry <= 730, 3,    -- "1-2y"
+			    DaysToExpiry <= 1095, 4,   -- "2-3y"
+			    5                          -- ">3y"
+			)
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: 280e2c69-1b04-4fd1-9f9e-3f8e86ec4b7f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expiry Month Key' =
+			VAR Exp = 'Batch'[Batch Expire Date]
+			RETURN IF ( ISBLANK ( Exp ), BLANK (), YEAR ( Exp ) * 100 + MONTH ( Exp ) )
+		dataType: int64
+		formatString: 0
+		displayFolder: Batch Expiry
+		lineageTag: f516252f-0792-4cf2-9144-d00b5366e946
+		summarizeBy: count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Expiry Month Label' =
+			VAR Exp = 'Batch'[Batch Expire Date]
+			RETURN IF ( ISBLANK ( Exp ), BLANK (), FORMAT ( Exp, "MMM yy" ) )
+		dataType: string
+		displayFolder: Batch Expiry
+		lineageTag: 3be11f4c-3326-45a6-be74-33727d82ab2a
+		summarizeBy: none
+		sortByColumn: 'Expiry Month Key'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Batch = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name="DWH"]}[Data],
+				    dbo_D_BATCH = DWH{[Schema="dbo",Item="D_BATCH"]}[Data],
+				    #"Renamed Columns" =
+				        Table.RenameColumns(
+				            dbo_D_BATCH,
+				{
+				                {"BATCH_REVISION", "Batch Revision"},
+				                {"CERTIFICATE_OF_ORIGIN", "Batch Certificate Of Origin"},
+				                {"COUNTRY_OF_ORIGIN", "Batch Country of Origin"},
+				                {"DAYS_TO_EXPIRY", "Batch Days To Expiry"},
+				                {"EXPIRY_DATE", "Batch Expiry Date"},
+				                {"GR_DATE", "Batch GR Date"},
+				                {"IS_EXPIRED", "Batch Is Expired"},
+				                {"IS_SHORT_SHELF_LIFE", "Batch Is Short Shelf Life"},
+				                {"LOT_BATCH", "Batch Number"},
+				                {"LOT_STATUS", "Batch Lot Status"},
+				                {"LOT_STATUS_DESC", "Batch Lot Status Description"},
+				                {"MANUFACTURE_DATE", "Batch Manufacture Date"},
+				                {"MATERIAL_NUMBER", "Batch Material Number"},
+				                {"PLANT_ID", "Batch Plant ID"},
+				                {"REMAINING_SHELF_LIFE_PCT", "Batch Remaining Shelf Life Percent"},
+				                {"VENDOR_BATCH", "Batch Vendor"},
+				                {"BATCH_STATUS", "Batch Status"},
+				                {"HAS_RESTRICTED_USE", "Batch Has Restricted Use"},
+				                {"INSPECTION_DATE", "Batch Inspection Date"},
+				                {"INSPECTION_RESULT", "Batch Inspection Result"},
+				                {"LOT_ACTIVE_STATUS", "Batch Active Status"},
+				                {"LOT_EXPIRE_DATE", "Batch Expire Date"},
+				                {"LOT_RECEIPT_DATE", "Batch Receipt Date"},
+				                {"LOT_RESTRICTED_STATUS", "Batch Restricted Status"},
+				                {"LOT_Z", "Batch Lot Z"},
+				                {"PART_ID", "Batch Part ID"},
+				                {"STERILIZATION_LOT", "Batch Sterilization Lot"},
+				                {"SUPPLIER_LOT_NUMBER", "Batch Supplier Lot Number"},
+				                {"SUPPLIER_NUMBER_BATCH", "Batch Supplier Number"},
+				                {"VENDOR_BATCH_NUMBER", "Batch Vendor Number"},
+				                {"LOT", "Lot"}
+				            },
+				            MissingField.Ignore
+				        )
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

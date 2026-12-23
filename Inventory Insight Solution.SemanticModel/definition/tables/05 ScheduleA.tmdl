@@ -1,0 +1,1179 @@
+table '05 ScheduleA'
+	lineageTag: 1f838899-5bd7-477b-a4ae-d0dd221fa368
+
+	column MARKET_CODE
+		dataType: string
+		isHidden
+		lineageTag: d802a85c-bb9e-4e7c-8c6f-70ac5ecb4ec0
+		summarizeBy: none
+		sourceColumn: MARKET_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column MARKET
+		dataType: string
+		isHidden
+		lineageTag: 855173bd-8b75-46dc-87c7-c38504733425
+		summarizeBy: none
+		sourceColumn: MARKET
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION_CODE
+		dataType: string
+		isHidden
+		lineageTag: 8fa450c7-4408-456b-9282-439fe1e2364b
+		summarizeBy: none
+		sourceColumn: REGION_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION
+		dataType: string
+		isHidden
+		lineageTag: df14eb3c-b46a-43a0-a8df-dbe45e9c1768
+		summarizeBy: none
+		sourceColumn: REGION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column TERRITORY_CODE
+		dataType: string
+		isHidden
+		lineageTag: 479c9e83-f110-4492-8fed-14edf8bc6091
+		summarizeBy: none
+		sourceColumn: TERRITORY_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column TERRITORY
+		dataType: string
+		displayFolder: Schedule A Details
+		lineageTag: 09373399-18a3-4330-983a-f46bc909836a
+		summarizeBy: none
+		sourceColumn: TERRITORY
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVNUM
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e86547f7-cf48-439a-be29-7b2a14989612
+		summarizeBy: sum
+		sourceColumn: INVNUM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVTYPE
+		dataType: string
+		isHidden
+		lineageTag: f6277ce6-17fc-4470-95ad-99b377766d54
+		summarizeBy: none
+		sourceColumn: INVTYPE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVDATE
+		dataType: string
+		isHidden
+		lineageTag: c298a473-be6b-49ed-b244-1640533bc0f6
+		summarizeBy: none
+		sourceColumn: INVDATE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTID
+		dataType: string
+		displayFolder: Schedule A Details
+		lineageTag: 08e954a1-c61b-49bc-8f8f-d8b810715122
+		summarizeBy: none
+		sourceColumn: PARTID
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVENTORY_LOCATION
+		dataType: string
+		isHidden
+		lineageTag: 4750d9be-40fa-4fd8-ba13-5bf8eadfc603
+		summarizeBy: none
+		sourceColumn: INVENTORY_LOCATION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Qty to Ship'
+		dataType: double
+		displayFolder: Schedule A Measures
+		lineageTag: 81ed3113-3608-427c-a176-ae7d8ec2087f
+		summarizeBy: sum
+		sourceColumn: Qty to Ship
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Qty BackOrder'
+		dataType: double
+		displayFolder: Schedule A Measures
+		lineageTag: fcf63f7e-dd6c-4984-9687-0c70dba1b957
+		summarizeBy: sum
+		sourceColumn: Qty BackOrder
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column USD_COST_UNIT
+		dataType: double
+		isHidden
+		displayFolder: Schedule A Measures
+		lineageTag: e66a68d6-334b-43e2-a724-c62b2b62a652
+		summarizeBy: sum
+		sourceColumn: USD_COST_UNIT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column USD_PRICE_UNIT
+		dataType: double
+		isHidden
+		displayFolder: Schedule A Measures
+		lineageTag: 76bcf9c0-cf4f-4311-9d9e-21c5dfbe0c38
+		summarizeBy: sum
+		sourceColumn: USD_PRICE_UNIT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FC_COST_UNIT
+		dataType: double
+		isHidden
+		lineageTag: bed1c5ad-8178-4da3-92c0-4aa94436087e
+		summarizeBy: sum
+		sourceColumn: FC_COST_UNIT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FC_PRICE_UNIT
+		dataType: double
+		isHidden
+		lineageTag: c14104d0-f169-4b94-a108-c25904be669c
+		summarizeBy: sum
+		sourceColumn: FC_PRICE_UNIT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column EXCHGRATE
+		dataType: double
+		isHidden
+		lineageTag: 35518c68-4693-457b-9dad-a5a014f2cbec
+		summarizeBy: sum
+		sourceColumn: EXCHGRATE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PRODUCTDESCRIPTION
+		dataType: string
+		isHidden
+		lineageTag: b58b8676-0350-4d31-a5f9-009558dc9c33
+		summarizeBy: none
+		sourceColumn: PRODUCTDESCRIPTION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODCATEGORY_CODE
+		dataType: string
+		isHidden
+		lineageTag: 3344f15e-f45b-40bf-98ec-8cf422ad0227
+		summarizeBy: none
+		sourceColumn: PRODCATEGORY_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODCATEGORY_LEVEL_1
+		dataType: string
+		isHidden
+		lineageTag: abaf16e9-7635-4226-8f4d-a84b83a065d2
+		summarizeBy: none
+		sourceColumn: PRODCATEGORY_LEVEL_1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODCLASS_CODE
+		dataType: string
+		isHidden
+		lineageTag: 0c756284-2ee2-4565-9759-80cb52551e2f
+		summarizeBy: none
+		sourceColumn: PRODCLASS_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODCLASS_LEVEL_2
+		dataType: string
+		isHidden
+		lineageTag: 49ef32ce-311c-459a-a847-f9e2b05d9889
+		summarizeBy: none
+		sourceColumn: PRODCLASS_LEVEL_2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODGROUP_CODE
+		dataType: string
+		isHidden
+		lineageTag: 309ea720-a492-433e-8140-634f546ffe7f
+		summarizeBy: none
+		sourceColumn: PRODGROUP_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODGROUP_LEVEL_3
+		dataType: string
+		isHidden
+		lineageTag: acb569e6-f16b-4c90-9af9-cd1eeac3260e
+		summarizeBy: none
+		sourceColumn: PRODGROUP_LEVEL_3
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODTYPE_CODE
+		dataType: string
+		isHidden
+		lineageTag: 844cfbce-b3af-48da-bb93-4ab732a2df1d
+		summarizeBy: none
+		sourceColumn: PRODTYPE_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODTYPE_LEVEL_4
+		dataType: string
+		isHidden
+		lineageTag: 345c63c5-2bfa-49ed-ae29-e6e23c733fa0
+		summarizeBy: none
+		sourceColumn: PRODTYPE_LEVEL_4
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODFAMILY_CODE
+		dataType: string
+		isHidden
+		lineageTag: d2532bfd-8d10-4fa3-9593-313796bfeca4
+		summarizeBy: none
+		sourceColumn: PRODFAMILY_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODFAMILY_LEVEL_5
+		dataType: string
+		isHidden
+		lineageTag: dc387839-183d-4146-ae1e-99387f3543db
+		summarizeBy: none
+		sourceColumn: PRODFAMILY_LEVEL_5
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER
+		dataType: string
+		isHidden
+		lineageTag: 1a96c6e9-779f-4f83-b3c5-e9762f3bef5b
+		summarizeBy: none
+		sourceColumn: CUSTOMER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CITY
+		dataType: string
+		isHidden
+		lineageTag: 1db4fca8-5adb-4b9c-a694-e8ec71f3c61e
+		summarizeBy: none
+		sourceColumn: CITY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column STATE
+		dataType: string
+		displayFolder: Schedule A Details
+		lineageTag: d18927bd-7151-433a-9856-75f5428ab316
+		summarizeBy: none
+		sourceColumn: STATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column ZIPCODE
+		dataType: string
+		isHidden
+		lineageTag: b6725fed-4eaa-4e22-b1e9-84f097a2ef94
+		summarizeBy: none
+		sourceColumn: ZIPCODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column BASE_CURR_CODE
+		dataType: string
+		isHidden
+		lineageTag: 30d84e06-a36d-4bb3-b826-e099b389be6e
+		summarizeBy: none
+		sourceColumn: BASE_CURR_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIP_TO_CUST
+		dataType: string
+		isHidden
+		lineageTag: c53c17f6-ec9b-41ee-b5de-de411fb2cb23
+		summarizeBy: none
+		sourceColumn: SHIP_TO_CUST
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPANY
+		dataType: string
+		isHidden
+		lineageTag: 63f26ae8-eb47-4d50-95ff-433b50301aea
+		summarizeBy: none
+		sourceColumn: COMPANY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_PO
+		dataType: string
+		isHidden
+		lineageTag: 52abfde6-cb89-4c8d-b9ac-4216abc840b1
+		summarizeBy: none
+		sourceColumn: CUSTOMER_PO
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARENT_CUSTOMER_NUMBER
+		dataType: string
+		isHidden
+		lineageTag: d73e36c2-f4f2-4b53-9986-b3ccba48f507
+		summarizeBy: none
+		sourceColumn: PARENT_CUSTOMER_NUMBER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTRY_CODE
+		dataType: string
+		isHidden
+		lineageTag: 0e4b79a0-402a-42a6-b9dc-3fbbfc1220b4
+		summarizeBy: none
+		sourceColumn: COUNTRY_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COUNTRY
+		dataType: string
+		isHidden
+		lineageTag: 89f7b2c2-e5ca-4478-ba90-c5a0df45d67d
+		summarizeBy: none
+		sourceColumn: COUNTRY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Type'
+		dataType: string
+		displayFolder: Schedule A Details
+		lineageTag: 5b3b0b37-239f-4048-a83b-f6bb7d26c5fa
+		summarizeBy: none
+		sourceColumn: Order Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column REP_CODE
+		dataType: string
+		isHidden
+		lineageTag: 508c5470-0139-4329-85b9-f53f674579a2
+		summarizeBy: none
+		sourceColumn: REP_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REP
+		dataType: string
+		displayFolder: Schedule A Details
+		lineageTag: b0546a26-46bd-43de-9607-2fa353324f2b
+		summarizeBy: none
+		sourceColumn: REP
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPGROUP_CODE
+		dataType: string
+		isHidden
+		lineageTag: daf4a86b-966c-4b36-86ae-152cef09594f
+		summarizeBy: none
+		sourceColumn: COMPGROUP_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPGROUP
+		dataType: string
+		isHidden
+		lineageTag: 47d1e69f-03a0-45f8-b1ab-4229f2da92ed
+		summarizeBy: none
+		sourceColumn: COMPGROUP
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column AMT000S
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0b8d774f-41d5-4967-97d0-5e7cb49d6374
+		summarizeBy: sum
+		sourceColumn: AMT000S
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Schedule A Details
+		lineageTag: 1dd1bbf4-fc54-4be6-84ed-760edcfd52c4
+		summarizeBy: none
+		sourceColumn: Order Date
+
+		variation Variation
+			isDefault
+			relationship: d34b3052-4162-4485-bb90-614c980dc9a6
+			defaultHierarchy: LocalDateTable_32b74ad9-5321-4751-a635-590940b61cc9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LAST_STATUS
+		dataType: string
+		isHidden
+		lineageTag: 7c0a439e-fe56-459d-a06a-1bb8b92b42d7
+		summarizeBy: none
+		sourceColumn: LAST_STATUS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column NEXT_STATUS
+		dataType: string
+		isHidden
+		lineageTag: b69a2e5a-8854-4b23-91cd-3844e9c091b1
+		summarizeBy: none
+		sourceColumn: NEXT_STATUS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column TX_CURR_CODE
+		dataType: string
+		isHidden
+		lineageTag: 629ed9fe-e173-4776-a7e7-d784b415006c
+		summarizeBy: none
+		sourceColumn: TX_CURR_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REQUEST_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: cb220286-afde-4c34-b9ea-b530270abc33
+		summarizeBy: none
+		sourceColumn: REQUEST_DATE
+
+		variation Variation
+			isDefault
+			relationship: 2b362e94-905c-4700-8585-5d16c765d241
+			defaultHierarchy: LocalDateTable_5901fc36-2c23-45c3-8b48-7e4d8a6c6f0c.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PRODPRICINGGROUP_CODE
+		dataType: string
+		isHidden
+		lineageTag: 8d72b51c-e5ff-4bc1-a6e2-9e6214b448de
+		summarizeBy: none
+		sourceColumn: PRODPRICINGGROUP_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODPRICINGGROUP
+		dataType: string
+		isHidden
+		lineageTag: 9208759e-f446-4436-96be-a472450a2ee0
+		summarizeBy: none
+		sourceColumn: PRODPRICINGGROUP
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DET_BRANCH_PLANT
+		dataType: string
+		isHidden
+		lineageTag: 5e379233-991a-4a3e-9ee0-412f33982d0f
+		summarizeBy: none
+		sourceColumn: DET_BRANCH_PLANT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOTID
+		dataType: string
+		isHidden
+		lineageTag: d521127d-87b0-4c3b-abc0-5dab120a9ed0
+		summarizeBy: none
+		sourceColumn: LOTID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column GL_DATE
+		dataType: string
+		isHidden
+		lineageTag: c75aaa97-c521-4d27-a4cf-5c68b6d3cff7
+		summarizeBy: none
+		sourceColumn: GL_DATE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PICK_DATE
+		dataType: string
+		isHidden
+		lineageTag: 6c8d9d37-884e-4269-87aa-de26a9a45111
+		summarizeBy: none
+		sourceColumn: PICK_DATE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIPPED_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: d19c740d-d5d2-4505-b479-dad4d0333224
+		summarizeBy: none
+		sourceColumn: SHIPPED_DATE
+
+		variation Variation
+			isDefault
+			relationship: a4f07ca2-cc7f-4aad-acfb-6c36ee026573
+			defaultHierarchy: LocalDateTable_745f11c7-5b60-46a3-8480-bd1914385c23.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FUTURE_COMMITTED_QTY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 59c94650-5f32-4f55-b07c-9b5791e4c0ef
+		summarizeBy: sum
+		sourceColumn: FUTURE_COMMITTED_QTY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column REBATE_LINE
+		dataType: string
+		isHidden
+		lineageTag: f3968fc8-e232-4c46-82cf-97a64b3485b5
+		summarizeBy: none
+		sourceColumn: REBATE_LINE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PICK_SLIP_NUMBER
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7b76cf9f-794e-48d4-939f-07f6c6c2bc43
+		summarizeBy: sum
+		sourceColumn: PICK_SLIP_NUMBER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column MANUFACTURING_LOC
+		dataType: string
+		isHidden
+		lineageTag: 1b256cb0-6674-4a15-bd45-3e5e973e113f
+		summarizeBy: none
+		sourceColumn: MANUFACTURING_LOC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAP_PRODH
+		dataType: string
+		isHidden
+		lineageTag: 309b13ca-1e7c-4aa9-b208-d32afe2bb5c0
+		summarizeBy: none
+		sourceColumn: SAP_PRODH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAP_SALES_ORG
+		dataType: string
+		isHidden
+		lineageTag: 57effa0c-6f0b-42f4-bc5f-73329a7ffc34
+		summarizeBy: none
+		sourceColumn: SAP_SALES_ORG
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAP_CUSTOMER_NUMBER
+		dataType: string
+		isHidden
+		lineageTag: 5a1f8c88-a80d-4d75-93cd-488b12b3722e
+		summarizeBy: none
+		sourceColumn: SAP_CUSTOMER_NUMBER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAP_ORDER_TYPE
+		dataType: string
+		isHidden
+		lineageTag: a4f85a16-9d31-4be9-88d0-aeff01f0e159
+		summarizeBy: none
+		sourceColumn: SAP_ORDER_TYPE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAP_PART_TYPE
+		dataType: string
+		isHidden
+		lineageTag: ddf936e2-3c32-40d2-9875-7c38bc8e4cb0
+		summarizeBy: none
+		sourceColumn: SAP_PART_TYPE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAP_BRANCH_PLANT
+		dataType: string
+		isHidden
+		lineageTag: 958ddf6c-f826-4812-abd7-8a472e29e810
+		summarizeBy: none
+		sourceColumn: SAP_BRANCH_PLANT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CONV_JDE_ORD_NO
+		dataType: string
+		isHidden
+		lineageTag: cff6e282-5d67-438a-a8d9-a41d301517fe
+		summarizeBy: none
+		sourceColumn: CONV_JDE_ORD_NO
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SCHEDA_PRICE_UNIT
+		dataType: double
+		isHidden
+		lineageTag: 50bd5d1f-50e5-496c-b402-d41b1e3da9a5
+		summarizeBy: sum
+		sourceColumn: SCHEDA_PRICE_UNIT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SCHEDA_LISTPRICE
+		dataType: double
+		isHidden
+		lineageTag: 5c0a7f0d-0090-40bb-8a93-e667e1de6730
+		summarizeBy: sum
+		sourceColumn: SCHEDA_LISTPRICE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CATALOG_NUMBER
+		dataType: string
+		isHidden
+		lineageTag: 178e3285-adeb-4fb4-8668-9489cdc14c2f
+		summarizeBy: none
+		sourceColumn: CATALOG_NUMBER
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column TX_FOREIGN_PRICE_UNIT
+		dataType: double
+		isHidden
+		lineageTag: a3d41044-f990-486f-b0d2-6e34620b37b6
+		summarizeBy: sum
+		sourceColumn: TX_FOREIGN_PRICE_UNIT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TX_FOREIGN_PRICE_EXT
+		dataType: double
+		isHidden
+		lineageTag: 47c4f486-3652-426d-839c-594e29e963dc
+		summarizeBy: sum
+		sourceColumn: TX_FOREIGN_PRICE_EXT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Dw Schedulea Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 16daa39c-28be-42ad-8be9-11ad1adcdd78
+		summarizeBy: count
+		sourceColumn: Dw Schedulea Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dw Product Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 01eda363-b5b2-4b04-9e0f-23d631175db4
+		summarizeBy: none
+		sourceColumn: Dw Product Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dw Soldto Customer Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: feb7e8eb-18fd-44aa-9002-f1972e2d8a8f
+		summarizeBy: count
+		sourceColumn: Dw Soldto Customer Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dw Shipto Customer Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d0556cab-c0be-4d95-aff9-74b6a9f4a663
+		summarizeBy: none
+		sourceColumn: Dw Shipto Customer Key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Line'
+		dataType: double
+		isHidden
+		lineageTag: 13ccd951-a2e6-4ab0-89b6-718bcac40ad4
+		summarizeBy: sum
+		sourceColumn: Sales Order Line
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Sales Order Number'
+		dataType: string
+		displayFolder: Schedule A Details
+		lineageTag: e3d91b68-7f93-48b9-ba7c-cc4fc1a87ec5
+		summarizeBy: none
+		sourceColumn: Sales Order Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Distribution Channel'
+		dataType: string
+		isHidden
+		lineageTag: 8d30310e-f260-4aab-ba16-f5494a8d52ca
+		summarizeBy: none
+		sourceColumn: Distribution Channel
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Division Desc'
+		dataType: string
+		isHidden
+		lineageTag: 63dd08be-50f4-4434-9d09-4c2cbbdfcd4d
+		summarizeBy: none
+		sourceColumn: Product Division Desc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'So Usage Indicator'
+		dataType: string
+		isHidden
+		lineageTag: 91726c53-0cd8-4392-9aa3-4b05591eb8a4
+		summarizeBy: none
+		sourceColumn: So Usage Indicator
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Purchase Order Type'
+		dataType: string
+		isHidden
+		lineageTag: f4a282ea-2e8b-434e-8297-d5643665d144
+		summarizeBy: none
+		sourceColumn: Purchase Order Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Extended Cost'
+		dataType: double
+		isHidden
+		lineageTag: 1558ec0e-6bdb-43aa-bf83-0dd48887c114
+		summarizeBy: sum
+		sourceColumn: Extended Cost
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Open Order Type'
+		dataType: string
+		isHidden
+		lineageTag: 4121170e-92d1-4133-94cd-231f03a06eda
+		summarizeBy: none
+		sourceColumn: Open Order Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Integration Id'
+		dataType: string
+		isHidden
+		lineageTag: c30b902a-c9e0-4bb3-9bd1-1a6b2167f590
+		summarizeBy: none
+		sourceColumn: Integration Id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Source System Name'
+		dataType: string
+		isHidden
+		lineageTag: 8d86bb12-cded-4353-aa6e-2a37e807777c
+		summarizeBy: none
+		sourceColumn: Source System Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dw Delete Ind'
+		dataType: string
+		isHidden
+		lineageTag: 0dd71b23-ab7d-434d-854b-8bfbf8da609d
+		summarizeBy: none
+		sourceColumn: Dw Delete Ind
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Process Id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 172542b9-99e8-42af-9424-d3fa3ff09b0d
+		summarizeBy: count
+		sourceColumn: Process Id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Insert Date'
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: a4bdaac4-9807-48e2-8049-804c866230e6
+		summarizeBy: none
+		sourceColumn: Insert Date
+
+		variation Variation
+			isDefault
+			relationship: ba5b5389-4877-4186-bed1-2b8e10d04a3a
+			defaultHierarchy: LocalDateTable_484733c0-6a5d-4a8e-bf04-ce68a01e9557.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Update Date'
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 3b897446-8c36-448b-aa2c-fecfa76483b4
+		summarizeBy: none
+		sourceColumn: Update Date
+
+		variation Variation
+			isDefault
+			relationship: e29e3898-3309-4ff4-b8f7-ac9aa28374ed
+			defaultHierarchy: LocalDateTable_f6cecc83-c338-4cb7-9baa-bb62fcac407b.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition '05 ScheduleA' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				  #"Navigation 1" = Source{[Name = "DWH"]}[Data],
+				  #"Navigation 2" = #"Navigation 1"{[Schema = "dbo", Item = "F_SCHEDULEA"]}[Data],
+				#"Renamed Columns" = Table.RenameColumns(#"Navigation 2", {
+				        {"DW_SCHEDULEA_KEY", "Dw Schedulea Key"},
+				        {"DW_PRODUCT_KEY", "Dw Product Key"},
+				        {"DW_SOLDTO_CUSTOMER_KEY", "Dw Soldto Customer Key"},
+				        {"DW_SHIPTO_CUSTOMER_KEY", "Dw Shipto Customer Key"},
+				        {"Market_code", "Market Code"},
+				        {"Market", "Market"},
+				        {"Region_code", "Region Code"},
+				        {"Region", "Region"},
+				        {"Territory_code", "Territory Code"},
+				        {"Territory", "Territory"},
+				        {"InvNum", "Inv Num"},
+				        {"InvType", "Inv Type"},
+				        {"InvDate", "Inv Date"},
+				        {"SALES_ORDER_LINE", "Sales Order Line"},
+				        {"PartID", "Part Id"},
+				        {"Inventory_Location", "Inventory Location"},
+				        {"Qty_To_Ship", "Qty To Ship"},
+				        {"Qty_BackOrder", "Qty Back Order"},
+				        {"USD_Cost_Unit", "Usd Cost Unit"},
+				        {"USD_Price_Unit", "Usd Price Unit"},
+				        {"FC_Cost_Unit", "Fc Cost Unit"},
+				        {"FC_Price_Unit", "Fc Price Unit"},
+				        {"ExchgRate", "Exchg Rate"},
+				        {"ProductDescription", "Product Description"},
+				        {"ProdCategory_code", "Prod Category Code"},
+				        {"ProdCategory_Level_1", "Prod Category Level 1"},
+				        {"ProdClass_code", "Prod Class Code"},
+				        {"ProdClass_Level_2", "Prod Class Level 2"},
+				        {"ProdGroup_code", "Prod Group Code"},
+				        {"ProdGroup_Level_3", "Prod Group Level 3"},
+				        {"ProdType_code", "Prod Type Code"},
+				        {"ProdType_Level_4", "Prod Type Level 4"},
+				        {"ProdFamily_code", "Prod Family Code"},
+				        {"ProdFamily_Level_5", "Prod Family Level 5"},
+				        {"Customer", "Customer"},
+				        {"City", "City"},
+				        {"State", "State"},
+				        {"ZipCode", "Zip Code"},
+				        {"Base_Curr_code", "Base Curr Code"},
+				        {"Order_Type", "Order Type"},
+				        {"SALES_ORDER_NUMBER", "Sales Order Number"},
+				        {"Rep_code", "Rep Code"},
+				        {"Rep", "Rep"},
+				        {"CompGroup_code", "Comp Group Code"},
+				        {"CompGroup", "Comp Group"},
+				        {"Ship_To_Cust", "Ship To Cust"},
+				        {"Company", "Company"},
+				        {"Amt000s", "Amt000s"},
+				        {"Order_Date", "Order Date"},
+				        {"Last_Status", "Last Status"},
+				        {"Next_Status", "Next Status"},
+				        {"Tx_Curr_code", "Tx Curr Code"},
+				        {"Request_Date", "Request Date"},
+				        {"ProdPricingGroup_code", "Prod Pricing Group Code"},
+				        {"ProdPricingGroup", "Prod Pricing Group"},
+				        {"Det_Branch_Plant", "Det Branch Plant"},
+				        {"LotID", "Lot Id"},
+				        {"Country_code", "Country Code"},
+				        {"Country", "Country"},
+				        {"GL_Date", "Gl Date"},
+				        {"Pick_Date", "Pick Date"},
+				        {"Shipped_Date", "Shipped Date"},
+				        {"Tx_Foreign_Price_Unit", "Tx Foreign Price Unit"},
+				        {"Tx_Foreign_Price_Ext", "Tx Foreign Price Ext"},
+				        {"Future_Committed_Qty", "Future Committed Qty"},
+				        {"Customer_PO", "Customer Po"},
+				        {"Rebate_Line", "Rebate Line"},
+				        {"Pick_Slip_Number", "Pick Slip Number"},
+				        {"Manufacturing_Loc", "Manufacturing Loc"},
+				        {"SAP_prodh", "Sap Prodh"},
+				        {"SAP_Sales_Org", "Sap Sales Org"},
+				        {"SAP_Customer_Number", "Sap Customer Number"},
+				        {"SAP_Order_Type", "Sap Order Type"},
+				        {"SAP_Part_Type", "Sap Part Type"},
+				        {"SAP_Branch_Plant", "Sap Branch Plant"},
+				        {"DISTRIBUTION_CHANNEL", "Distribution Channel"},
+				        {"PRODUCT_DIVISION_DESC", "Product Division Desc"},
+				        {"SO_USAGE_INDICATOR", "So Usage Indicator"},
+				        {"PURCHASE_ORDER_TYPE", "Purchase Order Type"},
+				        {"Conv_JDE_Ord_No", "Conv Jde Ord No"},
+				        {"EXTENDED_COST", "Extended Cost"},
+				        {"OPEN_ORDER_TYPE", "Open Order Type"},
+				        {"SchedA_Price_Unit", "Sched A Price Unit"},
+				        {"SchedA_ListPrice", "Sched A List Price"},
+				        {"Catalog_Number", "Catalog Number"},
+				        {"Parent_Customer_Number", "Parent Customer Number"},
+				        {"INTEGRATION_ID", "Integration Id"},
+				        {"SOURCE_SYSTEM_NAME", "Source System Name"},
+				        {"DW_DELETE_IND", "Dw Delete Ind"},
+				        {"PROCESS_ID", "Process Id"},
+				        {"INSERT_DATE", "Insert Date"},
+				        {"UPDATE_DATE", "Update Date"}
+				    }, MissingField.Ignore),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Renamed Columns",{{"QTY_BACKORDER", "Qty BackOrder"}, {"QTY_TO_SHIP", "Qty to Ship"}, {"ORDER_DATE", "Order Date"}, {"ORDER_TYPE", "Order Type"}})
+				in
+				    #"Renamed Columns1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

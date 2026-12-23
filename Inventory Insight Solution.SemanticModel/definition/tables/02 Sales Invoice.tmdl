@@ -1,0 +1,1378 @@
+table '02 Sales Invoice'
+	lineageTag: 6f77381e-e587-4ffd-a905-96e47e8912f1
+
+	column DW_SALES_INVOICE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5b458900-395f-434f-8953-9e3278b70a26
+		summarizeBy: sum
+		sourceColumn: DW_SALES_INVOICE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SALES_ORG_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d422279a-854e-440e-8f79-4b2a64a860a9
+		summarizeBy: none
+		sourceColumn: DW_SALES_ORG_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PLANT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 473d2183-1dc3-4343-8e65-d59d9544e863
+		summarizeBy: none
+		sourceColumn: DW_PLANT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_COMPANY_ORG_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 47fbf6c2-d5eb-47ab-9c3d-d470f4c6a3b5
+		summarizeBy: none
+		sourceColumn: DW_COMPANY_ORG_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PROFIT_CENTER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a1b63c3a-ba9c-4cdd-aa70-830c44ceec83
+		summarizeBy: sum
+		sourceColumn: DW_PROFIT_CENTER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_DOC_CURRENCY_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0d19be44-994a-4d05-8d4b-16cae8201950
+		summarizeBy: sum
+		sourceColumn: DW_DOC_CURRENCY_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_FUNC_CURRENCY_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a1fe3987-ac78-4ec4-9644-7013fcf562d9
+		summarizeBy: sum
+		sourceColumn: DW_FUNC_CURRENCY_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SOLDTO_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 471c809f-68cf-413b-a325-73354044b642
+		summarizeBy: none
+		sourceColumn: DW_SOLDTO_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SHIPTO_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3b109c1f-2c37-4df1-a42d-00b3faad8f6c
+		summarizeBy: none
+		sourceColumn: DW_SHIPTO_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PAYER_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cf1cc8ea-3170-4c7d-b749-3034a35bb4db
+		summarizeBy: sum
+		sourceColumn: DW_PAYER_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_BILLTO_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 39861e19-dcf2-4842-8e11-901dd81ff1a4
+		summarizeBy: sum
+		sourceColumn: DW_BILLTO_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_FCS_EMPLOYEE_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a165b711-35ab-469c-b310-0ed3e5fd4c94
+		summarizeBy: sum
+		sourceColumn: DW_FCS_EMPLOYEE_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PRODUCT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: da1a53ae-bf56-4b80-b4da-769648802c15
+		summarizeBy: none
+		sourceColumn: DW_PRODUCT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SALES_ORDER_TYPE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a47f612c-28e0-4f17-a617-d438af55af11
+		summarizeBy: sum
+		sourceColumn: DW_SALES_ORDER_TYPE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_BILLING_DOC_TYPE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 11ce846f-2bd3-497e-a332-98908023a8b5
+		summarizeBy: sum
+		sourceColumn: DW_BILLING_DOC_TYPE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_CUSTOMER_MASTER_GPO_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 566f3c8a-880b-416d-a3a5-ae8804325af6
+		summarizeBy: sum
+		sourceColumn: DW_CUSTOMER_MASTER_GPO_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_INVOICE_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 60b56136-9aad-49b0-9400-eacf741cdd0e
+		summarizeBy: sum
+		sourceColumn: DW_INVOICE_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_BILLING_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1b07e88d-608f-4aab-830e-f47a02e1e34d
+		summarizeBy: none
+		sourceColumn: DW_BILLING_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SALES_ORDER_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6b966a7b-2401-443f-bf71-810e5d1cf12b
+		summarizeBy: sum
+		sourceColumn: DW_SALES_ORDER_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_REQUEST_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 00afdfb1-176a-4e24-bdf6-7829d0afd504
+		summarizeBy: sum
+		sourceColumn: DW_REQUEST_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_EXPIRY_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b8bbde00-ac1a-45be-b02c-06d1ab3e33e5
+		summarizeBy: sum
+		sourceColumn: DW_EXPIRY_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Usage Indicator'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 3d544350-0423-4b36-b340-8ff9b132dfc8
+		summarizeBy: none
+		sourceColumn: Usage Indicator
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Usage Indicator Description'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 2671c3df-b2dc-4c1c-aa3a-6bb9c0813570
+		summarizeBy: none
+		sourceColumn: Usage Indicator Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXT_COST_USD
+		dataType: double
+		isHidden
+		displayFolder: Sales Invoice Measures
+		lineageTag: 02589ff2-5d3c-470c-bf7b-94717515fb14
+		summarizeBy: sum
+		sourceColumn: EXT_COST_USD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UNIT_COST_BASEUOM_USD
+		dataType: double
+		isHidden
+		lineageTag: aace05c1-403c-4d1f-8079-95b00078e61d
+		summarizeBy: sum
+		sourceColumn: UNIT_COST_BASEUOM_USD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UNIT_COST_PLANRATE_USD_FY
+		dataType: double
+		isHidden
+		lineageTag: 23465591-994f-483b-afe3-132352eb8f8c
+		summarizeBy: sum
+		sourceColumn: UNIT_COST_PLANRATE_USD_FY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column EXT_COST_PLANRATE_USD_FY
+		dataType: double
+		isHidden
+		displayFolder: Sales Invoice Measures
+		lineageTag: 0ba7941c-22cf-4384-940a-43a158fdbf4b
+		summarizeBy: sum
+		sourceColumn: EXT_COST_PLANRATE_USD_FY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Sales Order Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 0b1afb17-5bb2-4ad6-b546-b2f651b9305c
+		summarizeBy: none
+		sourceColumn: Sales Order Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Line'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 18a23125-e579-4816-af17-23f600f45c19
+		summarizeBy: none
+		sourceColumn: Sales Order Line
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data Source'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: f9710b6b-6139-4b34-a4be-902969d6921a
+		summarizeBy: none
+		sourceColumn: Data Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Status'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 9de22bc1-86cd-4f6d-ab77-562358b764a9
+		summarizeBy: none
+		sourceColumn: Sales Order Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Revenue Type'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 287f0ff1-e9e8-49b2-8540-f98798408098
+		summarizeBy: none
+		sourceColumn: Revenue Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Type Code'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 1e258b8b-ea95-4629-a51b-c9f581f1b974
+		summarizeBy: none
+		sourceColumn: Sales Order Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Type Description'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 93c5620a-5339-4851-972a-6f7ffdf51b33
+		summarizeBy: none
+		sourceColumn: Sales Order Type Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Billing Document Type Code'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 4160cd4c-bb51-4c56-bb36-d771b3d821aa
+		summarizeBy: none
+		sourceColumn: Billing Document Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Billing Document Type Description'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 96f94d00-f156-445a-9a4f-3ec8bf4854e1
+		summarizeBy: none
+		sourceColumn: Billing Document Type Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Purchase Order Type Code'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: b7da1681-47ff-4be0-b6e4-af2d903df08c
+		summarizeBy: none
+		sourceColumn: Purchase Order Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Purchase Order Type Description'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 5675be1f-6dc7-4ed1-8cfc-439e533d3eb4
+		summarizeBy: none
+		sourceColumn: Purchase Order Type Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Billing Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Sales Invoice Details
+		lineageTag: ccd96b89-852e-49b5-9cb8-ec02e7d546fa
+		summarizeBy: none
+		sourceColumn: Billing Date
+
+		variation Variation
+			isDefault
+			relationship: 2b7034d8-fa77-40e5-bf85-584c11d06032
+			defaultHierarchy: LocalDateTable_841d4165-5529-47f9-83b6-e2b8a869d51a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Delivery Creation Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Sales Invoice Details
+		lineageTag: 58614336-2e7e-4464-9f14-f474ca7db6c1
+		summarizeBy: none
+		sourceColumn: Delivery Creation Date
+
+		variation Variation
+			isDefault
+			relationship: 2432ba50-8293-4cb5-971d-021765f262ff
+			defaultHierarchy: LocalDateTable_56add7e0-e234-40e1-8809-fdd870e90bf0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Request Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Sales Invoice Details
+		lineageTag: fc0d68a6-a9d0-4b7a-9fa2-a20d156968e7
+		summarizeBy: none
+		sourceColumn: Request Date
+
+		variation Variation
+			isDefault
+			relationship: e8044c95-59ec-4766-ba1b-46a6e6576d0d
+			defaultHierarchy: LocalDateTable_d1cbba94-1694-4654-a561-948d22edb6a4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Sales Order Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Sales Invoice Details
+		lineageTag: 4660ef2b-f741-45ca-839a-6c6816114977
+		summarizeBy: none
+		sourceColumn: Sales Order Date
+
+		variation Variation
+			isDefault
+			relationship: 691b435c-cf18-4e27-838b-47443806dbc1
+			defaultHierarchy: LocalDateTable_4e213fcd-0a6a-4c48-8cd4-f4eb5775d441.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Billing Document Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 1e3f042a-23c7-4186-993c-f10439db81bf
+		summarizeBy: none
+		sourceColumn: Billing Document Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Billing Line Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 8ddb7f8b-3330-46ea-83b8-2ba2c0cbcb5e
+		summarizeBy: none
+		sourceColumn: Billing Line Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer PO Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: fd3c5e64-5097-4d38-95f1-ca68f6f59376
+		summarizeBy: none
+		sourceColumn: Customer PO Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Delivery Document Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 35fa8ca0-140d-40f0-91b4-11ac3d639852
+		summarizeBy: none
+		sourceColumn: Delivery Document Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Delivery Line Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: d84edb76-c68d-4ebc-b0ca-c0cc82fd0762
+		summarizeBy: none
+		sourceColumn: Delivery Line Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Actual Goods Movement Date'
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Sales Invoice Details
+		lineageTag: 3747fec4-5c8d-4932-a155-5d9867a43b62
+		summarizeBy: none
+		sourceColumn: Actual Goods Movement Date
+
+		variation Variation
+			isDefault
+			relationship: fb8fa0bf-e21c-4e14-82ab-02b2faf44d28
+			defaultHierarchy: LocalDateTable_bdecb53e-54ce-4984-a92b-b645f228feb0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Invoiced Qty( Doc UOM)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: b55a7cfa-4c2b-4abc-839d-a65aedd3dbe7
+		summarizeBy: sum
+		sourceColumn: Invoiced Qty( Doc UOM)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Invoiced Qty( Base UOM)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 30d154c3-558c-4efe-be9d-79ed1e743ec0
+		summarizeBy: sum
+		sourceColumn: Invoiced Qty( Base UOM)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Original Qty( Doc UOM)'
+		dataType: int64
+		formatString: 0
+		displayFolder: Sales Invoice Measures
+		lineageTag: d4a9e322-2487-4199-a55d-9be709e55c0e
+		summarizeBy: sum
+		sourceColumn: Original Qty( Doc UOM)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Extended Cost'
+		dataType: int64
+		formatString: 0
+		displayFolder: Sales Invoice Measures
+		lineageTag: 6eb63c9e-946a-426f-8c6a-5e77812aea55
+		summarizeBy: sum
+		sourceColumn: Extended Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Document Currency Code'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: fec1ff2d-df1d-4f72-8104-826448f0fde0
+		summarizeBy: none
+		sourceColumn: Document Currency Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Functional Currency Code'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 68840764-927c-4cc4-a23f-b082a7bfc134
+		summarizeBy: none
+		sourceColumn: Functional Currency Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'List Price'
+		dataType: int64
+		formatString: 0
+		displayFolder: Sales Invoice Measures
+		lineageTag: 9f7711fc-6278-4d78-a2ad-1b4c9e7f906e
+		summarizeBy: sum
+		sourceColumn: List Price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 74a6671a-13f7-492d-8f36-c9376392eadc
+		summarizeBy: sum
+		sourceColumn: Unit Cost
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Number'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 5c1e81f9-c8b4-495c-aa99-cad8c7770945
+		summarizeBy: none
+		sourceColumn: Batch Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Segment Code'
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: Sales Invoice Details
+		lineageTag: 273a0792-1ec4-4dfd-85b9-c068fd348c8c
+		summarizeBy: none
+		sourceColumn: Market Segment Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = User
+
+	column 'Billing Category'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 2a0d257a-bc7f-4d50-8b25-b5f6fe3e0d0f
+		summarizeBy: none
+		sourceColumn: Billing Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Restock Fee'
+		dataType: int64
+		formatString: 0
+		displayFolder: Sales Invoice Measures
+		lineageTag: e8ce0cc6-7286-41e5-83d5-ba948852b528
+		summarizeBy: sum
+		sourceColumn: Restock Fee
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost Currency'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2e77910b-289e-40aa-a02f-16a4ceba7c89
+		summarizeBy: sum
+		sourceColumn: Unit Cost Currency
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost Quantity'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dcccc3ca-6de0-4ac9-bcff-bf2bae116b63
+		summarizeBy: sum
+		sourceColumn: Unit Cost Quantity
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost UOM'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 11d682d1-3a5d-4098-ac73-3fe3257851a2
+		summarizeBy: sum
+		sourceColumn: Unit Cost UOM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Document UOM'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: 552cf283-25d1-41ee-918a-cfac415b4df6
+		summarizeBy: none
+		sourceColumn: Document UOM
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Base UOM'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: fad5df0e-74f0-4483-8403-e4748798ec7d
+		summarizeBy: none
+		sourceColumn: Base UOM
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Reason'
+		dataType: string
+		displayFolder: Sales Invoice Details
+		lineageTag: d23f6e0d-83f9-456f-9309-458572fae7e8
+		summarizeBy: none
+		sourceColumn: Sales Order Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tax Amount'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2cb29056-01c7-4033-9c1b-fbace69b2942
+		summarizeBy: sum
+		sourceColumn: Tax Amount
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Discount Restock'
+		dataType: int64
+		formatString: 0
+		displayFolder: Sales Invoice Measures
+		lineageTag: 96c8ad48-3fd0-4e71-a674-14f2779b8fe8
+		summarizeBy: sum
+		sourceColumn: Discount Restock
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Extended Price (USD)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 10cd3b48-03d7-490a-a1a3-92ea07e40d93
+		summarizeBy: sum
+		sourceColumn: Extended Price (USD)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Price (Doc UOM, USD)'
+		dataType: double
+		isHidden
+		lineageTag: 90a5b82c-c09f-4a64-af37-62a019769779
+		summarizeBy: sum
+		sourceColumn: Unit Price (Doc UOM, USD)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Price (Base UOM, USD)'
+		dataType: double
+		isHidden
+		lineageTag: 7ecd728a-db48-45df-a98a-2cb50eb04cb0
+		summarizeBy: sum
+		sourceColumn: Unit Price (Base UOM, USD)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Rebate (USD)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: a4fa3095-f2a6-4282-b7df-8f5bf1539491
+		summarizeBy: sum
+		sourceColumn: Extended Rebate (USD)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Discount (USD)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: d820045f-1afb-4f4d-9a97-e53bc36931c0
+		summarizeBy: sum
+		sourceColumn: Extended Discount (USD)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Price (FC Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 9d8a5002-a914-4152-96d0-369e5e59c90d
+		summarizeBy: sum
+		sourceColumn: Extended Price (FC Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Price (Doc UOM, FC Currency)'
+		dataType: double
+		isHidden
+		lineageTag: 715096ea-0580-4d82-ae86-de0f6ae07bc4
+		summarizeBy: sum
+		sourceColumn: Unit Price (Doc UOM, FC Currency)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Price (Base UOM, FC Currency)'
+		dataType: double
+		isHidden
+		lineageTag: 2e961df3-75a2-4398-8b17-e0fde6bcbe8f
+		summarizeBy: sum
+		sourceColumn: Unit Price (Base UOM, FC Currency)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost (FC Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: d4e990a1-a916-4050-a364-bf187ce0432c
+		summarizeBy: sum
+		sourceColumn: Extended Cost (FC Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Cost (Base UOM, FC Currency)'
+		dataType: double
+		isHidden
+		lineageTag: 24b189ad-a539-4447-bbf4-b82e698e8d41
+		summarizeBy: sum
+		sourceColumn: Unit Cost (Base UOM, FC Currency)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Rebate (FC Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: dc2ebd33-cf5e-4ec8-aec3-c7b8fb34c402
+		summarizeBy: sum
+		sourceColumn: Extended Rebate (FC Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Discount (FC Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 20ad17cc-ab81-4f42-a0e4-6d57028e754e
+		summarizeBy: sum
+		sourceColumn: Extended Discount (FC Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Exchange Rate (FC Currency to USD)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 8be2b1f5-6760-4f40-acae-58363e1b1d85
+		summarizeBy: sum
+		sourceColumn: Exchange Rate (FC Currency to USD)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Price (TX Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 87d4583a-e3ee-4e31-b6d0-a2010edb10b6
+		summarizeBy: sum
+		sourceColumn: Extended Price (TX Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Price (Doc UOM, TX Currency)'
+		dataType: double
+		isHidden
+		lineageTag: e54413eb-e8f0-4130-bf6a-d059c09fdfba
+		summarizeBy: sum
+		sourceColumn: Unit Price (Doc UOM, TX Currency)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Price (Base UOM, TX Currency)'
+		dataType: double
+		isHidden
+		lineageTag: e04b79d8-6fac-4a39-8f22-c499ae0e6a46
+		summarizeBy: sum
+		sourceColumn: Unit Price (Base UOM, TX Currency)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Rebate (TX Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 98407f8d-db67-42db-9b4e-7c0a6556b56b
+		summarizeBy: sum
+		sourceColumn: Extended Rebate (TX Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Discount (TX Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: e0ff6409-b614-4135-aec5-fa5b70028217
+		summarizeBy: sum
+		sourceColumn: Extended Discount (TX Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Exchange Rate to USD (TX Currency)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: a6507440-d0de-4099-a5a7-ffeb3b89be75
+		summarizeBy: sum
+		sourceColumn: Exchange Rate to USD (TX Currency)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost Manufacturing USD'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: dc764361-0cef-461c-8a13-6fc735c80854
+		summarizeBy: sum
+		sourceColumn: Extended Cost Manufacturing USD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Cost Manufacturing USD $'
+		dataType: double
+		isHidden
+		lineageTag: 8c795d7c-83c9-4ec9-a297-9669c42b4484
+		summarizeBy: sum
+		sourceColumn: Unit Cost Manufacturing USD $
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Cost Plan Rate USD CY $'
+		dataType: double
+		isHidden
+		lineageTag: 439c9c38-742c-4e4a-a9fa-a93554d6566c
+		summarizeBy: sum
+		sourceColumn: Unit Cost Plan Rate USD CY $
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost Plan Rate USD CY'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: bd2e1edb-b598-4af8-88f6-fd8020aac435
+		summarizeBy: sum
+		sourceColumn: Extended Cost Plan Rate USD CY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost Legal USD'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 3eea4ae7-7d60-401a-80ce-1c1eddedd8fb
+		summarizeBy: sum
+		sourceColumn: Extended Cost Legal USD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Cost Legal USD'
+		dataType: double
+		isHidden
+		lineageTag: e2529cb7-8fa8-46d6-a638-811d602acc4a
+		summarizeBy: sum
+		sourceColumn: Unit Cost Legal USD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Original Qty( Base UOM)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 28f3e777-66a9-44f8-8829-7c856ffbb31b
+		summarizeBy: sum
+		sourceColumn: Original Qty( Base UOM)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Rebate
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: b53ca09a-c1af-4059-a23e-9596c94436c1
+		summarizeBy: sum
+		sourceColumn: Rebate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Freight
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: f06cce29-408a-4fe2-85e8-395df5896b54
+		summarizeBy: sum
+		sourceColumn: Freight
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Exchange Rate'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: e560418d-0fc5-4c25-96ae-05378ce73900
+		summarizeBy: sum
+		sourceColumn: Exchange Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Net Price'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 8933d09b-33bc-4d06-b839-e0e223c13dc9
+		summarizeBy: sum
+		sourceColumn: Extended Net Price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Price'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 00146b67-2131-4d37-a0cd-68593a726c91
+		summarizeBy: sum
+		sourceColumn: Extended Price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Price(Local Curr)'
+		dataType: double
+		displayFolder: Sales Invoice Measures
+		lineageTag: 81e8c86a-d582-4a35-92ec-53b2c2c6e292
+		summarizeBy: sum
+		sourceColumn: Extended Price(Local Curr)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition '02 Sales Invoice' = m
+		mode: import
+		source = ```
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name="DWH"]}[Data],
+				    dbo_F_SALES_INVOICE = DWH{[Schema="dbo",Item="F_SALES_INVOICE"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(dbo_F_SALES_INVOICE,{
+				        {"CLIENT", "Client Code"},
+				        {"SALES_ORDER_NO", "Sales Order Number"},
+				        {"SALES_ORDER_LINE", "Sales Order Line"},
+				        {"SALES_ORDER_STATUS", "Sales Order Status"},
+				        {"BD_PRODUCT_DIVISION", "BD Product Divison Code"},
+				        {"BD_PRODUCT_DIVISION_DESC", "BD Product Divison Description"},
+				        {"BILLING_DOC_NO", "Billing Document Number"},
+				        {"BILLING_LINE_NO", "Billing Line Number"},
+				        {"PO_DOC_NO", "Purchase Order Document Number"},
+				        {"DELIVERY_DOC_NO", "Delivery Document Number"},
+				        {"DELIVERY_LINE", "Delivery Line Number"},
+				        {"JDE_ORDER_TYPE", "JDE Order Type"},
+				        {"ACTUAL_GOODS_MOVEMENT_DATE", "Actual Goods Movemnet Date"},
+				        {"SERVICE_RENDERED_DATE", "Service Rendered Date"},
+				        {"IMPLANT_DATE", "Implant Date"},
+				        {"PHYSICIAN", "Physician"},
+				        {"INVOICED_QTY_DOC_UOM", "Invoiced Qty( Doc UOM)"},
+				        {"INVOICED_QTY_BASE_UOM", "Invoiced Qty( Base UOM)"},
+				        {"ORIG_QTY_DOC_UOM", "Original Qty( Doc UOM)"},
+				        {"ORIG_QTY_BASE_UOM", "Original Qty( Base UOM)"},
+				        {"EXTENDED_PRICE_NETWR", "Extended Net Price"},
+				        {"EXTENDED_PRICE", "Extended Price"},
+				        {"EXCHANGE_RATE", "Exchange Rate"},
+				        {"EXTENDED_PRICE_LOCAL_CURR", "Extended Price(Local Curr)"},
+				        {"EXTENDED_COST", "Extended Cost"},
+				        {"DOCUMENT_CURRENCY_CODE", "Document Currency Code"},
+				        {"FUNCTIONAL_CURRENCY_CODE", "FC Code"},
+				        {"LIST_PRICE", "List Price"},
+				        {"UNIT_COST", "Unit Cost"},
+				        {"LOT_BATCH", "Batch Number"},
+				        {"MARKET_SEGMENT_CODE", "Market Segment Code"},
+				        {"JDE_MARKET_SEGMENT", "JDE Market Segment"},
+				        {"MARKET_SEGMENT_DESC", "Market Segment Description"},
+				        {"BILLING_CATEGORY", "Billing Category"},
+				        {"SD_DOCUMENT_CATEGORY", "SD Document Category"},
+				        {"SALES_DOCUMENT_ITEM_CATEGORY", "Sales Document Item Category"},
+				        {"LIST_PRICE_CURRENCY", "List Price Currency"},
+				        {"LIST_PRICE_QTY", "List Price Quantity"},
+				        {"LIST_PRICE_UOM", "List Price UOM"},
+				        {"RESTOCK_FEE", "Restock Fee"},
+				        {"UNIT_COST_CURRENCY", "Unit Cost Currency"},
+				        {"UNIT_COST_QTY", "Unit Cost Quantity"},
+				        {"UNIT_COST_UOM", "Unit Cost UOM"},
+				        {"DOC_UOM", "Document UOM"},
+				        {"BASE_UOM", "Base UOM Code"},
+				        {"BASE_UOM_CONV_NUM", "Base UOM Conversion  Numerator"},
+				        {"BASE_UOM_CONV_DEN", "Base UOM Conversion Denominator"},
+				        {"PRICING_RULE_CODE", "Pricing Rule Code"},
+				        {"TMC_PRICING_RULE_DESC", "TMC Pricing Rule Description"},
+				        {"MANUAL_PRICING_CHANGE", "Manual Pricing Change"},
+				        {"ADJUSTMENT_CODE", "Adjustment Code"},
+				        {"BILLING_DOCUMENT_CANCELLED", "Billing Document Cancelled"},
+				        {"PRICING_PROCEDURE_CODE", "Pricing Procedure Code"},
+				        {"NUMBER_OF_DOC_CONDITION", "Number of Document Conditions"},
+				        {"POSTING_PERIOD", "Posting Period"},
+				        {"POSTING_STATUS", "Posting Status"},
+				        {"CREATED_BY", "Created By"},
+				        {"ACCT_ASSIGNMENT_GROUP_MAT_CODE", "Account Assignment Group Material Code"},
+				        {"ACCT_ASSIGNMENT_GROUP_CUST_CODE", "Account Assignment Group Customer Code"},
+				        {"ORDER_REASON", "Sales Order Reason"},
+				        {"SERIAL_NUMBER", "Serial Number"},
+				        {"SO_REFERENCE_DOC_NO", "Sales Order Reference Document Number"},
+				        {"SO_REFERENC_DOC_LINE", "Sales Order Reference Document Line"},
+				        {"TAXABLE_BASE", "Taxable Base"},
+				        {"NON_TAXABLE_BASE", "Non-Taxable Base"},
+				        {"EXEMPT_AMOUNT", "Exempt Amount"},
+				        {"SERVICE_CHARGE", "Service Charge"},
+				        {"DISCOUNT_RESTOCK", "Discount Restock"},
+				        {"FREIGHT", "Freight"},
+				        {"REBATE", "Rebate"},
+				        {"DELIVERY_CREATION_TS", "Delivery Creation Timestamp"},
+				        {"CONTRACT_TYPE", "Contract Type"},
+				        {"CONTRACT_NAME", "Contract Name"},
+				        {"CAPS_PRODUCT_GROUP_DESC", "CAPS Product Group Description"},
+				        {"CAPS_PRICE_RULE_DESC", "CAPS Price Rule Description"},
+				        {"EXTENDED_PRICE_ZSSP", "Extended Price ZSSP"},
+				        {"EXTENDED_PRICE_ZHWM", "Extended Price ZHWM"},
+				        {"EXTENDED_PRICE_ZSLP", "Extended Price ZSLP"},
+				        {"EXTENDED_PRICE_ZTIN", "Extended Price ZTIN"},
+				        {"EXTENDED_PRICE_ZSRV", "Extended Price ZSRV"},
+				        {"EXTENDED_PRICE_ZF01", "Extended Price ZF01"},
+				        {"PRODUCT_ORIGIN_COUNTRY", "Product Origin Country"},
+				        {"EXTENDED_PRICE_ZCON_DOC", "Extended Price ZCON Document"},
+				        {"EXTENDED_PRICE_ZGPO_DOC", "Extended Price ZGPO Document"},
+				        {"EXTENDED_PRICE_ZMAN_DOC", "Extended Price ZMAN Document"},
+				        {"PRICING_CONDITION_APPLIED", "Applied Pricing Condition"},
+				        {"MANUFACTURING_PLANT", "Manufacturing Plant"},
+				        {"MANUFACTURING_LOCATION_MVI", "Manufacturing Location (MVI)"},
+				        {"INCOTERMS_CODE", "Incoterms Code"},
+				        {"INCOTERMS_LOCATION1", "Incoterms Location"},
+				        {"ASSIGNMENT_NUMBER", "Assignment Number"},
+				        {"SPECIAL_PROCESSING_INDICATOR_CODE", "Special Processing Indicator Code"},
+				        {"SPECIAL_PROCESSING_INDICATOR_DESC", "Special Processing Indicator Description"},
+				        {"TRACKING_INFO", "Tracking Information"},
+				        {"EXT_PRICE_USD", "Extended Price (USD)"},
+				        {"EXT_PRICE_USD_PLANRATE_PY", "Extended Price (USD Plan Rate PY)"},
+				        {"EXT_PRICE_USD_PLANRATE_CY", "Extended Price (USD Plan Rate CY)"},
+				        {"EXT_PRICE_USD_PLANRATE_NY", "Extended Price (USD Plan Rate NY)"},
+				        {"EXT_PRICE_USD_MONTH_END_RATE", "Extended Price (USD Month-End Rate)"},
+				        {"EXT_PRICE_USD_MNTH_AVG_RATE", "Extended Price (USD Monthly Avg Rate)"},
+				        {"UNIT_PRICE_DOCUOM_USD", "Unit Price (Doc UOM, USD)"},
+				        {"UNIT_PRICE_DOCUOM_USD_PLANRATE_PY", "Unit Price (Doc UOM, USD Plan Rate PY)"},
+				        {"UNIT_PRICE_DOCUOM_USD_PLANRATE_CY", "Unit Price (Doc UOM, USD Plan Rate CY)"},
+				        {"UNIT_PRICE_DOCUOM_USD_PLANRATE_NY", "Unit Price (Doc UOM, USD Plan Rate NY)"},
+				        {"UNIT_PRICE_DOCUOM_USD_MONTH_END_RATE", "Unit Price (Doc UOM, USD Month-End Rate)"},
+				        {"UNIT_PRICE_DOCUOM_USD_MNTH_AVG_RATE", "Unit Price (Doc UOM, USD Monthly Avg Rate)"},
+				        {"UNIT_PRICE_BASEUOM_USD", "Unit Price (Base UOM, USD)"},
+				        {"UNIT_PRICE_BASEUOM_USD_PLANRATE_PY", "Unit Price (Base UOM, USD Plan Rate PY)"},
+				        {"UNIT_PRICE_BASEUOM_USD_PLANRATE_CY", "Unit Price (Base UOM, USD Plan Rate CY)"},
+				        {"UNIT_PRICE_BASEUOM_USD_PLANRATE_NY", "Unit Price (Base UOM, USD Plan Rate NY)"},
+				        {"UNIT_PRICE_BASEUOM_USD_MONTHEND_RATE", "Unit Price (Base UOM, USD Month-End Rate)"},
+				        {"UNIT_PRICE_BASEUOM_USD_MNTH_AVG_RATE", "Unit Price (Base UOM, USD Monthly Avg Rate)"},
+				        {"EXT_REBATE_USD", "Extended Rebate (USD)"},
+				        {"EXT_REBATE_USD_PLAN_RATE_PY", "Extended Rebate (USD Plan Rate PY)"},
+				        {"EXT_REBATE_USD_PLAN_RATE_CY", "Extended Rebate (USD Plan Rate CY)"},
+				        {"EXT_REBATE_USD_PLAN_RATE_NY", "Extended Rebate (USD Plan Rate NY)"},
+				        {"EXT_REBATE_USD_MONTHEND_RATE", "Extended Rebate (USD Month-End Rate)"},
+				        {"EXT_REBATE_USD_MNTH_AVG_RATE", "Extended Rebate (USD Monthly Avg Rate)"},
+				        {"EXT_DISCOUNT_USD", "Extended Discount (USD)"},
+				        {"EXT_DISCOUNT_USD_PLAN_RATE_PY", "Extended Discount (USD Plan Rate PY)"},
+				        {"EXT_DISCOUNT_USD_PLAN_RATE_CY", "Extended Discount (USD Plan Rate CY)"},
+				        {"EXT_DISCOUNT_USD_PLAN_RATE_NY", "Extended Discount (USD Plan Rate NY)"},
+				        {"EXT_DISCOUNT_USD_MONTHEND_RATE", "Extended Discount (USD Month-End Rate)"},
+				        {"EXT_DISCOUNT_USD_MNTH_AVG_RATE", "Extended Discount (USD Monthly Avg Rate)"},
+				        {"EXT_PRICE_FCURRENCY", "Extended Price (FC Currency)"},
+				        {"EXT_PRICE_FCURRENCY_PLAN_RATE_PY", "Extended Price (FC Currency Plan Rate PY)"},
+				        {"EXT_PRICE_FCURRENCY_PLAN_RATE_CY", "Extended Price (FC Currency Plan Rate CY)"},
+				        {"EXT_PRICE_FCURRENCY_PLAN_RATE_NY", "Extended Price (FC Currency Plan Rate NY)"},
+				        {"EXT_PRICE_FCURRENCY_MONTHEND_RATE", "Extended Price (FC Currency Month-End Rate)"},
+				        {"EXT_PRICE_FCURRENCY_MNTH_AVG_RATE", "Extended Price (FC Currency Monthly Avg Rate)"},
+				        {"UNIT_PRICE_DOCUOM_FCURRENCY", "Unit Price (Doc UOM, FC Currency)"},
+				        {"UNIT_PRICE_BASEUOM_FCURRENCY", "Unit Price (Base UOM, FC Currency)"},
+				        {"EXT_COST_FCURRENCY", "Extended Cost (FC Currency)"},
+				        {"UNIT_COST_BASEUOM_FCURRENCY", "Unit Cost (Base UOM, FC Currency)"},
+				        {"EXT_REBATE_FCURRENCY", "Extended Rebate (FC Currency)"},
+				        {"EXT_REBATE_FCURRENCY_PLAN_RATE_PY", "Extended Rebate (FC Currency Plan Rate PY)"},
+				        {"EXT_REBATE_FCURRENCY_PLAN_RATE_CY", "Extended Rebate (FC Currency Plan Rate CY)"},
+				        {"EXT_REBATE_FCURRENCY_PLAN_RATE_NY", "Extended Rebate (FC Currency Plan Rate NY)"},
+				        {"EXT_REBATE_FCURRENCY_MONTHEND_RATE", "Extended Rebate (FC Currency Month-End Rate)"},
+				        {"EXT_REBATE_FCURRENCY_MNTH_AVG_RATE", "Extended Rebate (FC Currency Monthly Avg Rate)"},
+				        {"EXT_DISCOUNT_FCURRENCY", "Extended Discount (FC Currency)"},
+				        {"EXT_DISCOUNT_FCURRENCY_PLAN_RATE_PY", "Extended Discount (FC Currency Plan Rate PY)"},
+				        {"EXT_DISCOUNT_FCURRENCY_PLAN_RATE_CY", "Extended Discount (FC Currency Plan Rate CY)"},
+				        {"EXT_DISCOUNT_FCURRENCY_PLAN_RATE_NY", "Extended Discount (FC Currency Plan Rate NY)"},
+				        {"EXT_DISCOUNT_FCURRENCY_MONTHEND_RATE", "Extended Discount (FC Currency Month-End Rate)"},
+				        {"EXT_DISCOUNT_FCURRENCY_MNTH_AVG_RATE", "Extended Discount (FC Currency Monthly Avg Rate)"},
+				        {"EXCHRATE_FCURRENCY_TO_USD", "Exchange Rate (FC Currency to USD)"},
+				        {"EXT_PRICE_TXCURRENCY", "Extended Price (TX Currency)"},
+				        {"UNIT_PRICE_DOCUOM_TXCURRENCY", "Unit Price (Doc UOM, TX Currency)"},
+				        {"UNIT_PRICE_BASEUOM_TXCURRENCY", "Unit Price (Base UOM, TX Currency)"},
+				        {"EXT_REBATE_TXCURRENCY", "Extended Rebate (TX Currency)"},
+				        {"EXT_DISCOUNT_TXCURRENCY", "Extended Discount (TX Currency)"},
+				        {"EXCHRATE_TXCURRENCY_TO_USD", "Exchange Rate to USD (TX Currency)"},
+				        {"TAX_AMOUNT", "Tax Amount"},
+				        {"REVENUE_TYPE", "Revenue Type"},
+				        {"BILLING_DOC_TYPE", "Billing Document Type Code"},
+				        {"BILLING_DOC_TYPE_DESC", "Billing Document Type Description"},
+				        {"SALES_ORDER_TYPE", "Sales Order Type Code"},
+				        {"SALES_ORDER_TYPE_DESC", "Sales Order Type Description"},
+				        {"PURCHASE_ORDER_TYPE", "Purchase Order Type Code"},
+				        {"PURCHASE_ORDER_TYPE_DESC", "Purchase Order Type Description"},
+				        {"BILLING_DATE", "Billing Date"},
+				        {"REQUEST_DATE", "Request Date"},
+				        {"SALES_ORDER_DATE", "Sales Order Date"},
+				        {"DELIVERY_CREATION_DATE", "Delivery Creation Date"},
+				        {"PICK_DATE", "Pick Date"},
+				        {"DATASOURCE", "Datasource"},
+				        {"EXT_COST_MANUFACTURING_USD", "Extended Cost Manufacturing USD"},
+				        {"UNIT_COST_MANUFACTURING_USD", "Unit Cost Manufacturing USD"},
+				        {"EXT_COST_LEGAL_USD", "Extended Cost Legal USD"},
+				        {"EXT_COST_PLANRATE_USD_CY", "Extended Cost Plan Rate USD CY"},
+				        {"UNIT_COST_LEGAL_USD", "Unit Cost Legal USD"},
+				        {"UNIT_COST_PLANRATE_USD_CY", "Unit Cost Plan Rate USD CY"}
+				    },MissingField.Ignore),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Renamed Columns",{{"Datasource", "Data Source"}, {"Document Currency Code", "Document Currency Code"}, {"FC Code", "Functional Currency Code"}, {"DELIVERY_SHIPPING_CONDITION", "Shipping Condition Type Code"}, {"DELIVERY_SHIPPING_CONDITION_DESC", "Shipping Condition Type Description"}, {"Base UOM Code", "Base UOM"}, {"Billing Document Type Code", "Billing  Document Type Code"}, {"Billing Document Type Description", "Billing Document Type Description"}, {"Actual Goods Movemnet Date", "Actual Goods Movement Date"}},
+				        MissingField.Ignore),
+				    #"Renamed Columns 1" = Table.RenameColumns(#"Renamed Columns1",{{"Manufacturing Location (MVI)", "Manufacturing Location"}, {"Base UOM Conversion  Numerator", "Base UOM Conversion Numerator"}, {"Billing  Document Type Code", "Billing Document Type Code"}}),
+				    #"Renamed Columns 2" = Table.RenameColumns(#"Renamed Columns 1", {{"Purchase Order Document Number", "Customer PO Number"}}),
+				    #"Renamed Columns 3" = Table.RenameColumns(#"Renamed Columns 2", {{"USAGE_INDICATOR", "Usage Indicator"}}),
+				    #"Renamed Columns 4" = Table.RenameColumns(#"Renamed Columns 3", {{"USAGE_INDICATOR_DESC", "Usage Indicator Description"}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Renamed Columns 4",{"Extended Price ZCON Document"}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Removed Columns",{
+				        "DW_SALES_INVOICE_KEY", "DW_SALES_ORG_KEY", "DW_SALES_CHANNEL_KEY", "DW_PLANT_KEY", 
+				        "DW_COMPANY_ORG_KEY", "DW_PROFIT_CENTER_KEY", "DW_DOC_CURRENCY_KEY", "DW_FUNC_CURRENCY_KEY", 
+				        "DW_SOLDTO_CUSTOMER_KEY", "DW_SHIPTO_CUSTOMER_KEY", "DW_PAYER_CUSTOMER_KEY", "DW_BILLTO_CUSTOMER_KEY", 
+				        "DW_FCS_EMPLOYEE_CUSTOMER_KEY", "DW_PRODUCT_KEY", "DW_SALES_ORDER_TYPE_KEY", "DW_BILLING_DOC_TYPE_KEY", 
+				        "DW_CUSTOMER_MASTER_GPO_KEY", "DW_INVOICE_DATE_KEY", "DW_BILLING_DATE_KEY", "DW_SALES_ORDER_DATE_KEY", 
+				        "DW_REQUEST_DATE_KEY", "DW_EXPIRY_DATE_KEY", "Sales Order Number", "Sales Order Line", 
+				        "Data Source", "Sales Order Status", "Revenue Type", "Sales Order Type Code", 
+				        "Sales Order Type Description", "Billing Document Type Code", "Billing Document Type Description", 
+				        "Purchase Order Type Code", "Purchase Order Type Description", "Billing Date", "Delivery Creation Date", 
+				        "Request Date", "Sales Order Date", "Billing Document Number", "Billing Line Number", 
+				        "Customer PO Number", "Delivery Document Number", "Delivery Line Number", "Actual Goods Movement Date", 
+				        "Invoiced Qty( Doc UOM)", "Invoiced Qty( Base UOM)", "Original Qty( Doc UOM)", "Extended Cost", 
+				        "Document Currency Code", "Functional Currency Code", "List Price", "Unit Cost", "Batch Number", 
+				        "Market Segment Code", "Billing Category", "Restock Fee", "Unit Cost Currency", "Unit Cost Quantity", 
+				        "Unit Cost UOM", "Document UOM", "Base UOM", "Sales Order Reason", "Tax Amount", "Discount Restock", 
+				        "Extended Price (USD)", "Extended Price (USD Plan Rate PY)", "Extended Price (USD Plan Rate CY)", 
+				        "Extended Price (USD Plan Rate NY)", "Extended Price (USD Month-End Rate)", "Extended Price (USD Monthly Avg Rate)", 
+				        "Unit Price (Doc UOM, USD)", "Unit Price (Doc UOM, USD Plan Rate PY)", "Unit Price (Doc UOM, USD Plan Rate CY)", 
+				        "Unit Price (Doc UOM, USD Plan Rate NY)", "Unit Price (Doc UOM, USD Month-End Rate)", "Unit Price (Doc UOM, USD Monthly Avg Rate)", 
+				        "Unit Price (Base UOM, USD)", "Unit Price (Base UOM, USD Plan Rate PY)", "Unit Price (Base UOM, USD Plan Rate CY)", 
+				        "Unit Price (Base UOM, USD Plan Rate NY)", "Unit Price (Base UOM, USD Month-End Rate)", "Unit Price (Base UOM, USD Monthly Avg Rate)", 
+				        "Extended Rebate (USD)", "Extended Rebate (USD Plan Rate PY)", "Extended Rebate (USD Plan Rate CY)", 
+				        "Extended Rebate (USD Plan Rate NY)", "Extended Rebate (USD Month-End Rate)", "Extended Rebate (USD Monthly Avg Rate)", 
+				        "Extended Discount (USD)", "Extended Discount (USD Plan Rate PY)", "Extended Discount (USD Plan Rate CY)", 
+				        "Extended Discount (USD Plan Rate NY)", "Extended Discount (USD Month-End Rate)", "Extended Discount (USD Monthly Avg Rate)", 
+				        "EXT_COST_USD", "UNIT_COST_BASEUOM_USD", "Extended Price (FC Currency)", "Extended Price (FC Currency Plan Rate PY)", 
+				        "Extended Price (FC Currency Plan Rate CY)", "Extended Price (FC Currency Plan Rate NY)", "Extended Price (FC Currency Month-End Rate)", 
+				        "Extended Price (FC Currency Monthly Avg Rate)", "Unit Price (Doc UOM, FC Currency)", "Unit Price (Base UOM, FC Currency)", 
+				        "Extended Cost (FC Currency)", "Unit Cost (Base UOM, FC Currency)", "Extended Rebate (FC Currency)", 
+				        "Extended Rebate (FC Currency Plan Rate PY)", "Extended Rebate (FC Currency Plan Rate CY)", "Extended Rebate (FC Currency Plan Rate NY)", 
+				        "Extended Rebate (FC Currency Month-End Rate)", "Extended Rebate (FC Currency Monthly Avg Rate)", "Extended Discount (FC Currency)", 
+				        "Extended Discount (FC Currency Plan Rate PY)", "Extended Discount (FC Currency Plan Rate CY)", "Extended Discount (FC Currency Plan Rate NY)", 
+				        "Extended Discount (FC Currency Month-End Rate)", "Extended Discount (FC Currency Monthly Avg Rate)", "Exchange Rate (FC Currency to USD)", 
+				        "Extended Price (TX Currency)", "Unit Price (Doc UOM, TX Currency)", "Unit Price (Base UOM, TX Currency)", 
+				        "Extended Rebate (TX Currency)", "Extended Discount (TX Currency)", "Exchange Rate to USD (TX Currency)", 
+				        "Extended Cost Manufacturing USD", "Unit Cost Manufacturing USD", "Unit Cost Plan Rate USD CY", 
+				        "Extended Cost Plan Rate USD CY", "UNIT_COST_PLANRATE_USD_FY", "EXT_COST_PLANRATE_USD_FY", 
+				        "Extended Cost Legal USD", "Unit Cost Legal USD", "Original Qty( Base UOM)", "Rebate", "Freight", 
+				        "Exchange Rate", "Extended Net Price", "Extended Price", "Extended Price(Local Curr)", 
+				        "Usage Indicator", "Usage Indicator Description"
+				    },
+				        MissingField.Ignore),
+				    #"Renamed Columns2" = Table.RenameColumns(#"Removed Other Columns",{{"Unit Cost Manufacturing USD", "Unit Cost Manufacturing USD $"}, {"Unit Cost Plan Rate USD CY", "Unit Cost Plan Rate USD CY $"}},
+				        MissingField.Ignore)
+				in
+				    #"Renamed Columns2"
+				```
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

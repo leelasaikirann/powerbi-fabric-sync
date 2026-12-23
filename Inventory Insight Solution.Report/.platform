@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Inventory Insight Solution"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "130fac87-0ce6-bef1-4cd0-0d89563027ec"
+  }
+}

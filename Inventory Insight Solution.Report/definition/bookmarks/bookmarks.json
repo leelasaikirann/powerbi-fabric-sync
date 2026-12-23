@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "49bc17455697fb03ee59"
+    },
+    {
+      "name": "809f4c80c4a33c217a20"
+    },
+    {
+      "name": "5526eab242f271db7ab2",
+      "displayName": "Shelf Life",
+      "children": [
+        "13676c895700ed00a6e4",
+        "063e8aa321ccd6ea707c"
+      ]
+    },
+    {
+      "name": "a8c7e1f4d9b23056c101",
+      "displayName": "Inventory Aging",
+      "children": [
+        "1f0a26e4ee670e46e153",
+        "c53904ac02a1970abe1b"
+      ]
+    },
+    {
+      "name": "7a6887c5fd80cb2fc463"
+    },
+    {
+      "name": "2ae74148add32540492f"
+    },
+    {
+      "name": "0f14c4fd54bce402ff5f"
+    },
+    {
+      "name": "29d7c194c2cc0bb56be0"
+    },
+    {
+      "name": "f4e44db555b6c7b5d4aa"
+    }
+  ]
+}

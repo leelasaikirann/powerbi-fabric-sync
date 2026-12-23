@@ -1,0 +1,233 @@
+table 'Bin Storage'
+	lineageTag: 24fe8351-7497-4ab0-9442-f81e370901b5
+
+	column DW_BIN_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3cc99cbb-c36b-4f44-909d-0d7f0271a7a8
+		summarizeBy: none
+		sourceColumn: DW_BIN_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEGRATION_ID
+		dataType: string
+		isHidden
+		lineageTag: 60752a34-8cc2-4e2f-97d3-4c757cd58f92
+		summarizeBy: none
+		sourceColumn: INTEGRATION_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOURCE_SYSTEM_NAME
+		dataType: string
+		isHidden
+		lineageTag: b92fbb2c-945e-43c6-8243-1b524edc3418
+		summarizeBy: none
+		sourceColumn: SOURCE_SYSTEM_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b8790ead-b0a5-4a0f-b027-2f261409d4a9
+		summarizeBy: count
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: 4fb8dbf5-5e75-421c-814b-1afba2064a81
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 914782d2-c861-4ed9-837e-6c10f49ecb93
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 08a38209-1476-4027-8b68-d3dbe4d57430
+			defaultHierarchy: LocalDateTable_da6547ed-88ca-4563-8d1f-7fd7c0948c08.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: edc03950-aa7b-4e2a-95ed-e9322a0d0262
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 2133d562-fecb-4f3d-a054-06e8315532c6
+			defaultHierarchy: LocalDateTable_7b606d03-b308-49fa-b8b2-e934d262ae70.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Domain Name'
+		dataType: string
+		lineageTag: d0075741-dff7-45a8-bb78-dbb86e8d35ba
+		summarizeBy: none
+		sourceColumn: Domain Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Warehouse Number'
+		dataType: string
+		lineageTag: e3cbea7e-733d-448d-9e20-f5c9ac3b61ca
+		summarizeBy: none
+		sourceColumn: Bin Warehouse Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Storage Type Code'
+		dataType: string
+		lineageTag: 4678d259-8be4-40ce-8062-f0454eaf4063
+		summarizeBy: none
+		sourceColumn: Bin Storage Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Storage Type Description'
+		dataType: string
+		lineageTag: 7c013380-1b6f-4863-b9de-4811763b0d8b
+		summarizeBy: none
+		sourceColumn: Bin Storage Type Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Storage Section Code'
+		dataType: string
+		lineageTag: 02544b2d-105c-46e5-bbcc-2dbd9daa6135
+		summarizeBy: none
+		sourceColumn: Bin Storage Section Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Storage Section Description'
+		dataType: string
+		lineageTag: 2408cc26-86d0-4c0c-9ce3-781d40853233
+		summarizeBy: none
+		sourceColumn: Bin Storage Section Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Code'
+		dataType: string
+		lineageTag: e73c0e63-9018-4404-9b91-200b663f415e
+		summarizeBy: none
+		sourceColumn: Bin Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Type'
+		dataType: string
+		lineageTag: 34e6a4f5-0e13-4817-bf55-28b58f13a9e7
+		summarizeBy: none
+		sourceColumn: Bin Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Max Capacity'
+		dataType: double
+		lineageTag: e87c1159-8ac0-4bbd-afb5-146a5a478e80
+		summarizeBy: sum
+		sourceColumn: Bin Max Capacity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Bin Capacity UOM'
+		dataType: string
+		lineageTag: a1c488dc-7d8d-4a9b-9acb-9d50a0a305e1
+		summarizeBy: none
+		sourceColumn: Bin Capacity UOM
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Is Empty'
+		dataType: string
+		lineageTag: 2e1e5b7f-5b01-4ca1-875d-dfa0bd01b8f3
+		summarizeBy: none
+		sourceColumn: Bin Is Empty
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Is Blocked'
+		dataType: string
+		lineageTag: a1744395-51c8-4108-a1cf-fcd91a0bb565
+		summarizeBy: none
+		sourceColumn: Bin Is Blocked
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bin Product Division'
+		dataType: string
+		lineageTag: 482d90a0-d7a2-403a-be5e-f77d06b6d4c3
+		summarizeBy: none
+		sourceColumn: Bin Product Division
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Bin Storage' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com", "DWH"),
+				    dbo_D_BIN = Source{[Schema="dbo",Item="D_BIN"]}[Data],
+				
+				    #"Renamed Columns" = Table.RenameColumns(dbo_D_BIN, {
+				        {"BIN_CODE", "Bin Code"},
+				        {"BIN_TYPE", "Bin Type"},
+				        {"CAPACITY_UOM", "Bin Capacity UOM"},
+				        {"IS_BLOCKED", "Bin Is Blocked"},
+				        {"IS_EMPTY", "Bin Is Empty"},
+				        {"MAX_CAPACITY", "Bin Max Capacity"},
+				        {"PRODUCT_DIVISION", "Bin Product Division"},
+				        {"STORAGE_SECTION", "Bin Storage Section Code"},
+				        {"STORAGE_SECTION_DESC", "Bin Storage Section Description"},
+				        {"STORAGE_TYPE", "Bin Storage Type Code"},
+				        {"STORAGE_TYPE_DESC", "Bin Storage Type Description"},
+				        {"WAREHOUSE_NUM", "Bin Warehouse Number"},
+				        {"Domain", "Domain Name"}
+				    }, MissingField.Ignore)
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

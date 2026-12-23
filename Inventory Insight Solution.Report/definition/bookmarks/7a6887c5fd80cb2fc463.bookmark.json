@@ -1,0 +1,1388 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "donut chart visual",
+  "name": "7a6887c5fd80cb2fc463",
+  "options": {
+    "targetVisualNames": [],
+    "suppressData": true,
+    "preserveNewVisualVisibility": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "fa6171aca8ccb0e2b290",
+    "sections": {
+      "fa6171aca8ccb0e2b290": {
+        "filters": {
+          "byExpr": [
+            {
+              "name": "e0db295ce6fb4eac8830",
+              "type": "Categorical",
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "c",
+                    "Entity": "Customer",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "Not": {
+                        "Expression": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "c"
+                                    }
+                                  },
+                                  "Property": "Area Description"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customer"
+                    }
+                  },
+                  "Property": "Area Description"
+                }
+              },
+              "howCreated": 1
+            }
+          ]
+        },
+        "visualContainers": {
+          "0e79f65db940acfecb73": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0fe71ffedd03b2528ff5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Name"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Name"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "1466025d58a8b390a3fa": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "17afb00a845b308c4026": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "a9cefd4aa09a7a3276d9",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Days on Hand (DOH)"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "2470f516415e6845173b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "3d02e1a04e1766702e3b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Customer"
+                        }
+                      },
+                      "Property": "Area Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Customer"
+                        }
+                      },
+                      "Property": "Area Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "38808b7036a054806b40": {
+            "singleVisual": {
+              "visualType": "clusteredColumnChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PRODUCT"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  }
+                ]
+              },
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "3baa305e2c32c182bc71": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "3d3dc0e364471f71a748": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "40464491e0afc6acf07e": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "42c3665ef7e344948d2b": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "445ab3deef306a6262fe": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "b8259cb8d24d8915c650",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Active Trunk Reps"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "4da1e7c9f5c637a3e7d4": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "5b3a5dfff3072c3cc57a": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "5bfbae77d7405ea51321": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "5f1d2b81021c89fae76f": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "77e09927d2aa0d1c4c84",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "5fb4185b5161d6a5096b": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "61dc57d778ac3b6d983c": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "6e46fca7ea7402b75667": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "760a99aa2cc1af3c38fd": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8cc5d60f427e7f172a62",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Product Material Group"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "af40de80b834e5171811",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4f9d8cc4e4bf06dfb378",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Inventory Turns"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "14dbbed9a2b6a47a7711",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Product"
+                            }
+                          },
+                          "Property": "Product Trunk Turns Status"
+                        }
+                      },
+                      "Function": 3
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "150dae920b9b0311a588",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Days on Hand (DOH)"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "927b64af43f50f476e02",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Dead Stock Rate %"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "pivotTable",
+              "objects": {},
+              "activeProjections": {
+                "Rows": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Product Material Group"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "768e0b6d710f5b0b8271": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "1cb9acd591bf0fcca4f3",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "TS Turns"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "7a18e6ac07a242091e03": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "f636a7d9a7ce89d94f56",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "253724699934bbfb256e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Dead Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "89352963763280d3c5e3",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "donutChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "7ef15eaec9e11f320a8f": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "4169118ac0af9fc7fcf7",
+                  "type": "TopN",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "0",
+                        "Entity": "04 Inventory Balance",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "subquery",
+                        "Expression": {
+                          "Subquery": {
+                            "Query": {
+                              "Version": 2,
+                              "From": [
+                                {
+                                  "Name": "0",
+                                  "Entity": "04 Inventory Balance",
+                                  "Type": 0
+                                },
+                                {
+                                  "Name": "01",
+                                  "Entity": "00 Inventory Turns Global Calculated Measures",
+                                  "Type": 0
+                                }
+                              ],
+                              "Select": [
+                                {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "0"
+                                      }
+                                    },
+                                    "Property": "MANUFACTURING_PLANT"
+                                  },
+                                  "Name": "field"
+                                }
+                              ],
+                              "OrderBy": [
+                                {
+                                  "Direction": 2,
+                                  "Expression": {
+                                    "Measure": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "01"
+                                        }
+                                      },
+                                      "Property": "Trunk Stock Value USD"
+                                    }
+                                  }
+                                }
+                              ],
+                              "Top": 5
+                            }
+                          }
+                        },
+                        "Type": 2
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "0"
+                                    }
+                                  },
+                                  "Property": "MANUFACTURING_PLANT"
+                                }
+                              }
+                            ],
+                            "Table": {
+                              "SourceRef": {
+                                "Source": "subquery"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "04 Inventory Balance"
+                        }
+                      },
+                      "Property": "MANUFACTURING_PLANT"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "dc1afdbacc518e618372",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "480b74c0defbe53148ac",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Name"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "9204dc73f2c3517f57fc": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "dbb0b06e1a81dbea7a29",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock On Hand Units"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "99f975b32249d5be652a": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9c7cb185236351d6e21c",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "04 Inventory Balance"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "Fiscal Period Label"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Month"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d69c124974ccc59cd2c0",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock On Hand Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ca04d0bda1faf0d69bed",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Inventory Turns"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ee4ced81c8273f7e76dc",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Days on Hand (DOH)"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7973fc5da45ab7ca8e00",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Dead Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ef9bab206cd9ebac1482",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "lineChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "04 Inventory Balance"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "Fiscal Period Label"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Month"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "9ba3edc2113d891dc5d5": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "a9103d5e8f77c7e930b3": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "ab1f2e217ec197982e33": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "f10d41552118e2fd7c55",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Avg value per Rep USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "abd9984c84b6f63ff5bf": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "947d36e9c4f9cf571f4a",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "b31a101b0effb5408410": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "b831412dc90f5096b3f2": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "ba4874ed48948f1d7c11": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "bc6f8d7c99a33225b89f": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "c38513d9910e5692c9e3": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "c43d3e004f942bb9add9": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "c9d4aedfa42934c110b3": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "4e976324ed0586c9bdce",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Dead Stock Rate %"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "d1ca84069d788c55eb29": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "d7960351cfb0637f7643": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6b285ab17960e90249b8",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Expiring 0-180 USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "ddc23bfc7fafac3ce1ac": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "c7513ad2674707025800",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "04 Inventory Balance"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "Fiscal Period Label"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "l",
+                                "Entity": "LocalDateTable_3340b5d6-4d35-4051-8269-eb07e6a82075",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "l"
+                                            }
+                                          },
+                                          "Property": "Year"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "2026L"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "04 Inventory Balance"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "Fiscal Period Label"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Values": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "04 Inventory Balance"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "Fiscal Period Label"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  }
+                ]
+              },
+              "cachedFilterDisplayItems": [
+                {
+                  "id": {
+                    "scopeId": {
+                      "Comparison": {
+                        "ComparisonKind": 0,
+                        "Left": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "LocalDateTable_3340b5d6-4d35-4051-8269-eb07e6a82075"
+                              }
+                            },
+                            "Property": "Year"
+                          }
+                        },
+                        "Right": {
+                          "Literal": {
+                            "Value": "2026L"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "displayName": "2026"
+                }
+              ]
+            }
+          },
+          "f058f478ff0556751f56": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "f94e42e786d52704525c": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "fa0b25390e6284baba07": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0b6b3ec3879ff79acd76",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c1185009550eadb94930",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9bc82dc02f16c0a734fb",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Trunk Dead Stock Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredColumnChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  }
+                ]
+              },
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "true"
+                  }
+                }
+              },
+              "visible": {
+                "expr": {
+                  "Literal": {
+                    "Value": "true"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "a36511e8e805d3652116",
+  "displayName": "Pie Chart Drill Through",
+  "displayOption": "FitToPage",
+  "height": 500,
+  "width": 900,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "04a5f29f1faf4ac7068e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "00 Inventory Turns Global Calculated Measures"
+              }
+            },
+            "Property": "Turns Health Label"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "8421eb5720ff2d342646",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "9a42007bae6b89b9645f",
+        "boundFilter": "04a5f29f1faf4ac7068e",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "00 Inventory Turns Global Calculated Measures"
+              }
+            },
+            "Property": "Turns Health Label"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "type": "Drillthrough"
+}

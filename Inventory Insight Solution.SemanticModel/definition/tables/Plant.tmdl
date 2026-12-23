@@ -1,0 +1,299 @@
+table Plant
+	lineageTag: d8d558d1-4acc-4eed-913f-cad41c55bbf4
+
+	column DW_PLANT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c188e3c1-9cae-4c13-973b-af9ffb1fde0c
+		summarizeBy: none
+		sourceColumn: DW_PLANT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEGRATION_ID
+		dataType: string
+		isHidden
+		lineageTag: 013aaea1-7030-4bba-a276-e9155e3461e8
+		summarizeBy: none
+		sourceColumn: INTEGRATION_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Domain Name'
+		dataType: string
+		isHidden
+		lineageTag: c88ec8cf-f88b-40bf-960b-ca0af8abaa39
+		summarizeBy: none
+		sourceColumn: Domain Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Source System Name'
+		dataType: string
+		isHidden
+		lineageTag: b37adcc0-6078-48a9-a713-f527af9a8fe4
+		summarizeBy: none
+		sourceColumn: Source System Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: string
+		isHidden
+		lineageTag: 7254ba98-4884-43aa-9dfd-1525978670f7
+		summarizeBy: none
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: 3ffe83c4-6997-47b0-beaa-c46e22c65d7e
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: ea9793bc-b914-44b7-a84c-25ef97b4e907
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 639d897f-c9bd-449e-99e2-9a961de7a749
+			defaultHierarchy: LocalDateTable_1ec076c4-661e-429a-ab13-a86e28474199.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: a6a36e6e-e263-4228-b826-28580a0e96b1
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 3666813e-726a-49b4-8632-752072643fdb
+			defaultHierarchy: LocalDateTable_ee48be41-b4f8-454a-882b-c7e0c8fcc59c.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Plant Number'
+		dataType: string
+		lineageTag: 2907b545-9de6-4336-b2e4-f032070bc76f
+		summarizeBy: none
+		sourceColumn: Plant Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Name'
+		dataType: string
+		lineageTag: 8a660172-9238-4653-bb29-97b0c8f8c23b
+		summarizeBy: none
+		sourceColumn: Plant Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Additional Name'
+		dataType: string
+		isHidden
+		lineageTag: 44de09db-a6ae-4054-a85e-33ad6e3cca9e
+		summarizeBy: none
+		sourceColumn: Plant Additional Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Description'
+		dataType: string
+		isHidden
+		lineageTag: 9c12c013-369d-49cd-a427-cab5e72ee807
+		summarizeBy: none
+		sourceColumn: Plant Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Physical Location'
+		dataType: string
+		lineageTag: 6681415f-9396-470a-bc18-28bed7c9ae41
+		summarizeBy: none
+		sourceColumn: Plant Physical Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Street Address'
+		dataType: string
+		lineageTag: c6fe5b5d-285a-4449-80bd-1a7b133685fe
+		summarizeBy: none
+		sourceColumn: Plant Street Address
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Po Box'
+		dataType: string
+		isHidden
+		lineageTag: 9103d74b-93b2-47ac-bd23-cac9cd04fdfa
+		summarizeBy: none
+		sourceColumn: Plant Po Box
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Postal Code'
+		dataType: string
+		lineageTag: 62f2362d-243d-4f6d-93bc-97c9a969a66e
+		summarizeBy: none
+		sourceColumn: Plant Postal Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant City'
+		dataType: string
+		lineageTag: 0338e3e3-67a4-444b-86af-e93daae17baf
+		summarizeBy: none
+		sourceColumn: Plant City
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant City Code'
+		dataType: string
+		isHidden
+		lineageTag: 80daf87b-3bef-495e-a1c9-aad585b52903
+		summarizeBy: none
+		sourceColumn: Plant City Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant County'
+		dataType: string
+		isHidden
+		lineageTag: e333b97e-d3b3-4f15-93ec-66fcfeac8325
+		summarizeBy: none
+		sourceColumn: Plant County
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Region'
+		dataType: string
+		isHidden
+		lineageTag: dfb51c4d-ef2c-4e83-b833-b866b3b4026f
+		summarizeBy: none
+		sourceColumn: Plant Region
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Region Descripition'
+		dataType: string
+		isHidden
+		lineageTag: 27fdca4c-7807-4d5e-aa24-739f3830484e
+		summarizeBy: none
+		sourceColumn: Plant Region Descripition
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Country Code'
+		dataType: string
+		lineageTag: 18da647f-ab1f-4ecb-ae68-e843ad3025eb
+		summarizeBy: none
+		sourceColumn: Plant Country Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Country Description'
+		dataType: string
+		lineageTag: e25c7bcd-d9ba-4f04-9906-752e8bd15661
+		summarizeBy: none
+		sourceColumn: Plant Country Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Plant Valuation Area'
+		dataType: string
+		isHidden
+		lineageTag: 53771ff6-c8a6-4a22-aec3-f4a1eb9eba11
+		summarizeBy: none
+		sourceColumn: Plant Valuation Area
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Plant = m
+		mode: import
+		source = ```
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name = "DWH"]}[Data],
+				    dbo_D_PLANT = DWH{[Schema = "dbo", Item = "D_PLANT"]}[Data],
+				  
+				    #"Renamed Columns" = Table.RenameColumns(
+				        dbo_D_PLANT,
+				        {
+				            {"PLANT_ID", "Plant Number"}, 
+				            {"PLANT_NAME", "Plant Name"},
+				            {"CITY", "Plant City"},
+				            {"CITY_CODE", "Plant City Code"}, 
+				            {"COUNTRY", "Plant Country Code"}, 
+				            {"COUNTY", "Plant County"}, 
+				            {"PHYSICAL_LOCATION", "Plant Physical Location"}, 
+				            {"PLANT_ADDITIONAL_NAME", "Plant Additional Name"}, 
+				            {"PO_BOX", "Plant Po Box"}, 
+				            {"POSTAL_CODE", "Plant Postal Code"},
+				            {"REGION", "Plant Region"}, 
+				            {"STREET_ADDRESS", "Plant Street Address"}, 
+				            {"VALUATION_AREA", "Plant Valuation Area"}, 
+				            {"COUNTRY_DESC", "Plant Country Description"},
+				            {"REGION_DESC", "Plant Region Descripition"},
+				            {"PLANT_DESC", "Plant Description"}
+				        },
+				        MissingField.Ignore
+				    ),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Renamed Columns",{{"DOMAIN_NAME", "Domain Name"}, {"SOURCE_SYSTEM_NAME", "Source System Name"}})
+				in
+				    #"Renamed Columns1"
+				```
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

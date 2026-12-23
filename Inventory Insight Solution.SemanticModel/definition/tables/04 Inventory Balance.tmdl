@@ -1,0 +1,1203 @@
+table '04 Inventory Balance'
+	lineageTag: 083bff5e-674e-46d9-98ad-108f7be5d364
+
+	column DW_INV_BALANCE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3d871921-105f-4eef-bdc2-6d9c64000a8e
+		summarizeBy: sum
+		sourceColumn: DW_INV_BALANCE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_COMPANY_ORG_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 38135703-0815-4616-ba0b-85ed169dc5cc
+		summarizeBy: none
+		sourceColumn: DW_COMPANY_ORG_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PLANT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 82e35f31-366d-4a49-b548-93d7561a4bd4
+		summarizeBy: none
+		sourceColumn: DW_PLANT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_STORAGE_LOCATION_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 157f0cb2-fc3f-4a00-9b6e-55b50358cf84
+		summarizeBy: none
+		sourceColumn: DW_STORAGE_LOCATION_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PRODUCT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fdc009bf-bbd9-45ad-a406-c7c21aa083a2
+		summarizeBy: none
+		sourceColumn: DW_PRODUCT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_BATCH_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d2ce6d43-4395-4147-9b35-21b57d766c5c
+		summarizeBy: none
+		sourceColumn: DW_BATCH_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ee3bf7ba-fb16-4854-95d9-d73b38706429
+		summarizeBy: none
+		sourceColumn: DW_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SUPPLIER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c34938af-1072-44c6-af6f-c16dff630b2f
+		summarizeBy: sum
+		sourceColumn: DW_SUPPLIER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_CURRENCY_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5884b41b-f540-4ab9-bc0a-736bb7127ada
+		summarizeBy: sum
+		sourceColumn: DW_CURRENCY_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_SALES_ORG_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 42197daa-bd3c-46dd-b17d-27b34964f678
+		summarizeBy: none
+		sourceColumn: DW_SALES_ORG_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_LOT_RECEIPT_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fc162a71-4dd8-4c71-b60a-4000ee60e358
+		summarizeBy: sum
+		sourceColumn: DW_LOT_RECEIPT_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_LOT_EXPIRE_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2843aa07-71cf-4bdf-a899-696eb5e67721
+		summarizeBy: sum
+		sourceColumn: DW_LOT_EXPIRE_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_CL_ATM_RM_HIERARCHY_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: bc26fbc6-86ff-4691-8a80-ca45dc6859e0
+		summarizeBy: sum
+		sourceColumn: DW_CL_ATM_RM_HIERARCHY_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Create Date'
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 65acecf9-0192-44ef-90e6-103328a18c38
+		summarizeBy: none
+		sourceColumn: Batch Create Date
+
+		variation Variation
+			isDefault
+			relationship: 0c9dfe43-c2cf-49f4-90a0-8664e159abf6
+			defaultHierarchy: LocalDateTable_449cbd63-0278-437d-9b55-427c51bec008.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Batch Manfacture Date'
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 1dd6eb7c-f595-462d-9c01-9931d819cdb8
+		summarizeBy: none
+		sourceColumn: Batch Manfacture Date
+
+		variation Variation
+			isDefault
+			relationship: 4091c73c-c64a-4d74-82d9-c0a567c730ac
+			defaultHierarchy: LocalDateTable_c9f07986-ce3d-4da8-bc88-522255dcd7e0.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MANUFACTURING_PLANT
+		dataType: string
+		isHidden
+		lineageTag: eb94af41-ebb8-4946-b903-c55ee2d9a46a
+		summarizeBy: none
+		sourceColumn: MANUFACTURING_PLANT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Division'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 2660503e-8868-4627-9f11-bad17b04ca8d
+		summarizeBy: none
+		sourceColumn: Product Division
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOCATION_CODE
+		dataType: string
+		isHidden
+		lineageTag: dc5ea631-f6b3-438c-8baf-4f5d892414e1
+		summarizeBy: none
+		sourceColumn: LOCATION_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOCATION_DESC
+		dataType: string
+		isHidden
+		lineageTag: 71f3ea3a-ae05-4f27-b48d-0e6086b8eb6c
+		summarizeBy: none
+		sourceColumn: LOCATION_DESC
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MV Consign Msg'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 13a83337-da4e-4b27-bb9d-6a26653d5afc
+		summarizeBy: none
+		sourceColumn: MV Consign Msg
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MV Consign Location Code'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: e703b529-9496-401e-9f3a-6251fe4f2625
+		summarizeBy: none
+		sourceColumn: MV Consign Location Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODUCT_REVISION
+		dataType: string
+		isHidden
+		lineageTag: 62aac49b-2318-4563-a662-fd2dc4eff3ef
+		summarizeBy: none
+		sourceColumn: PRODUCT_REVISION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODUCT_BATCH_REVISION
+		dataType: string
+		isHidden
+		lineageTag: 793240dc-caa2-4925-b33c-84245611d45b
+		summarizeBy: none
+		sourceColumn: PRODUCT_BATCH_REVISION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hiddenloc
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 045042b8-6ef0-4858-b190-e23c3007e7ac
+		summarizeBy: none
+		sourceColumn: Hiddenloc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quantity On Hand'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: d2539d43-53e2-4016-9645-5fe5e7465005
+		summarizeBy: sum
+		sourceColumn: Quantity On Hand
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Quantity In Transit'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 568a38e9-4955-4847-9174-7e70aa4d6815
+		summarizeBy: sum
+		sourceColumn: Quantity In Transit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Quantity Quality Inspection'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 28ae180d-3c28-402d-a8d5-eca6393db945
+		summarizeBy: sum
+		sourceColumn: Quantity Quality Inspection
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Quantity Blocked'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 98f7479a-78d7-4fd0-aea1-7247b8413140
+		summarizeBy: sum
+		sourceColumn: Quantity Blocked
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Quantity Blocked Returns'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 54b77ed1-1e7c-4b72-b860-f79986af1e33
+		summarizeBy: sum
+		sourceColumn: Quantity Blocked Returns
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Quantity Restricted Inventory'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: a4bec534-2866-4d46-b17e-e369c92a7bf8
+		summarizeBy: sum
+		sourceColumn: Quantity Restricted Inventory
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Quantity'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 5d7fe549-082d-4ddf-82aa-1d03fd0dc3b6
+		summarizeBy: sum
+		sourceColumn: Total Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PRIMARY_UOM
+		dataType: string
+		isHidden
+		lineageTag: 4eda4d5d-19f5-40fb-8f98-91f5b5165fb0
+		summarizeBy: none
+		sourceColumn: PRIMARY_UOM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOT_Z
+		dataType: string
+		isHidden
+		lineageTag: ac48aab1-2fe1-4a9f-b0cf-af19af61449c
+		summarizeBy: none
+		sourceColumn: LOT_Z
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOT_RESTRICTED_STATUS
+		dataType: string
+		isHidden
+		lineageTag: d1addd40-dd26-4b91-904e-f49ddd0b4ed2
+		summarizeBy: none
+		sourceColumn: LOT_RESTRICTED_STATUS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Lot
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 70dc6dd5-d0ae-499d-a7ac-b49564290bb0
+		summarizeBy: none
+		sourceColumn: Lot
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column MATERIAL_TYPE
+		dataType: string
+		isHidden
+		lineageTag: b9bfa541-ae34-4a67-8476-3ec18ca98120
+		summarizeBy: none
+		sourceColumn: MATERIAL_TYPE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type Code'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 8efce2e0-daf1-48f9-beff-4d24ad081069
+		summarizeBy: none
+		sourceColumn: Customer Type Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 8e1f5f33-eb41-43b8-810f-16a0379b2e16
+		summarizeBy: none
+		sourceColumn: Customer Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column FISCAL_YEAR
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f1f86918-b7fa-4d85-b7f3-fb246bc3bb36
+		summarizeBy: sum
+		sourceColumn: FISCAL_YEAR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column FISCAL_MONTH
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 217ee459-f17a-4a52-87c6-7675aff704e4
+		summarizeBy: sum
+		sourceColumn: FISCAL_MONTH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOT_RECEIPT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 9f764162-7060-4249-829b-ea353a799fc3
+		summarizeBy: none
+		sourceColumn: LOT_RECEIPT_DATE
+
+		variation Variation
+			isDefault
+			relationship: db8113f6-0a96-47ea-ae85-8f076b7d561b
+			defaultHierarchy: LocalDateTable_56f1eff8-83bc-4c68-a70e-8f70549b4f6c.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LOT_EXPIRE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: f27036e4-94b0-4aad-8767-e5d9b0989920
+		summarizeBy: none
+		sourceColumn: LOT_EXPIRE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 00e8a5c2-062a-4519-81f6-1044e60172db
+			defaultHierarchy: LocalDateTable_ba1aa30e-f260-4204-938a-0598c48b3d8e.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LOT_CREATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: a1e8e8da-002f-41c1-8341-403105c5794f
+		summarizeBy: none
+		sourceColumn: LOT_CREATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 474c8eae-4f7f-4a70-b21a-d8f13e7df460
+			defaultHierarchy: LocalDateTable_74968a80-5f4b-413c-88b6-31298ed6e15b.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Unit Value'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: cf93eaed-1ba1-4762-a907-f6ef5a06941f
+		summarizeBy: sum
+		sourceColumn: Unit Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Value Restricted Inventory'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 70c5efcc-84e7-4b31-8458-d271e5231e25
+		summarizeBy: sum
+		sourceColumn: Value Restricted Inventory
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Value On Hand'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: df45afad-4140-44e8-9ba8-8533ff8d5992
+		summarizeBy: sum
+		sourceColumn: Value On Hand
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Value Quality Inspection'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 129d945e-ef21-4a79-8fa6-705da446f5c6
+		summarizeBy: sum
+		sourceColumn: Value Quality Inspection
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Value Blocked'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 166a4984-a3a6-4d73-a340-8d5d9ddf1d59
+		summarizeBy: sum
+		sourceColumn: Value Blocked
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Value Blocked Returns'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: fb6035a1-0108-4b80-ad77-e03684813396
+		summarizeBy: sum
+		sourceColumn: Value Blocked Returns
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Value In Transit'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 5e42a9b1-c71f-4702-a49e-c3dcccf30fa0
+		summarizeBy: sum
+		sourceColumn: Value In Transit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Value'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: be03136b-2bdf-4675-99d0-f0180c4f2687
+		summarizeBy: sum
+		sourceColumn: Total Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Special Stock Indicator'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 08d88e68-5d05-41b4-bbba-8d0766b81eea
+		summarizeBy: none
+		sourceColumn: Special Stock Indicator
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: d1d54bab-e07b-4ec8-8e50-7eac5196da11
+		summarizeBy: none
+		sourceColumn: State
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: ea005dd8-4631-474b-a976-18fc6ccbbae0
+		summarizeBy: none
+		sourceColumn: Country
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUPPLIER_NAME
+		dataType: string
+		isHidden
+		lineageTag: 4d06de3c-c5ec-4fc1-a2ca-3dcb3391c63d
+		summarizeBy: none
+		sourceColumn: SUPPLIER_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sterilization LOT'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 77e72800-d847-4c31-9a6e-1feb0830b62c
+		summarizeBy: none
+		sourceColumn: Sterilization LOT
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Status'
+		dataType: string
+		isHidden
+		lineageTag: 8de914f9-5c5b-43cd-8808-9feaf00a05b8
+		summarizeBy: none
+		sourceColumn: Batch Status
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Revision
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 03ed197d-8bc2-424f-bd5a-094f6dbe7645
+		summarizeBy: none
+		sourceColumn: Revision
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Base UOM'
+		dataType: string
+		isHidden
+		lineageTag: dd6b012e-cdb6-42d7-913b-bb8a7ef6418c
+		summarizeBy: none
+		sourceColumn: Base UOM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Currency
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 88eae24a-d0bb-4e58-8d45-46fd8c9a937b
+		summarizeBy: none
+		sourceColumn: Currency
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODUCT_DESCRIPTION
+		dataType: string
+		isHidden
+		lineageTag: af853aa1-3a88-4502-bbd5-1a7b4147167c
+		summarizeBy: none
+		sourceColumn: PRODUCT_DESCRIPTION
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Purchasing Group'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 6143dc37-ca34-410d-aa26-8dcf3562627e
+		summarizeBy: none
+		sourceColumn: Purchasing Group
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Purchasing Group Name'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: f7716f20-732f-4477-b8ed-691eb855ef42
+		summarizeBy: none
+		sourceColumn: Purchasing Group Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUPPLIER_NAME_BATCH
+		dataType: string
+		isHidden
+		lineageTag: 751b5da4-598a-4248-8818-2648b2e57354
+		summarizeBy: none
+		sourceColumn: SUPPLIER_NAME_BATCH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column MATERIAL_NUM
+		dataType: string
+		isHidden
+		lineageTag: 9d257b78-c02f-44d6-b89e-178a48004750
+		summarizeBy: none
+		sourceColumn: MATERIAL_NUM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_NUM
+		dataType: string
+		isHidden
+		lineageTag: e1cee05d-7ee3-4b07-ac83-2427c8c5d7ff
+		summarizeBy: none
+		sourceColumn: CUSTOMER_NUM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUPPLIER_NUM
+		dataType: string
+		isHidden
+		lineageTag: 610ad148-a5fb-4676-b93f-afaf501280f8
+		summarizeBy: none
+		sourceColumn: SUPPLIER_NUM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vendor Batch Num'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 5296f878-bf5f-4c1f-b58f-918c8be4c45e
+		summarizeBy: none
+		sourceColumn: Vendor Batch Num
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUPPLIER_NUM_BATCH
+		dataType: string
+		isHidden
+		lineageTag: e5e45a01-851d-45cb-840e-895c9f88b2ff
+		summarizeBy: none
+		sourceColumn: SUPPLIER_NUM_BATCH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ABC Indicator'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 7e910fb2-2d30-43ac-b1c8-5af86b524e01
+		summarizeBy: none
+		sourceColumn: ABC Indicator
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Safety Target'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 450eda3a-c06c-4ed9-a201-c64f62752514
+		summarizeBy: sum
+		sourceColumn: Safety Target
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'MRP Controller Code'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: eb9d6f02-9e11-4aa7-a3b0-90e21965089b
+		summarizeBy: none
+		sourceColumn: MRP Controller Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MRP Controller Code Desc'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 3ed69b5f-b2c6-4ec3-a797-0e93d5de1f5a
+		summarizeBy: none
+		sourceColumn: MRP Controller Code Desc
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost Legal USD'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 3d40fe0c-47e5-41c8-b9c5-92219d6c16a5
+		summarizeBy: sum
+		sourceColumn: Unit Cost Legal USD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Cost Manufacturing USD $'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 1490965a-28d9-4188-9f64-31c47f59dd24
+		summarizeBy: sum
+		sourceColumn: Unit Cost Manufacturing USD $
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Unit Cost Legal (FC)'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 834e3c80-bd59-4b59-81f0-699d5b0d0e8d
+		summarizeBy: sum
+		sourceColumn: Unit Cost Legal (FC)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost Legal On Hand (FC)'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: 4f3b1a14-5362-4112-b4aa-f93c4bf0f940
+		summarizeBy: sum
+		sourceColumn: Extended Cost Legal On Hand (FC)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost Legal On Hand USD'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: bb6a68ca-0eda-4e91-ae4c-d7706813e995
+		summarizeBy: sum
+		sourceColumn: Extended Cost Legal On Hand USD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Extended Cost Manufacturing On Hand USD $'
+		dataType: double
+		displayFolder: Inventory Measures
+		lineageTag: ce5ec871-ed7b-447d-84ed-cebf518c6a32
+		summarizeBy: sum
+		sourceColumn: Extended Cost Manufacturing On Hand USD $
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column USD_STD_COST_MONTHEND
+		dataType: double
+		isHidden
+		lineageTag: 0c88d2dc-7ced-40b5-bcc3-9d4dc2cfd485
+		summarizeBy: sum
+		sourceColumn: USD_STD_COST_MONTHEND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Inventory Type'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: 1a6b0d00-5910-48f2-83f9-62687a0b3795
+		summarizeBy: none
+		sourceColumn: Inventory Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Record Type'
+		dataType: string
+		displayFolder: Inventory Details
+		lineageTag: bf6ae63e-9908-4098-8ccc-36266da5761d
+		summarizeBy: none
+		sourceColumn: Record Type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOURCE_SYSTEM_NAME
+		dataType: string
+		isHidden
+		lineageTag: da05edb4-ef45-4349-ae72-f0273ac9a74e
+		summarizeBy: none
+		sourceColumn: SOURCE_SYSTEM_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 55f9ef5c-d8e2-4f78-95a1-34052ed31e49
+		summarizeBy: count
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: f63145f7-e8b4-40ab-bbf1-f379c43e18e8
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 59214dc6-5e84-4d6a-9993-ea619725677e
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 19b04448-ef61-4f1d-a374-5aa058f6016e
+			defaultHierarchy: LocalDateTable_d8bc846c-6b95-4244-9771-52476f40ecb7.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: d830ec16-a1ff-4fb2-8ac5-35958746c354
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: cc830f42-1654-4b53-9b10-6546414fcd37
+			defaultHierarchy: LocalDateTable_7fecc169-c2cd-41c6-b479-e6a83d314a21.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Period Label' =
+			
+			FORMAT ( DATE ( '04 Inventory Balance'[FISCAL_YEAR], '04 Inventory Balance'[FISCAL_MONTH], 1 ), "yyyy-MM" )
+		dataType: dateTime
+		formatString: Long Date
+		displayFolder: Inventory Details
+		lineageTag: be0e3868-0543-4d3f-8613-4d75148afa11
+		summarizeBy: none
+
+		variation Variation
+			isDefault
+			relationship: b6aec29e-ab7f-4c45-9ee0-484333244605
+			defaultHierarchy: LocalDateTable_3340b5d6-4d35-4051-8269-eb07e6a82075.'Date Hierarchy'
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition '04 Inventory Balance' = m
+		mode: import
+		source = ```
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name = "DWH"]}[Data],
+				    dbo_F_INV_BALANCE = DWH{[Schema = "dbo", Item = "F_INV_BALANCE"]}[Data],
+				 
+				    RenamedColumns = Table.RenameColumns(
+				        dbo_F_INV_BALANCE,
+				        {
+				            {"BASE_UNIT_OF_MEASURE", "Base UOM"},
+				            {"BATCH_STATUS", "Batch Status"},
+				            {"DATASOURCE", "Datasource"},
+				            {"VENDOR_BATCH_NUM", "Vendor Batch Num"},
+				 
+				            {"EXT_COST_LEGAL_ONHAND_FCURRENCY", "Extended Cost Legal On Hand (FC)"},
+				            {"EXT_COST_LEGAL_ONHAND_USD", "Extended Cost Legal On Hand USD"},
+				            {"EXT_COST_MANUFACTURING_ONHAND_USD", "Extended Cost Manufacturing On Hand USD"},
+				            {"EXT_COST_PLANRATE_USD_CY", "Extended Cost USD (Plan Rate CY)"},
+				            {"EXT_COST_PLANRATE_USD_FY", "Extended Cost USD (Plan Rate FY)"},
+				 
+				            {"Manufacturing_plant", "Manufacturing Plant"},
+				            {"MV_CONSIGN_LOCATION_CODE", "MV Consign Location Code"},
+				            {"MV_CONSIGN_MSG", "MV Consign Msg"},
+				            {"PRODUCT_DIVISION", "Product Division"},
+				            {"PURCHASING_GROUP", "Purchasing Group"},
+				            {"PURCHASING_GROUP_NAME", "Purchasing Group Name"},
+				 
+				            {"QTY_BLOCKED", "Quantity Blocked"},
+				            {"QTY_BLOCKED_RETURNS", "Quantity Blocked Returns"},
+				            {"QTY_IN_TRANSIT", "Quantity In Transit"},
+				            {"QTY_ON_HAND", "Quantity On Hand"},
+				            {"QTY_QUALITY_INSPECTION", "Quantity Quality Inspection"},
+				            {"QTY_RESTRICTED_INVENTORY", "Quantity Restricted Inventory"},
+				            {"TOTAL_QTY", "Total Quantity"},
+				 
+				            {"RECORD_TYPE", "Record Type"},
+				            {"REVISION", "Revision"},
+				            {"SPECIAL_STOCK_INDICATOR", "Special Stock Indicator"},
+				            {"STERILIZATION_LOT", "Sterilization LOT"},
+				 
+				            {"TOTAL_VALUE", "Total Value"},
+				            {"TOTAL_VALUE_USD", "Total Value USD"},
+				            {"TOTAL_VALUE_USD_PlanRate_CY", "Total Value USD (Plan Rate CY)"},
+				            {"TOTAL_VALUE_USD_PlanRate_Mnth_Avg_Rate", "Total Value USD (Plan Rate Monthly Avg Rate)"},
+				            {"TOTAL_VALUE_USD_PlanRate_Month_End_Rate", "Total Value USD (Plan Rate Month-End Rate)"},
+				            {"TOTAL_VALUE_USD_PlanRate_NY", "Total Value USD (Plan Rate NY)"},
+				            {"TOTAL_VALUE_USD_PlanRate_PY", "Total Value USD (Plan Rate PY)"},
+				 
+				            {"UNIT_COST_LEGAL_FCURENCY", "Unit Cost Legal (FC)"},
+				            {"UNIT_COST_LEGAL_USD", "Unit Cost Legal USD"},
+				            {"UNIT_COST_MANUFACTURING_USD", "Unit Cost Manufacturing USD"},
+				            {"UNIT_COST_PLANRATE_USD_CY", "Unit Cost USD (Plan Rate CY)"},
+				            {"UNIT_COST_PLANRATE_USD_FY", "Unit Cost USD (Plan Rate FY)"},
+				 
+				            {"UNIT_VALUE", "Unit Value"},
+				 
+				            {"USD_Ext_AsOf_PriorMo_ME", "Extended USD As Of Prior Month End"},
+				            {"USD_Std_Cost_MonthEnd", "Standard Cost USD Month End"},
+				 
+				            {"VALUE_BLOCKED", "Value Blocked"},
+				            {"VALUE_BLOCKED_RETURNS", "Value Blocked Returns"},
+				            {"VALUE_BLOCKED_RETURNS_USD", "Value Blocked Returns USD"},
+				            {"VALUE_BLOCKED_RETURNS_USD_PlanRate_CY", "Value Blocked Returns USD (Plan Rate CY)"},
+				            {"VALUE_BLOCKED_RETURNS_USD_PlanRate_Mnth_Avg_Rate", "Value Blocked Returns USD (Plan Rate Monthly Avg Rate)"},
+				            {"VALUE_BLOCKED_RETURNS_USD_PlanRate_Month_End_Rate", "Value Blocked Returns USD (Plan Rate Month-End Rate)"},
+				            {"VALUE_BLOCKED_RETURNS_USD_PlanRate_NY", "Value Blocked Returns USD (Plan Rate NY)"},
+				            {"VALUE_BLOCKED_RETURNS_USD_PlanRate_PY", "Value Blocked Returns USD (Plan Rate PY)"},
+				 
+				            {"VALUE_BLOCKED_USD", "Value Blocked USD"},
+				            {"VALUE_BLOCKED_USD_PlanRate_CY", "Value Blocked USD (Plan Rate CY)"},
+				            {"VALUE_BLOCKED_USD_PlanRate_Mnth_Avg_Rate", "Value Blocked USD (Plan Rate Monthly Avg Rate)"},
+				            {"VALUE_BLOCKED_USD_PlanRate_Month_End_Rate", "Value Blocked USD (Plan Rate Month-End Rate)"},
+				            {"VALUE_BLOCKED_USD_PlanRate_NY", "Value Blocked USD (Plan Rate NY)"},
+				            {"VALUE_BLOCKED_USD_PlanRate_PY", "Value Blocked USD (Plan Rate PY)"},
+				 
+				            {"VALUE_IN_TRANSIT", "Value In Transit"},
+				            {"VALUE_IN_TRANSIT_USD", "Value In Transit USD"},
+				            {"VALUE_IN_TRANSIT_USD_PlanRate_CY", "Value In Transit USD (Plan Rate CY)"},
+				            {"VALUE_IN_TRANSIT_USD_PlanRate_Mnth_Avg_Rate", "Value In Transit USD (Plan Rate Monthly Avg Rate)"},
+				            {"VALUE_IN_TRANSIT_USD_PlanRate_Month_End_Rate", "Value In Transit USD (Plan Rate Month-End Rate)"},
+				            {"VALUE_IN_TRANSIT_USD_PlanRate_NY", "Value In Transit USD (Plan Rate NY)"},
+				            {"VALUE_IN_TRANSIT_USD_PlanRate_PY", "Value In Transit USD (Plan Rate PY)"},
+				 
+				            {"VALUE_ON_HAND", "Value On Hand"},
+				            {"VALUE_ON_HAND_USD", "Value On Hand USD"},
+				            {"VALUE_ON_HAND_USD_PlanRate_CY", "Value On Hand USD (Plan Rate CY)"},
+				            {"VALUE_ON_HAND_USD_PlanRate_Mnth_Avg_Rate", "Value On Hand USD (Plan Rate Monthly Avg Rate)"},
+				            {"VALUE_ON_HAND_USD_PlanRate_Month_End_Rate", "Value On Hand USD (Plan Rate Month-End Rate)"},
+				            {"VALUE_ON_HAND_USD_PlanRate_NY", "Value On Hand USD (Plan Rate NY)"},
+				            {"VALUE_ON_HAND_USD_PlanRate_PY", "Value On Hand USD (Plan Rate PY)"},
+				 
+				            {"VALUE_QUALITY_INSPECTION", "Value Quality Inspection"},
+				            {"VALUE_QUALITY_INSPECTION_USD", "Value Quality Inspection USD"},
+				            {"VALUE_QUALITY_INSPECTION_USD_PlanRate_CY", "Value Quality Inspection USD (Plan Rate CY)"},
+				            {"VALUE_QUALITY_INSPECTION_USD_PlanRate_Mnth_Avg_Rate", "Value Quality Inspection USD (Plan Rate Monthly Avg Rate)"},
+				            {"VALUE_QUALITY_INSPECTION_USD_PlanRate_Month_End_Rate", "Value Quality Inspection USD (Plan Rate Month-End Rate)"},
+				            {"VALUE_QUALITY_INSPECTION_USD_PlanRate_NY", "Value Quality Inspection USD (Plan Rate NY)"},
+				            {"VALUE_QUALITY_INSPECTION_USD_PlanRate_PY", "Value Quality Inspection USD (Plan Rate PY)"},
+				 
+				            {"VALUE_RESTRICTED_INVENTORY", "Value Restricted Inventory"},
+				            {"VALUE_RESTRICTED_INVENTORY_USD", "Value Restricted Inventory USD"},
+				            {"VALUE_RESTRICTED_INVENTORY_USD_PlanRate_CY", "Value Restricted Inventory USD (Plan Rate CY)"},
+				            {"VALUE_RESTRICTED_INVENTORY_USD_PlanRate_Mnth_Avg_Rate", "Value Restricted Inventory USD (Plan Rate Monthly Avg Rate)"},
+				            {"VALUE_RESTRICTED_INVENTORY_USD_PlanRate_Month_End_Rate", "Value Restricted Inventory USD (Plan Rate Month-End Rate)"},
+				            {"VALUE_RESTRICTED_INVENTORY_USD_PlanRate_NY", "Value Restricted Inventory USD (Plan Rate NY)"},
+				            {"VALUE_RESTRICTED_INVENTORY_USD_PlanRate_PY", "Value Restricted Inventory USD (Plan Rate PY)"},
+				            {"INVENTORY_TYPE", "Inventory Type"}
+				        },
+				        MissingField.Ignore
+				    ),
+				 
+				    #"Renamed Columns" =
+				        Table.RenameColumns(
+				            RenamedColumns,
+				            {{"ABC_INDICATOR", "ABC Indicator"}},
+				            MissingField.Ignore
+				        ),
+				 
+				    #"Renamed Columns 1" =
+				        Table.RenameColumns(
+				            #"Renamed Columns",
+				            {
+				                {"SAFETY_TARGET", "Safety Target"},
+				                {"MRP_CONTROLLER_DESC", "MRP Controller Name"},
+				                {"MRP_CONTROLLER_CODE", "MRP Controller Code"},
+				                {"Unit Cost Manufacturing USD", "Unit Cost Manufacturing USD $"},
+				                {"Extended Cost Manufacturing On Hand USD", "Extended Cost Manufacturing On Hand USD $"},
+				                {"Quantity On Hand", "Quantity On Hand"}
+				            },
+				            MissingField.Ignore
+				        ),
+				 
+				    #"Renamed Columns1" =
+				        Table.RenameColumns(
+				            #"Renamed Columns 1",
+				            {
+				                {"COUNTRY", "Country"},
+				                {"CURRENCY", "Currency"},
+				                {"LOT", "Lot"},
+				                {"HIDDENLOC", "Hiddenloc"},
+				                {"STATE", "State"}
+				            },
+				            MissingField.Ignore
+				        ),
+				    #"Renamed Columns2" = Table.RenameColumns(#"Renamed Columns1",{{"BATCH_CREATE_DATE", "Batch Create Date"}, {"BATCH_MANUFACTURE_DATE", "Batch Manfacture Date"}, {"CUSTOMER_TYPE", "Customer Type"}, {"CUSTOMER_TYPE_CODE", "Customer Type Code"}, {"MRP_CONTROLLER_CODE_DESC", "MRP Controller Code Desc"}})
+				in
+				    #"Renamed Columns2"
+				```
+
+	annotation PBI_ResultType = Table
+

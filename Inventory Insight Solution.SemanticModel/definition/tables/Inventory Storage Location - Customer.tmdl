@@ -1,0 +1,691 @@
+table 'Inventory Storage Location - Customer'
+	lineageTag: 6449f989-c878-449e-88d1-24ebaf6b094a
+
+	column DW_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dc7481cd-1632-47a2-af30-60b1e27b35b1
+		summarizeBy: none
+		sourceColumn: DW_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Integration ID'
+		dataType: string
+		lineageTag: 89f97bb1-90f7-42bf-9c05-e3da8cd43c94
+		summarizeBy: none
+		sourceColumn: Integration ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Domain
+		dataType: string
+		lineageTag: 5157d7b8-6b1e-41ff-8121-be853639b4d8
+		summarizeBy: none
+		sourceColumn: Domain
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Number'
+		dataType: string
+		lineageTag: 55a2a29f-9b07-4559-a1cf-1092a49b6c08
+		summarizeBy: none
+		sourceColumn: Customer Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name'
+		dataType: string
+		lineageTag: 3bf24215-de3e-4df4-8c93-18a0c93105a0
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name 2'
+		dataType: string
+		lineageTag: a9e19e41-1c00-403d-8b3f-e0e142d71e79
+		summarizeBy: none
+		sourceColumn: Customer Name 2
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name 3'
+		dataType: string
+		lineageTag: c41ffdf5-4ad5-4df1-b2d5-482ffc0a9236
+		summarizeBy: none
+		sourceColumn: Customer Name 3
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name 4'
+		dataType: string
+		lineageTag: 3fabfcb1-4195-4499-af83-d5018115a41b
+		summarizeBy: none
+		sourceColumn: Customer Name 4
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address Number'
+		dataType: string
+		lineageTag: 3b5ecb13-e9e1-40d5-9fed-4dc89fe12ce5
+		summarizeBy: none
+		sourceColumn: Customer Address Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 1'
+		dataType: string
+		lineageTag: 280ed0a1-6012-4308-8922-913811bd6f2d
+		summarizeBy: none
+		sourceColumn: Customer Address 1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 2'
+		dataType: string
+		lineageTag: 934609d4-7c81-43ba-b285-c0bce01a02d8
+		summarizeBy: none
+		sourceColumn: Customer Address 2
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 3'
+		dataType: string
+		lineageTag: 457fd4de-cfb3-45cd-9171-73187cfccbbf
+		summarizeBy: none
+		sourceColumn: Customer Address 3
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 4'
+		dataType: string
+		lineageTag: 262aeba8-ae9e-47c4-a55e-76031369a8b4
+		summarizeBy: none
+		sourceColumn: Customer Address 4
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Email'
+		dataType: string
+		lineageTag: 589ca833-f811-4989-813e-f5a4d059e3dc
+		summarizeBy: none
+		sourceColumn: Customer Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer State'
+		dataType: string
+		lineageTag: 78422589-8fdc-4fce-97ba-213474d1ffc1
+		summarizeBy: none
+		sourceColumn: Customer State
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Global Location Number (GLN)'
+		dataType: string
+		lineageTag: c583eefb-7a26-41f4-866f-ef8d86b3438f
+		summarizeBy: none
+		sourceColumn: Customer Global Location Number (GLN)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer City'
+		dataType: string
+		lineageTag: 3f67f0f9-0a21-4fb1-aa6d-e60b97b37615
+		summarizeBy: none
+		sourceColumn: Customer City
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer PO City'
+		dataType: string
+		lineageTag: 13ae6e0a-f186-4cb5-98b6-9825c212c493
+		summarizeBy: none
+		sourceColumn: Customer PO City
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Zip Code'
+		dataType: string
+		lineageTag: 120b8072-db41-4252-8d8d-0e3e499dbc3d
+		summarizeBy: none
+		sourceColumn: Customer Zip Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Tel 1'
+		dataType: string
+		lineageTag: 4b4b8b9f-daa7-4e2a-8172-9ce200bdda87
+		summarizeBy: none
+		sourceColumn: Customer Tel 1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Country Code'
+		dataType: string
+		lineageTag: bb414836-7f8c-4fda-9f4a-919cc8fc6114
+		summarizeBy: none
+		sourceColumn: Customer Country Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Country Description'
+		dataType: string
+		lineageTag: f1857eb6-910d-4e5a-a3a1-8b0c87c1fd14
+		summarizeBy: none
+		sourceColumn: Customer Country Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer PO Box'
+		dataType: string
+		lineageTag: 4e29ac3b-d396-48a5-9caa-7ae20cbf8e82
+		summarizeBy: none
+		sourceColumn: Customer PO Box
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type Code'
+		dataType: string
+		lineageTag: 5fb40bd8-1465-4382-a3b0-e62a6ffdcdf3
+		summarizeBy: none
+		sourceColumn: Customer Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type Description'
+		dataType: string
+		lineageTag: 3703dbb0-cf1f-4d0b-ac0f-900349ce1b86
+		summarizeBy: none
+		sourceColumn: Customer Type Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Invoice Email'
+		dataType: string
+		lineageTag: dc37a52f-e2db-4be6-b2ea-bc6c68c38b4c
+		summarizeBy: none
+		sourceColumn: Invoice Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Consignment Flag'
+		dataType: string
+		lineageTag: 103ce93c-d816-42ca-8de3-b279aef78e03
+		summarizeBy: none
+		sourceColumn: Customer Consignment Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Definitive ID'
+		dataType: string
+		lineageTag: 0b6d0b75-3bd5-46c1-8191-d5d7ff586cc9
+		summarizeBy: none
+		sourceColumn: Customer Definitive ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer IDN'
+		dataType: string
+		lineageTag: 6549b587-f084-4cb8-bb41-c5aafaf3aa73
+		summarizeBy: none
+		sourceColumn: Customer IDN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer GPO'
+		dataType: string
+		lineageTag: 4af10935-d7ff-43df-b145-1c4ecae1408f
+		summarizeBy: none
+		sourceColumn: Customer GPO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Blocked'
+		dataType: string
+		lineageTag: cfe932eb-a10d-4d0c-96a3-23602a74bed3
+		summarizeBy: none
+		sourceColumn: Customer Blocked
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Trade PNR Company ID'
+		dataType: string
+		lineageTag: 87c67f34-471d-4f12-8ae3-108874e68b4d
+		summarizeBy: none
+		sourceColumn: Customer Trade PNR Company ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer FCS'
+		dataType: string
+		lineageTag: 9075a127-9814-4d5a-b763-be75c5f8fa7d
+		summarizeBy: none
+		sourceColumn: Customer FCS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer R2P Flag'
+		dataType: string
+		lineageTag: 6fc43a9e-f425-4069-8a7e-179647456421
+		summarizeBy: none
+		sourceColumn: Customer R2P Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Collections Specialist'
+		dataType: string
+		lineageTag: e64b9272-b4cf-49f4-bdc0-d07021525c1c
+		summarizeBy: none
+		sourceColumn: Customer Collections Specialist
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Creation Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: eb7c2a71-30cf-4800-a008-60f89524661f
+		summarizeBy: none
+		sourceColumn: Customer Creation Date
+
+		variation Variation
+			isDefault
+			relationship: d2cee772-0554-48e7-98c6-0fdfa8f432cd
+			defaultHierarchy: LocalDateTable_ce605391-ce9f-4c05-ad1a-75f96d53b7d6.'Date Hierarchy'
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Customer IDN Division'
+		dataType: string
+		lineageTag: b4d5b441-cddf-41f2-8291-8f0c73b84247
+		summarizeBy: none
+		sourceColumn: Customer IDN Division
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Archive Flag'
+		dataType: string
+		lineageTag: 7d4f7889-cd9a-4e80-a743-27dcccf5e3d4
+		summarizeBy: none
+		sourceColumn: Customer Archive Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'JDE Address Number'
+		dataType: string
+		lineageTag: 7464d6e6-615b-4223-9688-6267112315ae
+		summarizeBy: none
+		sourceColumn: JDE Address Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Modified Date'
+		dataType: string
+		lineageTag: f6d75385-634f-4361-a520-21c0d8074004
+		summarizeBy: none
+		sourceColumn: Customer Modified Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Rep ID'
+		dataType: string
+		lineageTag: 4fb29eab-09dc-45bf-b96a-bdedb942e056
+		summarizeBy: none
+		sourceColumn: Sales Rep ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Sales Rep First Name'
+		dataType: string
+		lineageTag: 589e5ef3-2886-4e3d-9a5d-155b694348b0
+		summarizeBy: none
+		sourceColumn: Customer Sales Rep First Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Rep Last Name'
+		dataType: string
+		lineageTag: 994c3d50-3147-4ec8-b364-ee3661c790aa
+		summarizeBy: none
+		sourceColumn: Sales Rep Last Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Rep Contact'
+		dataType: string
+		lineageTag: 39b3b32b-bf34-4ceb-9752-95a1d7869fc3
+		summarizeBy: none
+		sourceColumn: Sales Rep Contact
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Tarriff Exempt Flag'
+		dataType: string
+		lineageTag: 8b3f844e-cad9-41c8-88ae-c525cc00887b
+		summarizeBy: none
+		sourceColumn: Customer Tarriff Exempt Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Clinical Reps'
+		dataType: string
+		lineageTag: 3c220a75-e8b5-4dbe-a786-1afe9ba93d7b
+		summarizeBy: none
+		sourceColumn: Clinical Reps
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Sales Organization'
+		dataType: string
+		lineageTag: 6f4966e3-ba35-4ccf-896e-64571fef2d57
+		summarizeBy: none
+		sourceColumn: Customer Sales Organization
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Sales Organization Description'
+		dataType: string
+		lineageTag: f3dc6403-c7cd-4a1e-885e-9011e19799cb
+		summarizeBy: none
+		sourceColumn: Customer Sales Organization Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Product Division'
+		dataType: string
+		lineageTag: e418c5c7-1382-43cb-8865-3db2626e7426
+		summarizeBy: none
+		sourceColumn: Customer Product Division
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Production Division Description'
+		dataType: string
+		lineageTag: e940f58f-640b-400f-8767-d86f0952c328
+		summarizeBy: none
+		sourceColumn: Customer Production Division Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Code'
+		dataType: string
+		lineageTag: 284fdccc-7c74-41ca-b51c-d944651aa7fe
+		summarizeBy: none
+		sourceColumn: Area Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Description'
+		dataType: string
+		lineageTag: 2a7c8e1f-b460-48bb-8707-c2c304f05484
+		summarizeBy: none
+		sourceColumn: Area Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Director ID'
+		dataType: string
+		lineageTag: aa2de00b-f3e2-4bfb-9c73-e9fb2b27614a
+		summarizeBy: none
+		sourceColumn: Area Director ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Director Name'
+		dataType: string
+		lineageTag: b158bcbe-18b7-4e40-a3f1-22cabe08d751
+		summarizeBy: none
+		sourceColumn: Area Director Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Director Email'
+		dataType: string
+		lineageTag: 75f59cad-accd-4d00-b38d-901b638659aa
+		summarizeBy: none
+		sourceColumn: Area Director Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Code'
+		dataType: string
+		lineageTag: c49ce74f-646a-4dfa-894c-dd12788e6655
+		summarizeBy: none
+		sourceColumn: Market Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Description'
+		dataType: string
+		lineageTag: d577ebfa-7f06-4658-85c5-da8b896b767d
+		summarizeBy: none
+		sourceColumn: Market Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Director ID'
+		dataType: string
+		lineageTag: 0679cdcf-cf24-4f4e-84ff-f982242ed916
+		summarizeBy: none
+		sourceColumn: Market Director ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Director Name'
+		dataType: string
+		lineageTag: b481e293-5a05-4382-af17-8353263f7e57
+		summarizeBy: none
+		sourceColumn: Market Director Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Director Email'
+		dataType: string
+		lineageTag: 4339b295-d115-4c0a-882b-413f6d212a3b
+		summarizeBy: none
+		sourceColumn: Market Director Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Code'
+		dataType: string
+		lineageTag: 3b94ff7b-2006-437b-8ef7-c6b440b47bf0
+		summarizeBy: none
+		sourceColumn: Zone Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Description'
+		dataType: string
+		lineageTag: e501c360-e482-486a-8a19-79446cb61646
+		summarizeBy: none
+		sourceColumn: Zone Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Director ID'
+		dataType: string
+		lineageTag: c4117818-7e7c-41c9-acc7-b222bf03be89
+		summarizeBy: none
+		sourceColumn: Zone Director ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Director Name'
+		dataType: string
+		lineageTag: 27f9a17d-7161-4eec-a4b0-5a0a18b8198e
+		summarizeBy: none
+		sourceColumn: Zone Director Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Director Email'
+		dataType: string
+		lineageTag: 4b9442ca-1e2f-4000-b1bc-969266b1ef5d
+		summarizeBy: none
+		sourceColumn: Zone Director Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Code'
+		dataType: string
+		lineageTag: a8f4f60b-79d0-4a9e-a0de-a25515b177e3
+		summarizeBy: none
+		sourceColumn: Region Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Description'
+		dataType: string
+		lineageTag: c44c2ed9-474b-4f27-bd28-cda2eae80273
+		summarizeBy: none
+		sourceColumn: Region Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Manager ID'
+		dataType: string
+		lineageTag: 46ce4aa4-0655-40e0-bef4-8f05d1887441
+		summarizeBy: none
+		sourceColumn: Region Manager ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Manager Name'
+		dataType: string
+		lineageTag: f5fc73c8-7b75-474b-807d-a0945ff14182
+		summarizeBy: none
+		sourceColumn: Region Manager Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Manager Email'
+		dataType: string
+		lineageTag: 2f7919b3-96fc-479e-a5a8-495b996c94ff
+		summarizeBy: none
+		sourceColumn: Region Manager Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Code'
+		dataType: string
+		lineageTag: 0a52e6a0-5cbf-496b-a86c-a269d07618b6
+		summarizeBy: none
+		sourceColumn: Territory Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Description'
+		dataType: string
+		lineageTag: e2b77ed5-a970-4369-8011-fd852cc9760d
+		summarizeBy: none
+		sourceColumn: Territory Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Manager ID'
+		dataType: string
+		lineageTag: 3f6173ed-9655-4f38-8a0f-30cb82723d3d
+		summarizeBy: none
+		sourceColumn: Territory Manager ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Manager Name'
+		dataType: string
+		lineageTag: b29f11be-e13a-4a62-8f7f-93b870a2bda1
+		summarizeBy: none
+		sourceColumn: Territory Manager Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Manager Email'
+		dataType: string
+		lineageTag: d9207de7-cfe9-4cbc-9666-9affaec73927
+		summarizeBy: none
+		sourceColumn: Territory Manager Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Source System Name'
+		dataType: string
+		lineageTag: 930bdf83-18ac-4cc1-975d-51987e2fa51f
+		summarizeBy: none
+		sourceColumn: Source System Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Process ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: e17351a5-417a-49c9-a462-a31bc370691a
+		summarizeBy: count
+		sourceColumn: Process ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Delete Indicator'
+		dataType: string
+		lineageTag: 746cf88a-d44f-47a2-8086-2039d8e68538
+		summarizeBy: none
+		sourceColumn: Customer Delete Indicator
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Insert Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ddacfc11-3df3-4521-8ca6-fc12fdbefaac
+		summarizeBy: none
+		sourceColumn: Customer Insert Date
+
+		variation Variation
+			isDefault
+			relationship: a7eab52b-7a08-4f16-bd7f-302daa70f131
+			defaultHierarchy: LocalDateTable_b2dc6b5a-9721-41bb-894b-1083ea978140.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Update Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 58823be3-3dd6-4104-b5a2-144e71144517
+		summarizeBy: none
+		sourceColumn: Customer Update Date
+
+		variation Variation
+			isDefault
+			relationship: 1dfe5b76-f55e-4830-852f-36bfc8555924
+			defaultHierarchy: LocalDateTable_157ef86a-b385-4ab2-8a73-4790c59718f2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Group Name'
+		dataType: string
+		lineageTag: 92021beb-1990-4ca8-a54b-8627e4a94671
+		summarizeBy: none
+		sourceColumn: Customer Group Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Inventory Storage Location - Customer' = m
+		mode: import
+		source =
+				let
+				    Source = Customer,
+				    #"Renamed Columns" = Table.RenameColumns(Source,{{"CUSTOMER_GROUP_NAME", "Customer Group Name"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

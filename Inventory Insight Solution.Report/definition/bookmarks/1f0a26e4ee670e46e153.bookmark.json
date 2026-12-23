@@ -1,0 +1,1214 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "Customers",
+  "name": "1f0a26e4ee670e46e153",
+  "options": {
+    "targetVisualNames": [
+      "177f2001997778ab691e"
+    ],
+    "suppressData": true,
+    "preserveNewVisualVisibility": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "be0d7f68db802b011e9a",
+    "sections": {
+      "be0d7f68db802b011e9a": {
+        "visualContainers": {
+          "08946e8abe2b3de53d0a": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "f292b1930e3e12406b40",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Sales Rep First Name"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Sales Rep First Name"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "15cbbcc4982dde450580": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "bf1be1b84745dc3050a5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Country Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Country Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "282c9390a2793153a30a": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "2e700b0b495c110dc60c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Group Name"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Group Name"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "2b7b325de3b7c04bbc85": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "60f870c4404db091c136": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "2d12a6f10b223376cd87",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Product S&OP Level 1"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Product S&OP Level 1"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "6d5e7a0ee8919917291e": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9645a19e64c0ba01e5b7",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Total Stock-Latest Completed Quarter"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bdd37ecdc366602d0245",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Total Consignment Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2c0662fb7acabae73987",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Customer Expiry Risk Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "abc18bb91acd0cc266b8",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Expiry Risk Share %"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "afc59a31c6b899db6101",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Detail At-Risk Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Total Stock-Latest Completed Quarter"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "785c676196254783a629": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "d2e59c8029c05109d63e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Batch"
+                        }
+                      },
+                      "Property": "Days Till Exp Bucket"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3fa356f0152038552e90",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Total Consignment Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "funnel",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Batch"
+                        }
+                      },
+                      "Property": "Days Till Exp Bucket"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "8fe3b300c5926bb0c6a6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "ce92f5f08b2e6dd5c06d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Number"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Number"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "9b0d52db0b3b6dc348a1": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "d5de3cacda0108300247": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e83556627093723a839e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Batch"
+                        }
+                      },
+                      "Property": "Expiry Month Label"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c45fad7a9ed1605dbc0a",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Expiry Cliff Stock Units"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredColumnChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Batch"
+                        }
+                      },
+                      "Property": "Expiry Month Label"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "e63d2a0c31a6241146b7": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "e4c996f47635b0c5047e": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "1068657c7b2d779d5406",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Country Description"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "17236138670a328481e9",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Total Stock-Latest Completed Quarter"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "treemap",
+              "objects": {},
+              "activeProjections": {
+                "Group": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Plant"
+                        }
+                      },
+                      "Property": "Plant Country Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "1d7ace780bba3335cd45": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "topCustomers",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Show Top 10 Customer"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "f83704618e560951c690",
+                  "type": "TopN",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Name"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "ab5594ed932703b88657",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Expiry Risk Share %"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1f0403e83a4152a6b4e8",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Detail At-Risk Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3945d61b656067a5158c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Customer Expiry Risk Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "faa3cfc68d068c06b033",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Dashboard Expired Stock Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "761fdef67edb9217be38",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Dashboard Expiring Within 1 Year Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3e67c06ea41550406473",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Other Stock Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b4a16f17170b94b910b5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ],
+              "byType": [
+                {
+                  "name": "52d44387d7d0c7222838",
+                  "type": "Exclude",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "i",
+                        "Entity": "Inventory Storage Location - Customer",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "i"
+                                        }
+                                      },
+                                      "Property": "Customer Name"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "null"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "howCreated": 4,
+                  "filterExpressionMetadata": {
+                    "expressions": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Inventory Storage Location - Customer"
+                            }
+                          },
+                          "Property": "Customer Name"
+                        }
+                      }
+                    ],
+                    "cachedValueItems": [
+                      {
+                        "identities": [
+                          {
+                            "scopeId": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Entity": "Inventory Storage Location - Customer"
+                                      }
+                                    },
+                                    "Property": "Customer Name"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "valueMap": {
+                          "0": "(Blank)"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Customer Expiry Risk Units"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Product"
+                        }
+                      },
+                      "Property": "Prod Level 1 Category Description"
+                    }
+                  }
+                ]
+              },
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "3f80490e5a11c0ac0073": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "topCustomers",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Show Top 10 Customer"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "f83704618e560951c690",
+                  "type": "TopN",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "subquery",
+                        "Expression": {
+                          "Subquery": {
+                            "Query": {
+                              "Version": 2,
+                              "From": [
+                                {
+                                  "Name": "i",
+                                  "Entity": "Inventory Storage Location - Customer",
+                                  "Type": 0
+                                },
+                                {
+                                  "Name": "m_ia",
+                                  "Entity": "00 Inventory Turns Global Calculated Measures",
+                                  "Type": 0
+                                }
+                              ],
+                              "Select": [
+                                {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "i"
+                                      }
+                                    },
+                                    "Property": "Customer Name"
+                                  },
+                                  "Name": "field"
+                                }
+                              ],
+                              "OrderBy": [
+                                {
+                                  "Direction": 2,
+                                  "Expression": {
+                                    "Measure": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "m_ia"
+                                        }
+                                      },
+                                      "Property": "Customer Expiry Risk Units"
+                                    }
+                                  }
+                                }
+                              ],
+                              "Top": 5
+                            }
+                          }
+                        },
+                        "Type": 2
+                      },
+                      {
+                        "Name": "i",
+                        "Entity": "Inventory Storage Location - Customer",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "i"
+                                    }
+                                  },
+                                  "Property": "Customer Name"
+                                }
+                              }
+                            ],
+                            "Table": {
+                              "SourceRef": {
+                                "Source": "subquery"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7598108aee7928b0de72",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Expiry Risk Share %"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2c3f43e685428d246700",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Detail At-Risk Value USD"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4ae55b62300ddb0ad209",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Customer Expiry Risk Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "674cdb8982806b788c00",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Dashboard Expired Stock Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "28aa126b54122cb31521",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Dashboard Expiring Within 1 Year Units"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7292a3501a6a0279d667",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Other Stock Units"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ],
+              "byType": [
+                {
+                  "name": "52d44387d7d0c7222838",
+                  "type": "Exclude",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "i",
+                        "Entity": "Inventory Storage Location - Customer",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "i"
+                                        }
+                                      },
+                                      "Property": "Customer Name"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "null"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "howCreated": 4,
+                  "filterExpressionMetadata": {
+                    "expressions": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Inventory Storage Location - Customer"
+                            }
+                          },
+                          "Property": "Customer Name"
+                        }
+                      }
+                    ],
+                    "cachedValueItems": [
+                      {
+                        "identities": [
+                          {
+                            "scopeId": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Entity": "Inventory Storage Location - Customer"
+                                      }
+                                    },
+                                    "Property": "Customer Name"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "valueMap": {
+                          "0": "(Blank)"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "00 Inventory Turns Global Calculated Measures"
+                        }
+                      },
+                      "Property": "Customer Expiry Risk Units"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Inventory Storage Location - Customer"
+                        }
+                      },
+                      "Property": "Customer Name"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "visible": {
+                "expr": {
+                  "Literal": {
+                    "Value": "true"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,477 @@
+relationship 02229882-38b4-4f03-a09b-a224df913ccf
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Product.INSERT_DATE
+	toColumn: LocalDateTable_6ed1966d-fac4-43c4-aff8-f9baf2d514b0.Date
+
+relationship b844a236-fe0a-405a-851b-d98c7c073cf3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Product.UPDATE_DATE
+	toColumn: LocalDateTable_b777f8c2-51e0-46c9-8d25-ac9c4bef25b6.Date
+
+relationship cf82e0ae-cb9f-42b3-bb79-7f0a16af9eec
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Company.INSERT_DATE
+	toColumn: LocalDateTable_0d102201-c615-41a8-a060-28180f80101f.Date
+
+relationship 5d9e8e4e-b420-4a05-9778-f7bee9829794
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Company.UPDATE_DATE
+	toColumn: LocalDateTable_f5917b18-4a1e-4bd5-aebb-e3e790e1c6be.Date
+
+relationship 639d897f-c9bd-449e-99e2-9a961de7a749
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Plant.INSERT_DATE
+	toColumn: LocalDateTable_1ec076c4-661e-429a-ab13-a86e28474199.Date
+
+relationship 3666813e-726a-49b4-8632-752072643fdb
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Plant.UPDATE_DATE
+	toColumn: LocalDateTable_ee48be41-b4f8-454a-882b-c7e0c8fcc59c.Date
+
+relationship c382a35e-dfee-42f0-a3b9-adbc645e36c5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Sales Organization'.INSERT_DATE
+	toColumn: LocalDateTable_767ff392-867c-4174-95db-78b9deafabca.Date
+
+relationship dc1bfd4a-3501-4690-b2f3-15b12df17827
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Sales Organization'.UPDATE_DATE
+	toColumn: LocalDateTable_e0510c37-aea5-4925-8357-3590ffa4c472.Date
+
+relationship AutoDetected_fc0aacd7-f6a9-4dd3-9f09-07058168ddf1
+	fromColumn: '02 Sales Invoice'.DW_COMPANY_ORG_KEY
+	toColumn: Company.DW_COMPANY_ORG_KEY
+
+relationship AutoDetected_ac8e0fd2-0e14-4d67-8817-bc3789427045
+	fromColumn: '02 Sales Invoice'.DW_PRODUCT_KEY
+	toColumn: Product.DW_PRODUCT_KEY
+
+relationship AutoDetected_99639976-3d48-4776-a51a-5f6803a15335
+	fromColumn: '02 Sales Invoice'.DW_SALES_ORG_KEY
+	toColumn: 'Sales Organization'.DW_SALES_ORG_KEY
+
+relationship c8945774-df29-48e0-98b2-816969bea74a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Date'
+	toColumn: LocalDateTable_fd6a951d-66e6-4cb8-b8b2-0d02ad477cd5.Date
+
+relationship b9cf5028-6799-4f43-94b5-cbeecb6fe7ad
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Day Ago Value'
+	toColumn: LocalDateTable_ecf6c895-9e00-4c55-92ac-f8ea0c2b00d1.Date
+
+relationship 602a172f-c3e4-4bae-8de1-66a27041e9a0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Year Start Date'
+	toColumn: LocalDateTable_24040d8f-e85a-4c7e-93d9-4058bfde6292.Date
+
+relationship 1f537c2d-fe17-4a67-8ab1-9afdc09a335d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Year End Date'
+	toColumn: LocalDateTable_b08f52c1-5593-40a0-8d01-93a40f6ca792.Date
+
+relationship ccbbb07e-89be-4558-95f5-e0245c2d771c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Quarter Start Date'
+	toColumn: LocalDateTable_c09d5ea3-12ca-4139-88bf-9b08b45a495b.Date
+
+relationship 7ca14bd5-de6e-4f96-b417-9e5a5c5f7214
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Quarter End Date'
+	toColumn: LocalDateTable_dc989054-63e7-4ef3-a054-ee5fc5e806c2.Date
+
+relationship ad315127-f671-4cc6-ba54-d6cc6e61fb23
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Month Start Date'
+	toColumn: LocalDateTable_a2350a3e-b052-41a8-a70d-edf4de1df7ee.Date
+
+relationship 6b9d3bf4-7118-4b45-9399-20e247382e77
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Month End Date'
+	toColumn: LocalDateTable_37af286f-3ec8-4127-9785-64e9e8e4d76a.Date
+
+relationship 6882d853-86dc-40bb-952b-08b79bfb28b2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Week Start Date'
+	toColumn: LocalDateTable_4af8edde-3ee2-4708-bfba-4afb0f857009.Date
+
+relationship fc8c4da5-c7fd-4913-bd09-10f0e0ecf78e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Date - Global'.'Global Fiscal Week End Date'
+	toColumn: LocalDateTable_2e7bbd89-6f58-4d28-8c6c-19efd201e41d.Date
+
+relationship a8f84252-4cb8-4eb4-917f-408399538ca7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Inventory Storage Location'.INSERT_DATE
+	toColumn: LocalDateTable_bd730315-ac22-4f87-8c23-9cf49e897cfc.Date
+
+relationship a853301f-ac9f-4903-9def-acb7530e80dc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Inventory Storage Location'.UPDATE_DATE
+	toColumn: LocalDateTable_471a38f9-f3db-4ec3-a726-331c897a31c3.Date
+
+relationship 47905f47-8873-4172-9a95-edec07002093
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.SNAPSHOT_DATE
+	toColumn: LocalDateTable_6d9cf755-d03f-454e-ba8d-321aa7d73430.Date
+
+relationship aa7b4ed4-4f78-4255-8ce6-de42e2af5268
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.BATCH_CREATE_DATE
+	toColumn: LocalDateTable_a58f1339-15d7-44ff-b953-3fc1bb7043d1.Date
+
+relationship b03fed0e-2cd6-4c51-bc5d-60568d73b014
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.BATCH_MANUFACTURE_DATE
+	toColumn: LocalDateTable_9e2aeeb8-5d31-4bd0-b7b1-1f903309113b.Date
+
+relationship 3e9c0965-29df-49bc-abb1-5f5f4e5c2e5c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.LOT_CREATE_DATE
+	toColumn: LocalDateTable_468d3cba-b8c6-438f-a0cc-4a234e3efba7.Date
+
+relationship 4ba3276a-d007-481d-b60b-a278f5bccbc9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.LOT_EXPIRE_DATE
+	toColumn: LocalDateTable_df16400e-268f-4ebd-bedf-cf6feb96f24c.Date
+
+relationship cdf496d1-a85a-4727-ba0c-e784d79543b6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.INSERT_DATE
+	toColumn: LocalDateTable_46797dd1-fb3c-402b-8361-021d8d13ddeb.Date
+
+relationship 9ed81518-478b-470c-8a61-543a54c08e0a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.UPDATE_DATE
+	toColumn: LocalDateTable_938b8384-84af-4051-aff4-b7e394090ce2.Date
+
+relationship AutoDetected_1f6123ef-99d5-43f2-a4d9-4086f3b576a9
+	fromColumn: '01 Inventory Snapshot'.DW_SALES_ORG_KEY
+	toColumn: 'Sales Organization'.DW_SALES_ORG_KEY
+
+relationship AutoDetected_7f60d6f5-0166-4fde-9fe3-3f83af04fe4a
+	fromColumn: '01 Inventory Snapshot'.DW_PLANT_KEY
+	toColumn: Plant.DW_PLANT_KEY
+
+relationship AutoDetected_a40645e7-ea01-49e8-bb79-fc092f6a62d1
+	fromColumn: '01 Inventory Snapshot'.DW_COMPANY_ORG_KEY
+	toColumn: Company.DW_COMPANY_ORG_KEY
+
+relationship AutoDetected_bda7f322-cb74-49cd-8943-1403f7f03a54
+	fromColumn: '01 Inventory Snapshot'.DW_PRODUCT_KEY
+	toColumn: Product.DW_PRODUCT_KEY
+
+relationship AutoDetected_830e80e0-6090-4459-9f2f-5c8f2458dfb1
+	fromColumn: '01 Inventory Snapshot'.DW_CUSTOMER_KEY
+	toColumn: Customer.DW_CUSTOMER_KEY
+
+relationship AutoDetected_8c26c96a-6af9-42f1-a8e7-633f3f09af05
+	fromColumn: '01 Inventory Snapshot'.DW_STORAGE_LOCATION_KEY
+	toColumn: 'Inventory Storage Location'.DW_STORAGE_LOCATION_KEY
+
+relationship 2b7034d8-fa77-40e5-bf85-584c11d06032
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '02 Sales Invoice'.'Billing Date'
+	toColumn: LocalDateTable_841d4165-5529-47f9-83b6-e2b8a869d51a.Date
+
+relationship 2432ba50-8293-4cb5-971d-021765f262ff
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '02 Sales Invoice'.'Delivery Creation Date'
+	toColumn: LocalDateTable_56add7e0-e234-40e1-8809-fdd870e90bf0.Date
+
+relationship e8044c95-59ec-4766-ba1b-46a6e6576d0d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '02 Sales Invoice'.'Request Date'
+	toColumn: LocalDateTable_d1cbba94-1694-4654-a561-948d22edb6a4.Date
+
+relationship 691b435c-cf18-4e27-838b-47443806dbc1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '02 Sales Invoice'.'Sales Order Date'
+	toColumn: LocalDateTable_4e213fcd-0a6a-4c48-8cd4-f4eb5775d441.Date
+
+relationship fb8fa0bf-e21c-4e14-82ab-02b2faf44d28
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '02 Sales Invoice'.'Actual Goods Movement Date'
+	toColumn: LocalDateTable_bdecb53e-54ce-4984-a92b-b645f228feb0.Date
+
+relationship 8c13acef-5b07-4365-a54a-45b6e4df37f7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Customer.'Customer Insert Date'
+	toColumn: LocalDateTable_aa93368b-69c9-4aa1-be64-16d64fd37a2d.Date
+
+relationship 7bf49c64-3025-4747-887c-23f6fa7854a2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Customer.'Customer Update Date'
+	toColumn: LocalDateTable_8c50bfb6-7103-4d72-94e0-88bcc0c2bc2e.Date
+
+relationship c55e05f5-ef91-fc67-6982-058c5d9decac
+	fromColumn: '02 Sales Invoice'.DW_PLANT_KEY
+	toColumn: Plant.DW_PLANT_KEY
+
+relationship 5c063710-cbc6-8dae-5137-d745a33a8b6e
+	fromColumn: '01 Inventory Snapshot'.DW_SNAPSHOT_DATE_KEY
+	toColumn: 'Date - Global'.'Global Date Key'
+
+relationship 5735527f-bf81-3238-94f9-dcf7b69afdca
+	fromColumn: '02 Sales Invoice'.DW_SOLDTO_CUSTOMER_KEY
+	toColumn: Customer.DW_CUSTOMER_KEY
+
+relationship e0474432-c6ed-fcb2-3959-8a6c290db428
+	fromColumn: '02 Sales Invoice'.DW_BILLING_DATE_KEY
+	toColumn: 'Date - Global'.'Global Date Key'
+
+relationship 08a38209-1476-4027-8b68-d3dbe4d57430
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Bin Storage'.INSERT_DATE
+	toColumn: LocalDateTable_da6547ed-88ca-4563-8d1f-7fd7c0948c08.Date
+
+relationship 2133d562-fecb-4f3d-a054-06e8315532c6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Bin Storage'.UPDATE_DATE
+	toColumn: LocalDateTable_7b606d03-b308-49fa-b8b2-e934d262ae70.Date
+
+relationship 3a0dfb3d-da82-4e1b-859d-f2b77d63e990
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '03 Cycle Count'.INSERT_DATE
+	toColumn: LocalDateTable_a9ff05d2-3b43-434c-bfa2-61baee505d6b.Date
+
+relationship bdf7353f-f3b3-4c7b-98ab-61d3fb22d088
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '03 Cycle Count'.UPDATE_DATE
+	toColumn: LocalDateTable_f0f14907-60be-4414-b686-65929d8e0eb9.Date
+
+relationship AutoDetected_f4cd3fcf-09c2-4c54-a251-43a5c4b12fd8
+	fromColumn: '03 Cycle Count'.DW_PLANT_KEY
+	toColumn: Plant.DW_PLANT_KEY
+
+relationship AutoDetected_5a73c95a-05c0-49ef-9acd-cd1cf52091b1
+	fromColumn: '03 Cycle Count'.DW_PRODUCT_KEY
+	toColumn: Product.DW_PRODUCT_KEY
+
+relationship AutoDetected_325e997d-fbdc-42a0-b6e8-4bb57a55c776
+	fromColumn: '03 Cycle Count'.DW_BIN_KEY
+	toColumn: 'Bin Storage'.DW_BIN_KEY
+
+relationship 64d2609c-9329-4347-a28e-3de40b99afae
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.'Lot Receipt Date'
+	toColumn: LocalDateTable_7127dd40-40cf-4cf3-a30d-2e68faa5399d.Date
+
+relationship ad4d3fc8-99cb-4d42-b71f-8c06b0c2f084
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '03 Cycle Count'.'Count Date'
+	toColumn: LocalDateTable_ae885231-6cfe-455b-ac5c-2a8023f2f32a.Date
+
+relationship 80d62c5e-7dbd-cf92-1197-45c5653e9f7f
+	fromColumn: '03 Cycle Count'.DW_COUNT_DATE_KEY
+	toColumn: 'Date - Global'.'Global Date Key'
+
+relationship abfd6a43-3251-4ac2-ac3f-a9d9f8336b96
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.INSERT_DATE
+	toColumn: LocalDateTable_1ffef876-cefc-4679-b112-3caa94e472ba.Date
+
+relationship a13e6e20-3f6c-463f-8f87-5838c877d9b9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.UPDATE_DATE
+	toColumn: LocalDateTable_90a27460-3460-4eb7-b3a1-6334e1b500f4.Date
+
+relationship AutoDetected_be6f484c-9df8-4527-a24e-ded46ec6607a
+	fromColumn: '01 Inventory Snapshot'.DW_BATCH_KEY
+	toColumn: Batch.DW_BATCH_KEY
+
+relationship 4633cd95-d959-4564-a18f-a648030e0fd0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.'Batch GR Date'
+	toColumn: LocalDateTable_fae419d8-d4ab-46ba-9204-9103f4eaec45.Date
+
+relationship b599b07f-86b5-465f-ae6f-7f3b08d01b35
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.'Batch Receipt Date'
+	toColumn: LocalDateTable_8eb863e1-22a9-4b4d-8240-e642a3c25d0e.Date
+
+relationship 94249f32-ee36-4e26-aede-018f92644fe0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.'Batch Expire Date'
+	toColumn: LocalDateTable_c48420cc-2a97-4a46-a61e-d51543393fee.Date
+
+relationship c01e8b32-d867-4873-a149-a2298b248c85
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.'Batch Inspection Date'
+	toColumn: LocalDateTable_416457db-3045-4e18-8548-c96ffb288ebc.Date
+
+relationship 51165380-fc9b-4cb4-b9d4-866e931f1cea
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Batch.'Batch Manufacture Date'
+	toColumn: LocalDateTable_d5535a5e-985b-4bf7-9aaf-f5e0bb1323a4.Date
+
+relationship a7eab52b-7a08-4f16-bd7f-302daa70f131
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Inventory Storage Location - Customer'.'Customer Insert Date'
+	toColumn: LocalDateTable_b2dc6b5a-9721-41bb-894b-1083ea978140.Date
+
+relationship 1dfe5b76-f55e-4830-852f-36bfc8555924
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Inventory Storage Location - Customer'.'Customer Update Date'
+	toColumn: LocalDateTable_157ef86a-b385-4ab2-8a73-4790c59718f2.Date
+
+relationship cef0005f-2879-f8b6-85a8-71ca22bb7026
+	fromColumn: '02 Sales Invoice'.DW_SHIPTO_CUSTOMER_KEY
+	toColumn: 'Inventory Storage Location - Customer'.DW_CUSTOMER_KEY
+
+relationship a470d358-336c-8135-85cf-9b8f3de75337
+	fromColumn: '01 Inventory Snapshot'.DW_CUSTOMER_KEY
+	toColumn: 'Inventory Storage Location - Customer'.DW_CUSTOMER_KEY
+
+relationship d52c8e28-0ed4-471c-8c71-1eba9298f796
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '01 Inventory Snapshot'.'Ship Date'
+	toColumn: LocalDateTable_7cb1ef7d-b052-4b74-a0d1-6ae12240e291.Date
+
+relationship 0c9dfe43-c2cf-49f4-90a0-8664e159abf6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.'Batch Create Date'
+	toColumn: LocalDateTable_449cbd63-0278-437d-9b55-427c51bec008.Date
+
+relationship 4091c73c-c64a-4d74-82d9-c0a567c730ac
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.'Batch Manfacture Date'
+	toColumn: LocalDateTable_c9f07986-ce3d-4da8-bc88-522255dcd7e0.Date
+
+relationship db8113f6-0a96-47ea-ae85-8f076b7d561b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.LOT_RECEIPT_DATE
+	toColumn: LocalDateTable_56f1eff8-83bc-4c68-a70e-8f70549b4f6c.Date
+
+relationship 00e8a5c2-062a-4519-81f6-1044e60172db
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.LOT_EXPIRE_DATE
+	toColumn: LocalDateTable_ba1aa30e-f260-4204-938a-0598c48b3d8e.Date
+
+relationship 474c8eae-4f7f-4a70-b21a-d8f13e7df460
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.LOT_CREATE_DATE
+	toColumn: LocalDateTable_74968a80-5f4b-413c-88b6-31298ed6e15b.Date
+
+relationship 19b04448-ef61-4f1d-a374-5aa058f6016e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.INSERT_DATE
+	toColumn: LocalDateTable_d8bc846c-6b95-4244-9771-52476f40ecb7.Date
+
+relationship cc830f42-1654-4b53-9b10-6546414fcd37
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.UPDATE_DATE
+	toColumn: LocalDateTable_7fecc169-c2cd-41c6-b479-e6a83d314a21.Date
+
+relationship AutoDetected_05de97bb-72f5-4001-affd-c76355edf3a0
+	fromColumn: '04 Inventory Balance'.DW_SALES_ORG_KEY
+	toColumn: 'Sales Organization'.DW_SALES_ORG_KEY
+
+relationship AutoDetected_723d2af2-df86-420c-a3bd-1f99b4a4593e
+	fromColumn: '04 Inventory Balance'.DW_PLANT_KEY
+	toColumn: Plant.DW_PLANT_KEY
+
+relationship AutoDetected_818261bb-7898-4d90-b48c-a0f91755724d
+	fromColumn: '04 Inventory Balance'.DW_COMPANY_ORG_KEY
+	toColumn: Company.DW_COMPANY_ORG_KEY
+
+relationship AutoDetected_48f81fd6-2d10-4075-8d84-9098ec7d2e92
+	fromColumn: '04 Inventory Balance'.DW_PRODUCT_KEY
+	toColumn: Product.DW_PRODUCT_KEY
+
+relationship AutoDetected_4dcb9970-ef76-4a9d-94b4-c0d432de2c0e
+	fromColumn: '04 Inventory Balance'.DW_BATCH_KEY
+	toColumn: Batch.DW_BATCH_KEY
+
+relationship 646f4a99-dc4b-125f-b823-aa54967188d0
+	fromColumn: '04 Inventory Balance'.DW_STORAGE_LOCATION_KEY
+	toColumn: 'Inventory Storage Location'.DW_STORAGE_LOCATION_KEY
+
+relationship 70980ee3-93a1-4779-8617-71be1c3cb27b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Refresh Time'.RefreshDate
+	toColumn: LocalDateTable_642d7bbd-5d72-4d3e-b7f5-1f0abc28bd8d.Date
+
+relationship b6aec29e-ab7f-4c45-9ee0-484333244605
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '04 Inventory Balance'.'Fiscal Period Label'
+	toColumn: LocalDateTable_3340b5d6-4d35-4051-8269-eb07e6a82075.Date
+
+relationship 6c73114d-58a0-c242-006a-afda2ad39b58
+	fromColumn: '04 Inventory Balance'.DW_CUSTOMER_KEY
+	toColumn: Customer.DW_CUSTOMER_KEY
+
+relationship d2cee772-0554-48e7-98c6-0fdfa8f432cd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Inventory Storage Location - Customer'.'Customer Creation Date'
+	toColumn: LocalDateTable_ce605391-ce9f-4c05-ad1a-75f96d53b7d6.Date
+
+relationship d34b3052-4162-4485-bb90-614c980dc9a6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '05 ScheduleA'.'Order Date'
+	toColumn: LocalDateTable_32b74ad9-5321-4751-a635-590940b61cc9.Date
+
+relationship 2b362e94-905c-4700-8585-5d16c765d241
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '05 ScheduleA'.REQUEST_DATE
+	toColumn: LocalDateTable_5901fc36-2c23-45c3-8b48-7e4d8a6c6f0c.Date
+
+relationship a4f07ca2-cc7f-4aad-acfb-6c36ee026573
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '05 ScheduleA'.SHIPPED_DATE
+	toColumn: LocalDateTable_745f11c7-5b60-46a3-8480-bd1914385c23.Date
+
+relationship ba5b5389-4877-4186-bed1-2b8e10d04a3a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '05 ScheduleA'.'Insert Date'
+	toColumn: LocalDateTable_484733c0-6a5d-4a8e-bf04-ce68a01e9557.Date
+
+relationship e29e3898-3309-4ff4-b8f7-ac9aa28374ed
+	joinOnDateBehavior: datePartOnly
+	fromColumn: '05 ScheduleA'.'Update Date'
+	toColumn: LocalDateTable_f6cecc83-c338-4cb7-9baa-bb62fcac407b.Date
+
+relationship AutoDetected_0e7d31dd-a8d3-4871-ac63-3e44bad300d7
+	fromColumn: '05 ScheduleA'.'Dw Product Key'
+	toColumn: Product.DW_PRODUCT_KEY
+
+relationship 97cd2ef7-3334-d0e5-7b43-cc73181be9d0
+	fromColumn: '05 ScheduleA'.'Dw Shipto Customer Key'
+	toColumn: Customer.DW_CUSTOMER_KEY
+
+relationship c897ce75-d89c-18b1-f6dd-b62b8218f9e4
+	fromColumn: '04 Inventory Balance'.DW_CUSTOMER_KEY
+	toColumn: 'Inventory Storage Location - Customer'.DW_CUSTOMER_KEY
+
+relationship 9230d849-3e89-4de4-9cd7-f997d5e877e5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Product Hierarchy'.INSERT_DATE
+	toColumn: LocalDateTable_fea4bf32-8f90-44ef-a8eb-76863a92971b.Date
+
+relationship 7392ed36-9b1d-46f8-9247-f5f3c9021431
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Product Hierarchy'.UPDATE_DATE
+	toColumn: LocalDateTable_efb34898-3fdc-4209-9e57-078c261f7679.Date
+
+relationship AutoDetected_95101c26-f2d0-4a93-8c84-a85c9dcd10ba
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Product Hierarchy'.DW_PRODUCT_KEY
+	toColumn: Product.DW_PRODUCT_KEY
+
+relationship 6315760b-e2fd-486c-8f4c-dbce8f270736
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Customer Hierarchy'.'Customer Insert Date'
+	toColumn: LocalDateTable_8f8226ce-51df-4919-b0c5-7c0a78c34503.Date
+
+relationship c242b9ce-d2f3-43ff-81b2-e9fad23c71b2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Customer Hierarchy'.'Customer Update Date'
+	toColumn: LocalDateTable_5c12ee41-998c-41ea-8307-88ced2e59bb0.Date
+
+relationship AutoDetected_4a5d4834-cd73-42c1-9bfd-226961a1779c
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Customer Hierarchy'.DW_CUSTOMER_KEY
+	toColumn: 'Inventory Storage Location - Customer'.DW_CUSTOMER_KEY
+

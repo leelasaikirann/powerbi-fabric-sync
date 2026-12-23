@@ -1,0 +1,193 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "fb84c820d34449d72090",
+  "displayName": "Batch Expiry Details",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "44b942ea40d2c88d4dcc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "00 Inventory Turns Global Calculated Measures"
+              }
+            },
+            "Property": "Quantity on Hand"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "14090751e496a0c9310a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "01 Inventory Snapshot"
+              }
+            },
+            "Property": "ABC_INDICATOR"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "f41ece9be1cacc315222",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Plant"
+              }
+            },
+            "Property": "Plant Number"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "88d11941b5d03c61ede5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "00 Inventory Turns Global Calculated Measures"
+              }
+            },
+            "Property": "Inventory Value"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "cda6aef3660244787ceb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory Storage Location"
+              }
+            },
+            "Property": "Storage Location ID"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "73ad5f68db60c1ebb7cc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory Storage Location"
+              }
+            },
+            "Property": "Storage Location Country"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "c185d50ebd2eb83a0166",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "f467d2236330c4c5475a",
+        "boundFilter": "44b942ea40d2c88d4dcc",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "00 Inventory Turns Global Calculated Measures"
+              }
+            },
+            "Property": "Quantity on Hand"
+          }
+        }
+      },
+      {
+        "name": "ff161fb29a49e9eb369e",
+        "boundFilter": "14090751e496a0c9310a",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "01 Inventory Snapshot"
+              }
+            },
+            "Property": "ABC_INDICATOR"
+          }
+        }
+      },
+      {
+        "name": "9adda3c0008cc041399a",
+        "boundFilter": "f41ece9be1cacc315222",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Plant"
+              }
+            },
+            "Property": "Plant Number"
+          }
+        }
+      },
+      {
+        "name": "c4a70b85410d989d2169",
+        "boundFilter": "88d11941b5d03c61ede5",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "00 Inventory Turns Global Calculated Measures"
+              }
+            },
+            "Property": "Inventory Value"
+          }
+        }
+      },
+      {
+        "name": "223bb03303dc078cb06b",
+        "boundFilter": "cda6aef3660244787ceb",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory Storage Location"
+              }
+            },
+            "Property": "Storage Location ID"
+          }
+        }
+      },
+      {
+        "name": "d9c594543a10b77ee73d",
+        "boundFilter": "73ad5f68db60c1ebb7cc",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Inventory Storage Location"
+              }
+            },
+            "Property": "Storage Location Country"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode"
+}

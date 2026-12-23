@@ -1,0 +1,108 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["02 Sales Invoice","Date - Global","Customer","Product","Company","Plant","Inventory Storage Location","Sales Organization","01 Inventory Snapshot","Bin Storage","03 Cycle Count","Batch","Inventory Storage Location - Customer","04 Inventory Balance","Refresh Time","05 ScheduleA","Product Hierarchy","Customer Hierarchy"]
+
+annotation PBI_ProTooling = ["DevMode","TMDLView_Desktop","WebModelingEdit"]
+
+annotation __TEdtr = 1
+
+ref table DateTableTemplate_b39ec15a-ab68-49c3-a8d2-4e28149a504d
+ref table '02 Sales Invoice'
+ref table 'Date - Global'
+ref table Customer
+ref table Product
+ref table LocalDateTable_6ed1966d-fac4-43c4-aff8-f9baf2d514b0
+ref table LocalDateTable_b777f8c2-51e0-46c9-8d25-ac9c4bef25b6
+ref table Company
+ref table LocalDateTable_0d102201-c615-41a8-a060-28180f80101f
+ref table LocalDateTable_f5917b18-4a1e-4bd5-aebb-e3e790e1c6be
+ref table Plant
+ref table LocalDateTable_1ec076c4-661e-429a-ab13-a86e28474199
+ref table LocalDateTable_ee48be41-b4f8-454a-882b-c7e0c8fcc59c
+ref table 'Inventory Storage Location'
+ref table 'Sales Organization'
+ref table LocalDateTable_767ff392-867c-4174-95db-78b9deafabca
+ref table LocalDateTable_e0510c37-aea5-4925-8357-3590ffa4c472
+ref table LocalDateTable_fd6a951d-66e6-4cb8-b8b2-0d02ad477cd5
+ref table LocalDateTable_ecf6c895-9e00-4c55-92ac-f8ea0c2b00d1
+ref table LocalDateTable_24040d8f-e85a-4c7e-93d9-4058bfde6292
+ref table LocalDateTable_b08f52c1-5593-40a0-8d01-93a40f6ca792
+ref table LocalDateTable_c09d5ea3-12ca-4139-88bf-9b08b45a495b
+ref table LocalDateTable_dc989054-63e7-4ef3-a054-ee5fc5e806c2
+ref table LocalDateTable_a2350a3e-b052-41a8-a70d-edf4de1df7ee
+ref table LocalDateTable_37af286f-3ec8-4127-9785-64e9e8e4d76a
+ref table LocalDateTable_4af8edde-3ee2-4708-bfba-4afb0f857009
+ref table LocalDateTable_2e7bbd89-6f58-4d28-8c6c-19efd201e41d
+ref table LocalDateTable_bd730315-ac22-4f87-8c23-9cf49e897cfc
+ref table LocalDateTable_471a38f9-f3db-4ec3-a726-331c897a31c3
+ref table '00 Inventory Turns Global Calculated Measures'
+ref table '01 Inventory Snapshot'
+ref table LocalDateTable_6d9cf755-d03f-454e-ba8d-321aa7d73430
+ref table LocalDateTable_a58f1339-15d7-44ff-b953-3fc1bb7043d1
+ref table LocalDateTable_9e2aeeb8-5d31-4bd0-b7b1-1f903309113b
+ref table LocalDateTable_468d3cba-b8c6-438f-a0cc-4a234e3efba7
+ref table LocalDateTable_df16400e-268f-4ebd-bedf-cf6feb96f24c
+ref table LocalDateTable_46797dd1-fb3c-402b-8361-021d8d13ddeb
+ref table LocalDateTable_938b8384-84af-4051-aff4-b7e394090ce2
+ref table LocalDateTable_841d4165-5529-47f9-83b6-e2b8a869d51a
+ref table LocalDateTable_56add7e0-e234-40e1-8809-fdd870e90bf0
+ref table LocalDateTable_d1cbba94-1694-4654-a561-948d22edb6a4
+ref table LocalDateTable_4e213fcd-0a6a-4c48-8cd4-f4eb5775d441
+ref table LocalDateTable_bdecb53e-54ce-4984-a92b-b645f228feb0
+ref table LocalDateTable_aa93368b-69c9-4aa1-be64-16d64fd37a2d
+ref table LocalDateTable_8c50bfb6-7103-4d72-94e0-88bcc0c2bc2e
+ref table 'Bin Storage'
+ref table LocalDateTable_da6547ed-88ca-4563-8d1f-7fd7c0948c08
+ref table LocalDateTable_7b606d03-b308-49fa-b8b2-e934d262ae70
+ref table '03 Cycle Count'
+ref table LocalDateTable_a9ff05d2-3b43-434c-bfa2-61baee505d6b
+ref table LocalDateTable_f0f14907-60be-4414-b686-65929d8e0eb9
+ref table LocalDateTable_7127dd40-40cf-4cf3-a30d-2e68faa5399d
+ref table LocalDateTable_ae885231-6cfe-455b-ac5c-2a8023f2f32a
+ref table Batch
+ref table LocalDateTable_1ffef876-cefc-4679-b112-3caa94e472ba
+ref table LocalDateTable_90a27460-3460-4eb7-b3a1-6334e1b500f4
+ref table LocalDateTable_fae419d8-d4ab-46ba-9204-9103f4eaec45
+ref table LocalDateTable_8eb863e1-22a9-4b4d-8240-e642a3c25d0e
+ref table LocalDateTable_c48420cc-2a97-4a46-a61e-d51543393fee
+ref table LocalDateTable_416457db-3045-4e18-8548-c96ffb288ebc
+ref table LocalDateTable_d5535a5e-985b-4bf7-9aaf-f5e0bb1323a4
+ref table 'Inventory Storage Location - Customer'
+ref table LocalDateTable_b2dc6b5a-9721-41bb-894b-1083ea978140
+ref table LocalDateTable_157ef86a-b385-4ab2-8a73-4790c59718f2
+ref table '04 Inventory Balance'
+ref table LocalDateTable_7cb1ef7d-b052-4b74-a0d1-6ae12240e291
+ref table LocalDateTable_449cbd63-0278-437d-9b55-427c51bec008
+ref table LocalDateTable_c9f07986-ce3d-4da8-bc88-522255dcd7e0
+ref table LocalDateTable_56f1eff8-83bc-4c68-a70e-8f70549b4f6c
+ref table LocalDateTable_ba1aa30e-f260-4204-938a-0598c48b3d8e
+ref table LocalDateTable_74968a80-5f4b-413c-88b6-31298ed6e15b
+ref table LocalDateTable_d8bc846c-6b95-4244-9771-52476f40ecb7
+ref table LocalDateTable_7fecc169-c2cd-41c6-b479-e6a83d314a21
+ref table 'Refresh Time'
+ref table LocalDateTable_642d7bbd-5d72-4d3e-b7f5-1f0abc28bd8d
+ref table LocalDateTable_3340b5d6-4d35-4051-8269-eb07e6a82075
+ref table LocalDateTable_ce605391-ce9f-4c05-ad1a-75f96d53b7d6
+ref table '05 ScheduleA'
+ref table LocalDateTable_32b74ad9-5321-4751-a635-590940b61cc9
+ref table LocalDateTable_5901fc36-2c23-45c3-8b48-7e4d8a6c6f0c
+ref table LocalDateTable_745f11c7-5b60-46a3-8480-bd1914385c23
+ref table LocalDateTable_484733c0-6a5d-4a8e-bf04-ce68a01e9557
+ref table LocalDateTable_f6cecc83-c338-4cb7-9baa-bb62fcac407b
+ref table 'Product Hierarchy'
+ref table LocalDateTable_fea4bf32-8f90-44ef-a8eb-76863a92971b
+ref table LocalDateTable_efb34898-3fdc-4209-9e57-078c261f7679
+ref table 'Customer Hierarchy'
+ref table LocalDateTable_8f8226ce-51df-4919-b0c5-7c0a78c34503
+ref table LocalDateTable_5c12ee41-998c-41ea-8307-88ced2e59bb0
+
+ref cultureInfo en-US
+

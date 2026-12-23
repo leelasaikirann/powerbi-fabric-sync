@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g fill="#FFFFFF" stroke="#172554" stroke-width="3"
+     stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Calendar -->
+    <rect x="18" y="19" width="53" height="55" rx="6"/>
+    <path d="M18 34 H71" fill="none"/>
+    <path d="M31 13 V25 M58 13 V25" fill="none" stroke-width="4"/>
+
+    <!-- Calendar date markings -->
+    <path d="M29 45 H39 M29 56 H39 M49 45 H59 M49 56 H59"
+          fill="none"/>
+
+    <!-- Clock -->
+    <circle cx="68" cy="68" r="19"/>
+    <path d="M68 57 V68 L76 73" fill="none" stroke-width="3.5"/>
+  </g>
+</svg>

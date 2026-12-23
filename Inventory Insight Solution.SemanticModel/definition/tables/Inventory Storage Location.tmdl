@@ -1,0 +1,271 @@
+table 'Inventory Storage Location'
+	lineageTag: 9086aece-2283-4480-909b-756911ee322f
+
+	measure 'Total Count' =
+			
+			COUNTROWS('Inventory Storage Location')
+		formatString: #,0
+		lineageTag: daeb2bd6-c74b-4d71-9758-bea04e413f42
+
+	measure 'Duplicate Count' =
+			
+			COUNT('Inventory Storage Location'[DW_STORAGE_LOCATION_KEY])
+		formatString: #,0
+		lineageTag: 3d40df75-3b0c-426e-bbd1-ccc46f0e8fba
+
+	measure 'Distinct Count' =
+			
+			CALCULATE(
+			    DISTINCTCOUNT('Inventory Storage Location'[INTEGRATION_ID]),
+			    'Inventory Storage Location'[INTEGRATION_ID] <> BLANK()
+			)
+		formatString: #,0
+		lineageTag: f363c6c2-9b5e-4afa-b133-2697fff317e8
+
+	column DW_STORAGE_LOCATION_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 527ac15d-a159-4041-af4d-0e10001dcf0b
+		summarizeBy: none
+		sourceColumn: DW_STORAGE_LOCATION_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEGRATION_ID
+		dataType: string
+		isHidden
+		lineageTag: 53cad026-76eb-4550-8cd0-ec5ea66df388
+		summarizeBy: none
+		sourceColumn: INTEGRATION_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Source System Name'
+		dataType: string
+		isHidden
+		lineageTag: b16db5e8-753a-4c3c-b226-5048f10bae3b
+		summarizeBy: none
+		sourceColumn: Source System Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9beaf73f-c8d9-4bc6-aa53-e53b32a1530b
+		summarizeBy: count
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: 9fc872ab-d8e9-4f80-9554-d97fe027adaf
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 1c819784-e968-48bd-988d-ce1ce79bdb05
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: a8f84252-4cb8-4eb4-917f-408399538ca7
+			defaultHierarchy: LocalDateTable_bd730315-ac22-4f87-8c23-9cf49e897cfc.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 02d6d913-2989-41a9-8925-d661b35a6049
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: a853301f-ac9f-4903-9def-acb7530e80dc
+			defaultHierarchy: LocalDateTable_471a38f9-f3db-4ec3-a726-331c897a31c3.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DOMAIN
+		dataType: string
+		isHidden
+		lineageTag: 6c1385b4-2a68-4998-be9f-b63ab1ac365a
+		summarizeBy: none
+		sourceColumn: DOMAIN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location ID'
+		dataType: string
+		lineageTag: 36897a5e-dc50-45d0-bf3f-2c545d7b3a8d
+		summarizeBy: none
+		sourceColumn: Storage Location ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Description'
+		dataType: string
+		lineageTag: 124828d0-6048-4956-848d-65d32501dc20
+		summarizeBy: none
+		sourceColumn: Storage Location Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Branch Plant'
+		dataType: string
+		lineageTag: 7db7b101-cf65-4b66-8178-64e664aa9ea4
+		summarizeBy: none
+		sourceColumn: Storage Location Branch Plant
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Physical Location'
+		dataType: string
+		lineageTag: f0c1bce7-a2d3-42c3-b460-fd1cd4fcdeb6
+		summarizeBy: none
+		sourceColumn: Storage Location Physical Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Street Address'
+		dataType: string
+		lineageTag: 20aad64b-1f74-4e6b-8f19-6b56b5ef50c6
+		summarizeBy: none
+		sourceColumn: Storage Location Street Address
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location PO Box'
+		dataType: string
+		lineageTag: fca716fa-9e63-43a8-bbfd-fa1efba16dec
+		summarizeBy: none
+		sourceColumn: Storage Location PO Box
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Postal Code'
+		dataType: string
+		lineageTag: 0a3d06bb-3cba-4214-b3c6-99cea7cd9f9b
+		summarizeBy: none
+		sourceColumn: Storage Location Postal Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location City'
+		dataType: string
+		lineageTag: 94d3c3a9-9f48-4096-bee5-9851fa8429e4
+		summarizeBy: none
+		sourceColumn: Storage Location City
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location City Code'
+		dataType: string
+		lineageTag: e8e169ef-9b05-430d-b23f-2e3455a87b57
+		summarizeBy: none
+		sourceColumn: Storage Location City Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Country'
+		dataType: string
+		lineageTag: 1e926dea-519f-4e1c-81bd-0d634b8da4e2
+		summarizeBy: none
+		sourceColumn: Storage Location Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Region'
+		dataType: string
+		lineageTag: cbb4e6db-e800-4168-9de5-ea69db4e3ec2
+		summarizeBy: none
+		sourceColumn: Storage Location Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location County'
+		dataType: string
+		lineageTag: 59041a45-6910-4fa4-aa8b-b18766ccf5f8
+		summarizeBy: none
+		sourceColumn: Storage Location County
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Location Consignment Message'
+		dataType: string
+		lineageTag: abf34431-21f5-496a-8ba3-92c70b5ac3b0
+		summarizeBy: none
+		sourceColumn: Storage Location Consignment Message
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Inventory Storage Location' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name = "DWH"]}[Data],
+				    dbo_D_STORAGE_LOCATION = DWH{[Schema = "dbo", Item = "D_STORAGE_LOCATION"]}[Data],
+				
+				    #"Renamed Columns" =
+				        Table.RenameColumns(
+				            dbo_D_STORAGE_LOCATION,
+				            {
+				                {"BRANCH_PLANT", "Storage Location Branch Plant"},
+				                {"CITY", "Storage Location City"},
+				                {"CITY_CODE", "Storage Location City Code"},
+				                {"COUNTRY", "Storage Location Country"},
+				                {"COUNTY", "Storage Location County"},
+				                {"PHYSICAL_LOCATION", "Storage Location Physical Location"},
+				                {"PO_BOX", "Storage Location PO Box"},
+				                {"POSTAL_CODE", "Storage Location Postal Code"},
+				                {"CONSIGNMENT_ADDRESS", "Storage Location Consignment Address"},
+				                {"CONSIGNMENT_MESSAGE", "Storage Location Consignment Message"},
+				                {"REGION", "Storage Location Region"},
+				                {"STORAGE_LOCATION_DESC", "Storage Location Description"},
+				                {"STORAGE_LOCATION_ID", "Storage Location ID"},
+				                {"STREET_ADDRESS", "Storage Location Street Address"}
+				            },
+				            MissingField.Ignore
+				        ),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Renamed Columns",{{"SOURCE_SYSTEM_NAME", "Source System Name"}})
+				in
+				    #"Renamed Columns1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

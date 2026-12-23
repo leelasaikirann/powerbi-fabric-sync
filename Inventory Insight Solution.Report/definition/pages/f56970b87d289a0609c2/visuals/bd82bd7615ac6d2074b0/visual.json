@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "bd82bd7615ac6d2074b0",
+  "position": {
+    "x": 5,
+    "y": 0,
+    "z": 0,
+    "height": 166,
+    "width": 305,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "This dashboard shows where inventory is at risk of running short or going to waste. It brings together coverage, expiry, ABC class, and inventory value across plants, countries, and material types. Focus first on critical and low-coverage positions and on batches expiring within 90 days, because these carry the highest cost of stockouts and write-offs. Use the batch table to see exactly which items need action.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'This dashboard shows where inventory is at risk of running short or going to waste. It brings together coverage, expiry,'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+table 'Refresh Time'
+	lineageTag: c2c0572b-0bdf-4d94-b594-375a956dbf33
+
+	column RefreshDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d77ceaf3-4987-4595-bd83-6c1a782e3609
+		summarizeBy: none
+		sourceColumn: RefreshDate
+
+		variation Variation
+			isDefault
+			relationship: 70980ee3-93a1-4779-8617-71be1c3cb27b
+			defaultHierarchy: LocalDateTable_642d7bbd-5d72-4d3e-b7f5-1f0abc28bd8d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Refresh Time' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table[RefreshDate = datetimezone], {{DateTimeZone.UtcNow()}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

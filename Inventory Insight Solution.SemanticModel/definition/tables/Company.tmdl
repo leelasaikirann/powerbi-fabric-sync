@@ -1,0 +1,257 @@
+table Company
+	lineageTag: 97d6e6d4-c71f-4393-b24d-1b3781ad438f
+
+	column DW_COMPANY_ORG_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cc820e0f-0998-451d-9572-0d3ace1d0bc1
+		summarizeBy: none
+		sourceColumn: DW_COMPANY_ORG_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEGRATION_ID
+		dataType: string
+		isHidden
+		lineageTag: 3ac1fb40-9e8a-4fd8-843d-b190fcab2308
+		summarizeBy: none
+		sourceColumn: INTEGRATION_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Domain
+		dataType: string
+		isHidden
+		lineageTag: c119f016-1679-4381-b078-a5ef242c73f3
+		summarizeBy: none
+		sourceColumn: Domain
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOURCE_SYSTEM_NAME
+		dataType: string
+		isHidden
+		lineageTag: 9a4bafc6-7597-4ce6-9ab8-b93cadcb4345
+		summarizeBy: none
+		sourceColumn: SOURCE_SYSTEM_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: string
+		isHidden
+		lineageTag: 4d4c1385-6a37-4252-83b9-4e893c4621f9
+		summarizeBy: none
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: 2925f4ec-fe64-491f-8e4a-8b3a40fa11cd
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 64469386-b41f-4a6d-9f79-36acb3e49f05
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: cf82e0ae-cb9f-42b3-bb79-7f0a16af9eec
+			defaultHierarchy: LocalDateTable_0d102201-c615-41a8-a060-28180f80101f.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 4c604f35-6786-43e4-bb12-d41592602666
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 5d9e8e4e-b420-4a05-9778-f7bee9829794
+			defaultHierarchy: LocalDateTable_f5917b18-4a1e-4bd5-aebb-e3e790e1c6be.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Company Code'
+		dataType: string
+		lineageTag: bdecd4aa-28b5-46a3-897a-d9778c12b6f8
+		summarizeBy: none
+		sourceColumn: Company Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company Street'
+		dataType: string
+		isHidden
+		lineageTag: 06910101-a739-472b-8170-60d124dd69cd
+		summarizeBy: none
+		sourceColumn: Company Street
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company Name'
+		dataType: string
+		lineageTag: d6ef4372-4cca-4333-82cb-b207e476963b
+		summarizeBy: none
+		sourceColumn: Company Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company Address Number'
+		dataType: string
+		isHidden
+		lineageTag: 53c0c2d0-5e66-4ba1-9db1-93b22468b256
+		summarizeBy: none
+		sourceColumn: Company Address Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company City'
+		dataType: string
+		isHidden
+		lineageTag: 4f25f89d-1816-4bf3-abdc-fc2430439045
+		summarizeBy: none
+		sourceColumn: Company City
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company Country Code'
+		dataType: string
+		lineageTag: 05832558-7087-44a6-869e-cb53f08c1421
+		summarizeBy: none
+		sourceColumn: Company Country Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company Country Description'
+		dataType: string
+		isHidden
+		lineageTag: f08eb249-db04-42f2-89b4-d1ed8756dd98
+		summarizeBy: none
+		sourceColumn: Company Country Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Company Postal Code'
+		dataType: string
+		isHidden
+		lineageTag: 0112dbe6-2b2a-4617-940f-fd07fa1f6d12
+		summarizeBy: none
+		sourceColumn: Company Postal Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Chart of Accounts'
+		dataType: string
+		isHidden
+		lineageTag: 043a915b-9acd-46ef-ac79-b08b1eb9a5c6
+		summarizeBy: none
+		sourceColumn: Chart of Accounts
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Company'
+		dataType: string
+		isHidden
+		lineageTag: 80c302ce-0ddd-4c22-bf13-72dc622877cb
+		summarizeBy: none
+		sourceColumn: Global Company
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Language
+		dataType: string
+		isHidden
+		lineageTag: fc70de95-6097-45f7-af09-2646522a13b2
+		summarizeBy: none
+		sourceColumn: Language
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Local Currency'
+		dataType: string
+		lineageTag: acf8e565-0de3-4c6a-b7da-8e61b68852d6
+		summarizeBy: none
+		sourceColumn: Local Currency
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Company = m
+		mode: import
+		source = ```
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name="DWH"]}[Data],
+				    dbo_D_COMPANY_ORG = DWH{[Schema="dbo",Item="D_COMPANY_ORG"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(dbo_D_COMPANY_ORG, {
+				        {"ADDRESS_NUM", "Company Address Number"}, 
+				        {"CITY", "Company City"}, 
+				        {"COMPANY_CODE", "Company Code"}, 
+				        {"COMPANY_NAME", "Company Name"}, 
+				        {"COUNTRY", "Company Country Code"}, 
+				        {"POSTAL_CODE", "Company Postal Code"}, 
+				        {"CHART_OF_ACCOUNTS", "Chart of Accounts"},
+				        {"GLOBAL_COMPANY", "Global Company"},
+				        {"LANGUAGE", "Language"},
+				       {"LOCAL_CURRENCY", "Local Currency"},
+				        {"STREET", "Company Street"}, 
+				        {"COUNTRY_DESC", "Company Country Description"}
+				    }, MissingField.Ignore)
+				in
+				    #"Renamed Columns"
+				```
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

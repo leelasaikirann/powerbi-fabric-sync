@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f9a8529efb617e9a5286",
+  "position": {
+    "x": 1798.5888,
+    "y": 21.772800000000004,
+    "z": 34001,
+    "height": 52.56230399999999,
+    "width": 74.131199999999865
+  },
+  "visualGroup": {
+    "displayName": "Info-Button",
+    "groupMode": "ScaleMode"
+  }
+}

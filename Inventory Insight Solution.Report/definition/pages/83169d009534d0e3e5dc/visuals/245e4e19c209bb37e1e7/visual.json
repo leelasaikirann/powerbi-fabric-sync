@@ -1,0 +1,555 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "245e4e19c209bb37e1e7",
+  "position": {
+    "x": 8,
+    "y": 56,
+    "z": 2000,
+    "height": 936,
+    "width": 2454,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Count Date"
+                }
+              },
+              "queryRef": "03 Cycle Count.Count Date",
+              "nativeQueryRef": "Count Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Physical Inventory Document"
+                }
+              },
+              "queryRef": "03 Cycle Count.Physical Inventory Document",
+              "nativeQueryRef": "Physical Inventory Document"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Physical Inventory Status Desc"
+                }
+              },
+              "queryRef": "03 Cycle Count.Physical Inventory Status Desc",
+              "nativeQueryRef": "Physical Inventory Status",
+              "displayName": "Physical Inventory Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Activity Area Description"
+                }
+              },
+              "queryRef": "03 Cycle Count.Activity Area Description",
+              "nativeQueryRef": "Activity Area ",
+              "displayName": "Activity Area "
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Reason"
+                }
+              },
+              "queryRef": "03 Cycle Count.Reason",
+              "nativeQueryRef": "Reason"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Stock Type Desc"
+                }
+              },
+              "queryRef": "03 Cycle Count.Stock Type Desc",
+              "nativeQueryRef": "Stock Type",
+              "displayName": "Stock Type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Storage Section"
+                }
+              },
+              "queryRef": "03 Cycle Count.Storage Section",
+              "nativeQueryRef": "Storage Section"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Storage Bin"
+                }
+              },
+              "queryRef": "03 Cycle Count.Storage Bin",
+              "nativeQueryRef": "Storage Bin"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Batch Number"
+                }
+              },
+              "queryRef": "03 Cycle Count.Batch Number",
+              "nativeQueryRef": "Batch Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Product"
+                    }
+                  },
+                  "Property": "Product SKU"
+                }
+              },
+              "queryRef": "Product.Product SKU",
+              "nativeQueryRef": "Product SKU"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "03 Cycle Count"
+                    }
+                  },
+                  "Property": "Counter User"
+                }
+              },
+              "queryRef": "03 Cycle Count.Counter User",
+              "nativeQueryRef": "Counter User"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "03 Cycle Count"
+                        }
+                      },
+                      "Property": "Book Quantity"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(03 Cycle Count.Book Quantity)",
+              "nativeQueryRef": "Book Quantity",
+              "displayName": "Book Quantity"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "03 Cycle Count"
+                        }
+                      },
+                      "Property": "Counted Quantity"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(03 Cycle Count.Counted Quantity)",
+              "nativeQueryRef": "Counted Quantity",
+              "displayName": "Counted Quantity"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "03 Cycle Count"
+                        }
+                      },
+                      "Property": "Difference Quantity"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(03 Cycle Count.Difference Quantity)",
+              "nativeQueryRef": "Difference Quantity",
+              "displayName": "Difference Quantity"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "03 Cycle Count"
+                        }
+                      },
+                      "Property": "Difference Value"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(03 Cycle Count.Difference Value)",
+              "nativeQueryRef": "Difference Value",
+              "displayName": "Difference Value"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "03 Cycle Count"
+                        }
+                      },
+                      "Property": "Counted Quantity In Alternative Uom"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(03 Cycle Count.Counted Quantity In Alternative Uom)",
+              "nativeQueryRef": "Counted Quantity In Alternative Uom",
+              "displayName": "Counted Quantity In Alternative Uom"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "03 Cycle Count"
+                  }
+                },
+                "Property": "Activity Area Description"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "defaultColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "90D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {}
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontalWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "251.66246266319223D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Product.Product SKU"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "126.80528602778966D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "03 Cycle Count.Stock Type Desc"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "95.2363484908247D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "03 Cycle Count.Count Date"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minimal'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CCD3EB'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cycle Count Details'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "spacing": [
+        {
+          "properties": {
+            "spaceAbovePlotArea": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "5D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cycle Count Details (Table) on Count Line Details page'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

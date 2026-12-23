@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g stroke="#172554" stroke-width="3.5"
+     stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Upper clockwise arrow -->
+    <path d="M24 31 A31 31 0 0 1 72 19" fill="none"/>
+    <path d="M72 19 L70 8 L88 18 L75 31 Z" fill="#FFFFFF"/>
+
+    <!-- Lower clockwise arrow -->
+    <path d="M76 69 A31 31 0 0 1 28 81" fill="none"/>
+    <path d="M28 81 L30 92 L12 82 L25 69 Z" fill="#FFFFFF"/>
+
+    <!-- Central inventory box -->
+    <path d="M36 44 L50 36 L64 44 L50 52 Z" fill="#FFFFFF"/>
+    <path d="M36 44 V61 L50 69 L64 61 V44" fill="#FFFFFF"/>
+    <path d="M50 52 V69" fill="none"/>
+  </g>
+</svg>

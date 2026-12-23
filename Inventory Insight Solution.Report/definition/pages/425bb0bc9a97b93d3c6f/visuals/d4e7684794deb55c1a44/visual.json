@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "d4e7684794deb55c1a44",
+  "position": {
+    "x": 5,
+    "y": 0,
+    "z": 0,
+    "height": 125,
+    "width": 284,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Consignment Analysis report provides insights into inventory levels, customer accounts, inventory turns, and consignment sales performance. It helps monitor stock utilization against Schedule A targets and identify opportunities to improve inventory management and replenishment.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "color": "#252525"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The Consignment Analysis report provides insights into inventory levels, customer accounts, inventory turns, and consign'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

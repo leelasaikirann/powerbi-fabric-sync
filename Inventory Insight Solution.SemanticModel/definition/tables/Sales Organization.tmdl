@@ -1,0 +1,179 @@
+table 'Sales Organization'
+	lineageTag: bb989f4b-0e4d-44c3-a1bd-fe1ce3f3f6e1
+
+	column DW_SALES_ORG_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1612d020-fa99-4520-93ec-db109ae9cdc6
+		summarizeBy: none
+		sourceColumn: DW_SALES_ORG_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Organization'
+		dataType: string
+		lineageTag: 278b8897-9f3b-4a9e-ae63-f7c9a693782b
+		summarizeBy: none
+		sourceColumn: Sales Organization
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Organization Name'
+		dataType: string
+		lineageTag: 9cec70a3-6e98-4fec-91e4-d5b729083014
+		summarizeBy: none
+		sourceColumn: Sales Organization Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Organization Company Code'
+		dataType: string
+		lineageTag: 7a5072a3-1431-4af1-b21c-b1207d5c3f79
+		summarizeBy: none
+		sourceColumn: Sales Organization Company Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column ADDRESS_NUM
+		dataType: string
+		isHidden
+		lineageTag: b6b35741-6c35-45b0-96a9-9876a10ccefd
+		summarizeBy: none
+		sourceColumn: ADDRESS_NUM
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Street
+		dataType: string
+		lineageTag: e5f8393c-3568-4edf-8e43-fb970de5bdaf
+		summarizeBy: none
+		sourceColumn: Street
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: b29394e2-df3d-470c-b6ce-56cc1e5f6c25
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: ce8173d1-bf39-4aaa-9967-c222d7572d31
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column POSTAL_CODE
+		dataType: string
+		isHidden
+		lineageTag: bdb89f9f-254f-4039-bbf8-e0427488d0fb
+		summarizeBy: none
+		sourceColumn: POSTAL_CODE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOMAIN
+		dataType: string
+		isHidden
+		lineageTag: 6efcb83e-8ad8-4fba-b6e1-38facfce1af0
+		summarizeBy: none
+		sourceColumn: DOMAIN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEGRATION_ID
+		dataType: string
+		isHidden
+		lineageTag: ed9805a5-2e78-4ebb-ac38-a18410fc4112
+		summarizeBy: none
+		sourceColumn: INTEGRATION_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 579d2873-a6fe-445f-b4b2-9be8807f8e0e
+		summarizeBy: count
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: e108665a-7b03-43f0-982f-9ad5a63ca6a7
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 389993b0-d254-4aff-97a7-58219440c0b9
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: c382a35e-dfee-42f0-a3b9-adbc645e36c5
+			defaultHierarchy: LocalDateTable_767ff392-867c-4174-95db-78b9deafabca.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: c8b233ce-d184-418b-95e0-7471a155fb67
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: dc1bfd4a-3501-4690-b2f3-15b12df17827
+			defaultHierarchy: LocalDateTable_e0510c37-aea5-4925-8357-3590ffa4c472.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Sales Organization' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name="DWH"]}[Data],
+				    dbo_D_SALES_ORG = DWH{[Schema="dbo",Item="D_SALES_ORG"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(dbo_D_SALES_ORG,{{"CITY", "City"}, {"SALES_ORGANIZATION", "Sales Organization"}, {"SALES_ORG_COMPANY_CODE", "Sales Organization Company Code"}, {"STATE", "State"}, {"STREET", "Street"}, {"SALES_ORG_NAME", "Sales Organization Name"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+

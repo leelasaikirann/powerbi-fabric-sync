@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g stroke="#172554" stroke-width="3.2"
+     stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Currency coin -->
+    <circle cx="40" cy="57" r="29" fill="#FFFFFF"/>
+    <path d="M49 39 C46 35 34 34 31 41 C27 50 50 49 49 59 C48 68 34 72 27 64"
+          fill="none"/>
+    <path d="M39 29 V77" fill="none"/>
+
+    <!-- Rising revenue trend -->
+    <path d="M53 54 L66 41 L77 47 L91 28" fill="none"/>
+    <path d="M77 28 H91 V42" fill="#FFFFFF"/>
+  </g>
+</svg>

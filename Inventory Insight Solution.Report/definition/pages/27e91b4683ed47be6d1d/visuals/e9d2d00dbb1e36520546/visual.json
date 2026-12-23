@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "e9d2d00dbb1e36520546",
+  "position": {
+    "x": 11.963253894288378,
+    "y": 11.963253894288378,
+    "z": 0,
+    "height": 150.20529889495407,
+    "width": 435.99414192517645,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "This dashboard shows where inventory accuracy is falling short and creating financial risk. It brings together IRA %, financial exposure, net variance, recount backlogs, and zero-count alerts across fiscal periods, activity areas, product categories, and storage types. Focus first on zones below the 95% SLA target and high-exposure shrinkage drivers, because these cause stockouts and write-offs. Use the Top 10 Risk Bins table and Count Line Details to see which items need action.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "color": "#252525"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'This dashboard shows where inventory accuracy is falling short and creating financial risk. It brings together IRA %, fi'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

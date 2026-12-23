@@ -1,0 +1,706 @@
+table '03 Cycle Count'
+	lineageTag: b6353ed9-9b52-4197-becf-87f6cb22134f
+
+	column DW_CYCLE_COUNT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d4ab5300-dcf0-44c8-960f-1d215eb60956
+		summarizeBy: sum
+		sourceColumn: DW_CYCLE_COUNT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PRODUCT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 99480828-2c7c-4abf-86b3-ec033110c086
+		summarizeBy: none
+		sourceColumn: DW_PRODUCT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_PLANT_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c7d040c1-63ca-41ce-b985-8b41e438f5a0
+		summarizeBy: none
+		sourceColumn: DW_PLANT_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_BIN_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d9867177-cb18-4b26-b5b1-4512573769d7
+		summarizeBy: none
+		sourceColumn: DW_BIN_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_COUNT_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4e2d6388-b490-4fdd-80ff-dadc930b38f4
+		summarizeBy: none
+		sourceColumn: DW_COUNT_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_POSTING_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8ac8b988-9aa3-4e9a-b60a-afcdce6a2016
+		summarizeBy: sum
+		sourceColumn: DW_POSTING_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_LOT_RECEIPT_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a28a3043-5d37-48f3-b8a7-64f116add013
+		summarizeBy: sum
+		sourceColumn: DW_LOT_RECEIPT_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_LOT_EXP_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 84947854-f758-407b-98d1-0fe19a11a4b5
+		summarizeBy: sum
+		sourceColumn: DW_LOT_EXP_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DW_BATCH_MANUFACTURE_DATE_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aa361c23-8c3f-436c-95f4-003addda953a
+		summarizeBy: sum
+		sourceColumn: DW_BATCH_MANUFACTURE_DATE_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Difference Quantity'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: 79644aa2-51db-4a79-90e9-de54bb374ab9
+		summarizeBy: sum
+		sourceColumn: Difference Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Absolute Difference Quantity'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: 4fa49b56-6926-4c5d-9965-795eb8a85c3d
+		summarizeBy: sum
+		sourceColumn: Absolute Difference Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SOURCE_SYSTEM_NAME
+		dataType: string
+		isHidden
+		lineageTag: bc515036-8856-4908-a802-c0a3c4a022fe
+		summarizeBy: none
+		sourceColumn: SOURCE_SYSTEM_NAME
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROCESS_ID
+		dataType: string
+		isHidden
+		lineageTag: c394595c-58f9-40f1-a8c0-b4aa3ccbdb7d
+		summarizeBy: none
+		sourceColumn: PROCESS_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DELETE_IND
+		dataType: string
+		isHidden
+		lineageTag: 1c704236-5980-4b88-858d-365455ab4fd6
+		summarizeBy: none
+		sourceColumn: DELETE_IND
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSERT_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: dd65c325-e181-43fe-88a7-490f58d4ab9d
+		summarizeBy: none
+		sourceColumn: INSERT_DATE
+
+		variation Variation
+			isDefault
+			relationship: 3a0dfb3d-da82-4e1b-859d-f2b77d63e990
+			defaultHierarchy: LocalDateTable_a9ff05d2-3b43-434c-bfa2-61baee505d6b.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPDATE_DATE
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 70bd69e6-295b-4983-a3de-ed0e8f061a94
+		summarizeBy: none
+		sourceColumn: UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: bdf7353f-f3b3-4c7b-98ab-61d3fb22d088
+			defaultHierarchy: LocalDateTable_f0f14907-60be-4414-b686-65929d8e0eb9.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Physical Inventory Document'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: e0b1b3eb-545b-41ec-b4be-f8594248d5c3
+		summarizeBy: none
+		sourceColumn: Physical Inventory Document
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 1dfea883-9df6-4f30-bc99-cc24175106f4
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Document Year'
+		dataType: int64
+		formatString: 0
+		displayFolder: Cycle Count Details
+		lineageTag: a116542e-d13c-4942-8038-bba271010645
+		summarizeBy: none
+		sourceColumn: Document Year
+
+		annotation SummarizationSetBy = User
+
+	column 'Storage Section'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: ba411ba1-2dfd-422d-a788-b936c6157f7d
+		summarizeBy: none
+		sourceColumn: Storage Section
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Bin'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: f9036cf2-ac63-4b65-b644-6d396b64c0a7
+		summarizeBy: none
+		sourceColumn: Storage Bin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Batch Number'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 696f026d-b0c1-40c9-abb0-e6fd9ba0d6de
+		summarizeBy: none
+		sourceColumn: Batch Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: c016a1f8-1efc-49b2-9be1-603348c6b859
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Count Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		displayFolder: Cycle Count Details
+		lineageTag: b3d47d6d-d275-4d80-a857-596b35c3d480
+		summarizeBy: none
+		sourceColumn: Count Date
+
+		variation Variation
+			isDefault
+			relationship: ad4d3fc8-99cb-4d42-b71f-8c06b0c2f084
+			defaultHierarchy: LocalDateTable_ae885231-6cfe-455b-ac5c-2a8023f2f32a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'Book Quantity'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: 0b0e118a-6fe4-4a33-89ed-485c1dc6d534
+		summarizeBy: sum
+		sourceColumn: Book Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Counted Quantity'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: 10b329ff-dc18-481c-9dc6-5a07d6e4ed0f
+		summarizeBy: sum
+		sourceColumn: Counted Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Difference Value'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: 45d7500e-c8e3-4e96-8835-85ccfc3b9746
+		summarizeBy: sum
+		sourceColumn: Difference Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Absolute Difference Value'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: a292522c-7847-4bb1-bb34-1f39e9b5a31f
+		summarizeBy: sum
+		sourceColumn: Absolute Difference Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Counted Quantity In Alternative Uom'
+		dataType: double
+		displayFolder: Cycle Count Measures
+		lineageTag: 834a7f4e-2fd0-49eb-b442-0dde8b0cfe53
+		summarizeBy: sum
+		sourceColumn: Counted Quantity In Alternative Uom
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Physical Inventory Procedure'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 51ddd788-0b31-478a-b8a7-104b3c2abc72
+		summarizeBy: none
+		sourceColumn: Physical Inventory Procedure
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Physical Inventory Status'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 5294da52-8c06-43a8-84f3-8ecf33f0576a
+		summarizeBy: none
+		sourceColumn: Physical Inventory Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Physical Inventory Status Desc'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: e73c887d-15e6-4c3e-a51a-0d662f86b14a
+		summarizeBy: none
+		sourceColumn: Physical Inventory Status Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Activity Area'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 62aa51cb-48b7-40ca-af02-945e4a05c3a7
+		summarizeBy: none
+		sourceColumn: Activity Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Activity Area Description'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 41a2db86-6e5c-4e70-9923-6b54e5c7b6eb
+		summarizeBy: none
+		sourceColumn: Activity Area Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reason
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: cbbf9f48-0c4d-4403-b08f-0af0ad981df1
+		summarizeBy: none
+		sourceColumn: Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column Priority
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 34cf90d3-f759-4fed-9adf-ad708ab7a881
+		summarizeBy: none
+		sourceColumn: Priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Count Time'
+		dataType: dateTime
+		formatString: Long Time
+		displayFolder: Cycle Count Details
+		lineageTag: 344e9fea-8178-4512-8e62-79544128b0ce
+		summarizeBy: none
+		sourceColumn: Count Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Counter User'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 61846678-572c-425d-9994-caa8dea424a2
+		summarizeBy: none
+		sourceColumn: Counter User
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time Of Posting'
+		dataType: dateTime
+		formatString: Long Time
+		displayFolder: Cycle Count Details
+		lineageTag: 66da4cb2-f6d5-4d3c-bea9-1365aa8e1b80
+		summarizeBy: none
+		sourceColumn: Time Of Posting
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Stock Type'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: bfcbe462-c298-4d20-a9f6-25c4338b28ee
+		summarizeBy: none
+		sourceColumn: Stock Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Stock Type Desc'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: a6116448-2afa-42a8-aa64-b40d35220091
+		summarizeBy: none
+		sourceColumn: Stock Type Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Party Entitled To Dispose'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 32a7b097-b793-4a63-aa53-b74f80e42bae
+		summarizeBy: none
+		sourceColumn: Party Entitled To Dispose
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Partner Role'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 0ff531ef-6c99-4e9b-984f-49b6ca6e122a
+		summarizeBy: none
+		sourceColumn: Partner Role
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Partner Role Desc'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 65e4a937-ac6d-45ba-ade4-285d70c2cda4
+		summarizeBy: none
+		sourceColumn: Partner Role Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column Owner
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: fb338d1f-605b-4264-ba7a-bb57a97f3495
+		summarizeBy: none
+		sourceColumn: Owner
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Order Item'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 185d7b3d-60d6-438f-a896-0d1bc705620c
+		summarizeBy: none
+		sourceColumn: Sales Order Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column Usage
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 2dad0414-a0d2-4115-aec3-4255fd2cc462
+		summarizeBy: none
+		sourceColumn: Usage
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Document Category'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 89db5eb8-ba05-4830-a05e-eea916110f5b
+		summarizeBy: none
+		sourceColumn: Document Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Country Of Origin'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 7b3cd5e1-b869-4290-9124-48c341ac9219
+		summarizeBy: none
+		sourceColumn: Country Of Origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Country Of Origin Desc'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 371b728d-ddf2-42d2-a7d3-c5b8b78c8848
+		summarizeBy: none
+		sourceColumn: Country Of Origin Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Stock Identification'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 0ebda544-2cf2-4aad-9a71-59fa0f87b126
+		summarizeBy: none
+		sourceColumn: Stock Identification
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Stock Reference'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 5be87485-0fae-4726-a3fe-add107ba7fba
+		summarizeBy: none
+		sourceColumn: Stock Reference
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Stock Reference Item'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: a730da2f-0771-4288-aba7-74c9d37804a3
+		summarizeBy: none
+		sourceColumn: Stock Reference Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Inspection Type'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 540c46df-3829-4c90-b0e8-44a9603fc5e1
+		summarizeBy: none
+		sourceColumn: Inspection Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Exception Code'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 2a81bd09-af72-415e-b3a5-570474b8e277
+		summarizeBy: none
+		sourceColumn: Exception Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valuation Unit'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 42460f85-bd85-4351-b565-393815973a9d
+		summarizeBy: none
+		sourceColumn: Valuation Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Handling Unit'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 7db3c0c5-c345-415a-9a18-eca4efacef85
+		summarizeBy: none
+		sourceColumn: Handling Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Handling Unit Desc'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 66aec733-9bf5-4e84-81fd-0e7869a09e22
+		summarizeBy: none
+		sourceColumn: Handling Unit Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Storage Type'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 6797eed2-4aba-4c7e-b109-fa635a7d7960
+		summarizeBy: none
+		sourceColumn: Storage Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Alt Unit Of Measure'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: d5bc0576-2063-4be3-8ac1-2a6355666004
+		summarizeBy: none
+		sourceColumn: Alt Unit Of Measure
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zero Count'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: e30179cd-d3ae-4b4a-a468-3d4224004e3c
+		summarizeBy: none
+		sourceColumn: Zero Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Domain Name'
+		dataType: string
+		displayFolder: Cycle Count Details
+		lineageTag: 263cf8c0-6708-4e76-b0bd-4f1f372eae06
+		summarizeBy: none
+		sourceColumn: Domain Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition '03 Cycle Count' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com", "DWH"),
+				    dbo_F_CYCLE_COUNT = Source{[Schema="dbo",Item="F_CYCLE_COUNT"]}[Data],
+				
+				    #"Renamed Columns" = Table.RenameColumns(dbo_F_CYCLE_COUNT, {
+				        {"BOOK_QUANTITY", "Book Quantity"},
+				        {"COUNTED_QUANTITY", "Counted Quantity"},
+				        {"DIFFERENCE_QUANTITY", "Difference Quantity"},
+				        {"ABSOLUTE_DIFFERENCE_QUANTITY", "Absolute Difference Quantity"},
+				        {"DIFFERENCE_VALUE", "Difference Value"},
+				        {"ABSOLUTE_DIFFERENCE_VALUE", "Absolute Difference Value"},
+				        {"ACTIVITY_AREA", "Activity Area"},
+				        {"ACTIVITY_AREA_DESC", "Activity Area Description"},
+				        {"COUNTER_USER", "Counter User"},
+				        {"COUNT_TIME", "Count Time"},
+				        {"COUNT_DATE", "Count Date"},
+				        {"STORAGE_TYPE", "Storage Type"},
+				        {"STORAGE_BIN", "Storage Bin"},
+				        {"STORAGE_SECTION", "Storage Section"},
+				        {"HANDLING_UNIT", "Handling Unit"},
+				        {"HANDLING_UNIT_DESC", "Handling Unit Desc"},
+				        {"ALT_UNIT_OF_MEASURE", "Alt Unit Of Measure"},
+				        {"COUNTED_QUANTITY_IN_ALTERNATIVE_UOM", "Counted Quantity In Alternative Uom"},
+				        {"INSPECTION_TYPE", "Inspection Type"},
+				        {"EXCEPTION_CODE", "Exception Code"},
+				        {"PHYSICAL_INVENTORY_DOCUMENT", "Physical Inventory Document"},
+				        {"ITEM", "Item"},
+				        {"DOCUMENT_YEAR", "Document Year"},
+				        {"PHYSICAL_INVENTORY_PROCEDURE", "Physical Inventory Procedure"},
+				        {"PHYSICAL_INVENTORY_STATUS", "Physical Inventory Status"},
+				        {"PHYSICAL_INVENTORY_STATUS_DESC", "Physical Inventory Status Desc"},
+				        {"REASON", "Reason"},
+				        {"PRIORITY", "Priority"},
+				        {"TIME_OF_POSTING", "Time Of Posting"},
+				        {"STOCK_TYPE", "Stock Type"},
+				        {"STOCK_TYPE_DESC", "Stock Type Desc"},
+				        {"PARTY_ENTITLED_TO_DISPOSE", "Party Entitled To Dispose"},
+				        {"PARTNER_ROLE", "Partner Role"},
+				        {"PARTNER_ROLE_DESC", "Partner Role Desc"},
+				        {"OWNER", "Owner"},
+				        {"SALES_ORDER_ITEM", "Sales Order Item"},
+				        {"USAGE", "Usage"},
+				        {"DOCUMENT_CATEGORY", "Document Category"},
+				        {"COUNTRY_OF_ORIGIN", "Country Of Origin"},
+				        {"COUNTRY_OF_ORIGIN_DESC", "Country Of Origin Desc"},
+				        {"STOCK_IDENTIFICATION", "Stock Identification"},
+				        {"STOCK_REFERENCE", "Stock Reference"},
+				        {"STOCK_REFERENCE_ITEM", "Stock Reference Item"},
+				        {"VALUATION_UNIT", "Valuation Unit"},
+				        {"ZERO_COUNT", "Zero Count"},
+				        {"PRODUCT", "Product"},
+				        {"BATCH", "Batch Number"},
+				        {"DOMAIN", "Domain Name"},
+				        {"UNIT_COST", "Unit Cost"}
+				    }, MissingField.Ignore)
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

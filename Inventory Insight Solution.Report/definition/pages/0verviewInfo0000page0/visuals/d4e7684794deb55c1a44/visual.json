@@ -1,0 +1,63 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "d4e7684794deb55c1a44",
+  "position": {
+    "x": 5,
+    "y": 0,
+    "z": 0,
+    "height": 125,
+    "width": 284,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Overview brings the headline KPI and one key chart from each of the six dashboards onto one page.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#252525"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Use the slicers to filter every visual here; use the navigation icons to open a dashboard for detail.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#252525"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The Overview brings the headline KPI and one key chart from each of the six dashboards onto one page.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

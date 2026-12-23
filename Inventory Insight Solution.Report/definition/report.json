@@ -1,0 +1,408 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.5.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.14.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Custom05676433549491755.json",
+      "reportVersionAtImport": {
+        "visual": "2.14.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "sunburst_visual_7866DD911E374F88B8C085F91F12F0D7",
+    "Sunburst1445472000808",
+    "TornadoChart1452517688218",
+    "smartVisualsTornadoC3E81B5F2A9D4E7B8F16A0D4C92E57B1",
+    "htmlContent443BE3AD55E043BF878BED274D3A6855"
+  ],
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "01_inventory_accuracy03903889546993444.png",
+          "path": "01_inventory_accuracy03903889546993444.png",
+          "type": "Image"
+        },
+        {
+          "name": "01_inventory_accuracy7898538457441929.png",
+          "path": "01_inventory_accuracy7898538457441929.png",
+          "type": "Image"
+        },
+        {
+          "name": "01_inventory_turns7717563940177182.png",
+          "path": "01_inventory_turns7717563940177182.png",
+          "type": "Image"
+        },
+        {
+          "name": "02_current_month_inventory_(1)4267084427150575.png",
+          "path": "02_current_month_inventory_(1)4267084427150575.png",
+          "type": "Image"
+        },
+        {
+          "name": "02_gross_financial_exposure043704281335590234.png",
+          "path": "02_gross_financial_exposure043704281335590234.png",
+          "type": "Image"
+        },
+        {
+          "name": "02_gross_financial_exposure8794488725525326.png",
+          "path": "02_gross_financial_exposure8794488725525326.png",
+          "type": "Image"
+        },
+        {
+          "name": "03_net_financial_variance045772055162332514.png",
+          "path": "03_net_financial_variance045772055162332514.png",
+          "type": "Image"
+        },
+        {
+          "name": "03_ttm_cogs_units5767134086314213.png",
+          "path": "03_ttm_cogs_units5767134086314213.png",
+          "type": "Image"
+        },
+        {
+          "name": "04_current_month_cogs_units18258633183377448.png",
+          "path": "04_current_month_cogs_units18258633183377448.png",
+          "type": "Image"
+        },
+        {
+          "name": "04_total_abs_variance_qty7953074949370518.png",
+          "path": "04_total_abs_variance_qty7953074949370518.png",
+          "type": "Image"
+        },
+        {
+          "name": "05_actionable_backlog_docs42916208667816214.png",
+          "path": "05_actionable_backlog_docs42916208667816214.png",
+          "type": "Image"
+        },
+        {
+          "name": "05_moh9664293374055489.png",
+          "path": "05_moh9664293374055489.png",
+          "type": "Image"
+        },
+        {
+          "name": "06_dio2917319105251851.png",
+          "path": "06_dio2917319105251851.png",
+          "type": "Image"
+        },
+        {
+          "name": "06_zero_count_alerts3154412727288044.png",
+          "path": "06_zero_count_alerts3154412727288044.png",
+          "type": "Image"
+        },
+        {
+          "name": "30_days3996649592902586.png",
+          "path": "30_days3996649592902586.png",
+          "type": "Image"
+        },
+        {
+          "name": "accuracy5654462848870497.png",
+          "path": "accuracy5654462848870497.png",
+          "type": "Image"
+        },
+        {
+          "name": "Active_Accounts0720760804788686.svg",
+          "path": "Active_Accounts0720760804788686.svg",
+          "type": "Image"
+        },
+        {
+          "name": "active_reps_bw9792557784393056.png",
+          "path": "active_reps_bw9792557784393056.png",
+          "type": "Image"
+        },
+        {
+          "name": "Area_Breakdown595803646308031.svg",
+          "path": "Area_Breakdown595803646308031.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Area_Breakdown9905475693477571.svg",
+          "path": "Area_Breakdown9905475693477571.svg",
+          "type": "Image"
+        },
+        {
+          "name": "avg_rep_bw_inverted7025359682766757.png",
+          "path": "avg_rep_bw_inverted7025359682766757.png",
+          "type": "Image"
+        },
+        {
+          "name": "consignment_analysis5092970609357259.png",
+          "path": "consignment_analysis5092970609357259.png",
+          "type": "Image"
+        },
+        {
+          "name": "critical_coverage540768020294718.png",
+          "path": "critical_coverage540768020294718.png",
+          "type": "Image"
+        },
+        {
+          "name": "Custom05676433549491755.json",
+          "path": "Custom05676433549491755.json",
+          "type": "Image"
+        },
+        {
+          "name": "cycle_count6802006616216552.png",
+          "path": "cycle_count6802006616216552.png",
+          "type": "Image"
+        },
+        {
+          "name": "days_on_hand_bw5924383897224665.png",
+          "path": "days_on_hand_bw5924383897224665.png",
+          "type": "Image"
+        },
+        {
+          "name": "dead_stock_bw3935724260604587.png",
+          "path": "dead_stock_bw3935724260604587.png",
+          "type": "Image"
+        },
+        {
+          "name": "expired_inventory5436589702142022.png",
+          "path": "expired_inventory5436589702142022.png",
+          "type": "Image"
+        },
+        {
+          "name": "expired_inventory8525977131057986.png",
+          "path": "expired_inventory8525977131057986.png",
+          "type": "Image"
+        },
+        {
+          "name": "expiry_bw20895534606765365.png",
+          "path": "expiry_bw20895534606765365.png",
+          "type": "Image"
+        },
+        {
+          "name": "home7156055121120359.png",
+          "path": "home7156055121120359.png",
+          "type": "Image"
+        },
+        {
+          "name": "Iinactive_Accounts9092416212930217.svg",
+          "path": "Iinactive_Accounts9092416212930217.svg",
+          "type": "Image"
+        },
+        {
+          "name": "information-button7095570824820416.png",
+          "path": "information-button7095570824820416.png",
+          "type": "Image"
+        },
+        {
+          "name": "inventory_aging_by_customer6145439150430961.png",
+          "path": "inventory_aging_by_customer6145439150430961.png",
+          "type": "Image"
+        },
+        {
+          "name": "inventory_turnover2674587310180344.png",
+          "path": "inventory_turnover2674587310180344.png",
+          "type": "Image"
+        },
+        {
+          "name": "Inventory_Turns3792378086679584.svg",
+          "path": "Inventory_Turns3792378086679584.svg",
+          "type": "Image"
+        },
+        {
+          "name": "inventory_value3050561934094972.png",
+          "path": "inventory_value3050561934094972.png",
+          "type": "Image"
+        },
+        {
+          "name": "inventory_value8815896143102053.png",
+          "path": "inventory_value8815896143102053.png",
+          "type": "Image"
+        },
+        {
+          "name": "logo2572811093346451.png",
+          "path": "logo2572811093346451.png",
+          "type": "Image"
+        },
+        {
+          "name": "low_coverage5249056440085235.png",
+          "path": "low_coverage5249056440085235.png",
+          "type": "Image"
+        },
+        {
+          "name": "material_health7333261494664897.png",
+          "path": "material_health7333261494664897.png",
+          "type": "Image"
+        },
+        {
+          "name": "Months_On_Hand15720755686671872.svg",
+          "path": "Months_On_Hand15720755686671872.svg",
+          "type": "Image"
+        },
+        {
+          "name": "NEW7402379927740216.svg",
+          "path": "NEW7402379927740216.svg",
+          "type": "Image"
+        },
+        {
+          "name": "overview5512093847261038.png",
+          "path": "overview5512093847261038.png",
+          "type": "Image"
+        },
+        {
+          "name": "Revenue_Growth_Down17704283777243324.svg",
+          "path": "Revenue_Growth_Down17704283777243324.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Revenuee34613730017164823.svg",
+          "path": "Revenuee34613730017164823.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Screenshot_2026-11-24_08450438941738690659844.png",
+          "path": "Screenshot_2026-11-24_08450438941738690659844.png",
+          "type": "Image"
+        },
+        {
+          "name": "Screenshot_2026-11-30_1457302959638655524317.png",
+          "path": "Screenshot_2026-11-30_1457302959638655524317.png",
+          "type": "Image"
+        },
+        {
+          "name": "Screenshot_2026-11-30_14580207852347115824432.png",
+          "path": "Screenshot_2026-11-30_14580207852347115824432.png",
+          "type": "Image"
+        },
+        {
+          "name": "Screenshot_2026-11-30_14582124655865125910836.png",
+          "path": "Screenshot_2026-11-30_14582124655865125910836.png",
+          "type": "Image"
+        },
+        {
+          "name": "Screenshot_2026-11-30_1458446107710459003869.png",
+          "path": "Screenshot_2026-11-30_1458446107710459003869.png",
+          "type": "Image"
+        },
+        {
+          "name": "Screenshot_2026-11-30_145858017318861689056386.png",
+          "path": "Screenshot_2026-11-30_145858017318861689056386.png",
+          "type": "Image"
+        },
+        {
+          "name": "toggle_to_chart3821387483704958.png",
+          "path": "toggle_to_chart3821387483704958.png",
+          "type": "Image"
+        },
+        {
+          "name": "toggle_to_table8186452533894174.png",
+          "path": "toggle_to_table8186452533894174.png",
+          "type": "Image"
+        },
+        {
+          "name": "Total_Accounts8594048318662961.svg",
+          "path": "Total_Accounts8594048318662961.svg",
+          "type": "Image"
+        },
+        {
+          "name": "total_bw67596686265338.png",
+          "path": "total_bw67596686265338.png",
+          "type": "Image"
+        },
+        {
+          "name": "trunk_analysis4237744278066382.png",
+          "path": "trunk_analysis4237744278066382.png",
+          "type": "Image"
+        },
+        {
+          "name": "trunk_turns_bw40094623773967597.png",
+          "path": "trunk_turns_bw40094623773967597.png",
+          "type": "Image"
+        },
+        {
+          "name": "under_2_weeks8363592392145144.png",
+          "path": "under_2_weeks8363592392145144.png",
+          "type": "Image"
+        },
+        {
+          "name": "under_2_weeks8615744822171522.png",
+          "path": "under_2_weeks8615744822171522.png",
+          "type": "Image"
+        },
+        {
+          "name": "units_on_hand_bw8922158820864685.png",
+          "path": "units_on_hand_bw8922158820864685.png",
+          "type": "Image"
+        },
+        {
+          "name": "value20201205245264964.png",
+          "path": "value20201205245264964.png",
+          "type": "Image"
+        },
+        {
+          "name": "white-filter5568231241887979.png",
+          "path": "white-filter5568231241887979.png",
+          "type": "Image"
+        }
+      ]
+    },
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU10",
+          "path": "BaseThemes/Fluent2-CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

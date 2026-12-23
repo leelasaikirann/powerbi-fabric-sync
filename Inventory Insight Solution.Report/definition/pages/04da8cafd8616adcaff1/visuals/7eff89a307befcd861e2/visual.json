@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "7eff89a307befcd861e2",
+  "position": {
+    "x": 10.91329272260178,
+    "y": 7.17979784381696,
+    "z": 0,
+    "height": 142.73438113508118,
+    "width": 383.975588687331,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "This page provides a detailed view of inventory scheduled to expire in the selected month. It shows the customers holding the stock, product SKUs, product families, batch numbers, expiry dates, and quantities due to expire. The information is based on the latest completed month's inventory snapshot and helps identify batches that may require attention before expiry.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "color": "#252525"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'This page provides a detailed view of inventory scheduled to expire in the selected month. It shows the customers holdin'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

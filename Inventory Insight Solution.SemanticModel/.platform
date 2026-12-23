@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Inventory Insight Solution"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "16f5b649-e329-aa97-4e88-e4a17090002e"
+  }
+}

@@ -1,0 +1,875 @@
+table 'Customer Hierarchy'
+	lineageTag: c5b3239f-9218-4969-8a38-2933a8f7bd13
+
+	column DW_CUSTOMER_KEY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6b6d3a49-238d-469b-91b6-393d2b7e8324
+		summarizeBy: none
+		sourceColumn: DW_CUSTOMER_KEY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Integration ID'
+		dataType: string
+		isHidden
+		lineageTag: 0a687928-2b45-4487-bbc0-e70fc9b715d7
+		summarizeBy: none
+		sourceColumn: Integration ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Domain
+		dataType: string
+		isHidden
+		lineageTag: ca08af23-f91b-49e2-a80b-71ee0af46f13
+		summarizeBy: none
+		sourceColumn: Domain
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Number'
+		dataType: string
+		isHidden
+		lineageTag: 14448ecf-c167-4d5d-bd93-fcd2e21ac69a
+		summarizeBy: none
+		sourceColumn: Customer Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name'
+		dataType: string
+		isHidden
+		lineageTag: 4a5839ed-7723-438c-80e4-b43e17e580dc
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name 2'
+		dataType: string
+		isHidden
+		lineageTag: 14dca5a5-d849-486c-a6ef-1cd33b629006
+		summarizeBy: none
+		sourceColumn: Customer Name 2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name 3'
+		dataType: string
+		isHidden
+		lineageTag: b8bd754b-39d6-44a0-a322-e6c512bffbdc
+		summarizeBy: none
+		sourceColumn: Customer Name 3
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name 4'
+		dataType: string
+		isHidden
+		lineageTag: 7254a94b-dccf-459e-924a-675df106bc2e
+		summarizeBy: none
+		sourceColumn: Customer Name 4
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address Number'
+		dataType: string
+		isHidden
+		lineageTag: 799de307-b198-46dc-9b3b-3f68be3afc5e
+		summarizeBy: none
+		sourceColumn: Customer Address Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 1'
+		dataType: string
+		isHidden
+		lineageTag: c6667018-f6ba-4846-996a-75129dc9d5d4
+		summarizeBy: none
+		sourceColumn: Customer Address 1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 2'
+		dataType: string
+		isHidden
+		lineageTag: e1c46a6b-7a4d-499d-94e6-51609aa1541a
+		summarizeBy: none
+		sourceColumn: Customer Address 2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 3'
+		dataType: string
+		isHidden
+		lineageTag: 2c4b72a7-6b96-4c30-b8d4-0c0af7e7dec3
+		summarizeBy: none
+		sourceColumn: Customer Address 3
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Address 4'
+		dataType: string
+		isHidden
+		lineageTag: 6fa9c11b-888f-4600-a4f3-83f92e345541
+		summarizeBy: none
+		sourceColumn: Customer Address 4
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Email'
+		dataType: string
+		isHidden
+		lineageTag: 6d6b384e-54fe-46e5-905d-75779073027a
+		summarizeBy: none
+		sourceColumn: Customer Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer State'
+		dataType: string
+		isHidden
+		lineageTag: 1d1dc813-8147-4e40-9b9d-527241a0cd9a
+		summarizeBy: none
+		sourceColumn: Customer State
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Global Location Number (GLN)'
+		dataType: string
+		isHidden
+		lineageTag: 55bf4f81-6bf5-41e6-90bc-c58a29479b07
+		summarizeBy: none
+		sourceColumn: Customer Global Location Number (GLN)
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer City'
+		dataType: string
+		isHidden
+		lineageTag: 657a7640-4ecf-4ba8-b31e-c5a6d17577bd
+		summarizeBy: none
+		sourceColumn: Customer City
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer PO City'
+		dataType: string
+		isHidden
+		lineageTag: 2543a71c-ea0e-48f7-8912-e2e4ae5aed30
+		summarizeBy: none
+		sourceColumn: Customer PO City
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Zip Code'
+		dataType: string
+		isHidden
+		lineageTag: c3846f3b-dd53-41bf-ac53-fc962066edab
+		summarizeBy: none
+		sourceColumn: Customer Zip Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Tel 1'
+		dataType: string
+		isHidden
+		lineageTag: f6dba39b-2458-44c3-b086-928cd628851d
+		summarizeBy: none
+		sourceColumn: Customer Tel 1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Country Code'
+		dataType: string
+		isHidden
+		lineageTag: 802ef3a3-ea14-4c36-a8a1-44ea2a33463a
+		summarizeBy: none
+		sourceColumn: Customer Country Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Country Description'
+		dataType: string
+		isHidden
+		lineageTag: 8c621ddf-5a1a-4449-aca3-0d17047611bb
+		summarizeBy: none
+		sourceColumn: Customer Country Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer PO Box'
+		dataType: string
+		isHidden
+		lineageTag: ec959b48-f004-4a3e-a86a-68bf671ea5e8
+		summarizeBy: none
+		sourceColumn: Customer PO Box
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type Code'
+		dataType: string
+		isHidden
+		lineageTag: af7dc4eb-6f07-4540-a0a6-39fd7c9f8f60
+		summarizeBy: none
+		sourceColumn: Customer Type Code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Type Description'
+		dataType: string
+		isHidden
+		lineageTag: 94f5bf01-8e9e-44b0-898b-2a60680ec68e
+		summarizeBy: none
+		sourceColumn: Customer Type Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Invoice Email'
+		dataType: string
+		isHidden
+		lineageTag: a91b81c4-a9da-4a71-8aa3-b067abb0e199
+		summarizeBy: none
+		sourceColumn: Invoice Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Consignment Flag'
+		dataType: string
+		isHidden
+		lineageTag: bcd43701-438f-4100-888c-6a674bd11d9a
+		summarizeBy: none
+		sourceColumn: Customer Consignment Flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Definitive ID'
+		dataType: string
+		isHidden
+		lineageTag: aeebd0d6-47fc-4173-8ce5-8087da2ea71e
+		summarizeBy: none
+		sourceColumn: Customer Definitive ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer IDN'
+		dataType: string
+		isHidden
+		lineageTag: ed4e1db6-3455-428e-b2f9-dddf03c65ed5
+		summarizeBy: none
+		sourceColumn: Customer IDN
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer GPO'
+		dataType: string
+		isHidden
+		lineageTag: 5f022d50-1cfc-43ba-99b0-f821fcafddb1
+		summarizeBy: none
+		sourceColumn: Customer GPO
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Blocked'
+		dataType: string
+		isHidden
+		lineageTag: 36cb5f9e-fee6-462b-858e-27c4ee8431c0
+		summarizeBy: none
+		sourceColumn: Customer Blocked
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Trade PNR Company ID'
+		dataType: string
+		isHidden
+		lineageTag: 058aa758-cf0d-4434-a265-ac0d6901bbd3
+		summarizeBy: none
+		sourceColumn: Customer Trade PNR Company ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer FCS'
+		dataType: string
+		isHidden
+		lineageTag: ad0b2953-3ff5-470f-ac5a-247b92e0178c
+		summarizeBy: none
+		sourceColumn: Customer FCS
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer R2P Flag'
+		dataType: string
+		isHidden
+		lineageTag: 061f382d-1d7a-42ef-9828-2bc203735e80
+		summarizeBy: none
+		sourceColumn: Customer R2P Flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Collections Specialist'
+		dataType: string
+		isHidden
+		lineageTag: 88c01d2e-2711-4084-bbdc-b0cf96cea0ce
+		summarizeBy: none
+		sourceColumn: Customer Collections Specialist
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Creation Date'
+		dataType: string
+		isHidden
+		lineageTag: c457bdb4-6587-4f81-87d6-8c0bb031acc8
+		summarizeBy: none
+		sourceColumn: Customer Creation Date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer IDN Division'
+		dataType: string
+		isHidden
+		lineageTag: 6546f83a-a8da-4296-9943-bf2e9f089d9d
+		summarizeBy: none
+		sourceColumn: Customer IDN Division
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Archive Flag'
+		dataType: string
+		isHidden
+		lineageTag: d20ee2cd-fa81-400f-9f74-77934f6f902c
+		summarizeBy: none
+		sourceColumn: Customer Archive Flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'JDE Address Number'
+		dataType: string
+		isHidden
+		lineageTag: 9b071cff-9d08-4014-ae23-6040f6264cd9
+		summarizeBy: none
+		sourceColumn: JDE Address Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Modified Date'
+		dataType: string
+		isHidden
+		lineageTag: 36f5564f-858b-453d-a55b-2207eb4bc25c
+		summarizeBy: none
+		sourceColumn: Customer Modified Date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Rep ID'
+		dataType: string
+		isHidden
+		lineageTag: 27e6c52e-8d2b-4858-adf4-78804d307f47
+		summarizeBy: none
+		sourceColumn: Sales Rep ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Sales Rep First Name'
+		dataType: string
+		isHidden
+		lineageTag: b668a240-6c08-41d3-a9bb-81adac2f7d9e
+		summarizeBy: none
+		sourceColumn: Customer Sales Rep First Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Rep Last Name'
+		dataType: string
+		isHidden
+		lineageTag: 7ae02889-2124-45d7-8b3a-03c3da3580c1
+		summarizeBy: none
+		sourceColumn: Sales Rep Last Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Rep Contact'
+		dataType: string
+		isHidden
+		lineageTag: 0c600567-bb60-4a5a-8def-07f834875be1
+		summarizeBy: none
+		sourceColumn: Sales Rep Contact
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Tarriff Exempt Flag'
+		dataType: string
+		isHidden
+		lineageTag: d34d9a16-e46b-4872-9c2c-5969d812fcf1
+		summarizeBy: none
+		sourceColumn: Customer Tarriff Exempt Flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Clinical Reps'
+		dataType: string
+		isHidden
+		lineageTag: ddbc4b60-2b5d-452f-a243-e2f8d596ee3f
+		summarizeBy: none
+		sourceColumn: Clinical Reps
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Sales Organization'
+		dataType: string
+		isHidden
+		lineageTag: 94f01a3d-d474-4e7e-bf05-ec831e2ce982
+		summarizeBy: none
+		sourceColumn: Customer Sales Organization
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Sales Organization Description'
+		dataType: string
+		isHidden
+		lineageTag: e0ac7ead-6117-4bf5-b81b-581100df51ed
+		summarizeBy: none
+		sourceColumn: Customer Sales Organization Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Product Division'
+		dataType: string
+		isHidden
+		lineageTag: 5ca77228-c498-4346-bc12-7767c3203ef3
+		summarizeBy: none
+		sourceColumn: Customer Product Division
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Production Division Description'
+		dataType: string
+		isHidden
+		lineageTag: 4a1b23b9-0df5-4ceb-ab32-66a921285c81
+		summarizeBy: none
+		sourceColumn: Customer Production Division Description
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Code'
+		dataType: string
+		lineageTag: 6e02463e-c48b-4003-8b55-1f22de7fb515
+		summarizeBy: none
+		sourceColumn: Area Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Description'
+		dataType: string
+		lineageTag: 5e961e59-7aec-4e7d-82ff-ef4ff4dc3844
+		summarizeBy: none
+		sourceColumn: Area Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Director ID'
+		dataType: string
+		lineageTag: ea1ed0aa-0bff-40c1-96b8-04706256f24d
+		summarizeBy: none
+		sourceColumn: Area Director ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Director Name'
+		dataType: string
+		lineageTag: 0b991a22-0c11-4dff-b1db-92d1a8ec1fa6
+		summarizeBy: none
+		sourceColumn: Area Director Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Director Email'
+		dataType: string
+		lineageTag: c24eae70-0273-4483-bd6a-945cf8c249a9
+		summarizeBy: none
+		sourceColumn: Area Director Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Code'
+		dataType: string
+		lineageTag: a0ac93b3-b53a-4e4a-ada6-4325427df927
+		summarizeBy: none
+		sourceColumn: Market Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Description'
+		dataType: string
+		lineageTag: 7b4a7dba-d465-4f5b-a162-7a2f7e598681
+		summarizeBy: none
+		sourceColumn: Market Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Director ID'
+		dataType: string
+		lineageTag: e4490e64-5f68-4100-9c54-b77a04300911
+		summarizeBy: none
+		sourceColumn: Market Director ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Director Name'
+		dataType: string
+		lineageTag: 39c40762-4ac0-444d-a6c4-3ec06550d1dc
+		summarizeBy: none
+		sourceColumn: Market Director Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Director Email'
+		dataType: string
+		lineageTag: dab9b139-701c-4b09-b018-6289b068fa14
+		summarizeBy: none
+		sourceColumn: Market Director Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Code'
+		dataType: string
+		lineageTag: a10e416d-b96b-4a50-899d-7e2ed04307e9
+		summarizeBy: none
+		sourceColumn: Zone Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Description'
+		dataType: string
+		lineageTag: 327b3bcb-4b15-43bc-9c33-fb2e58c5c846
+		summarizeBy: none
+		sourceColumn: Zone Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Director ID'
+		dataType: string
+		lineageTag: b17ef9ab-8d42-4e18-8aa3-4c6d505e3cc0
+		summarizeBy: none
+		sourceColumn: Zone Director ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Director Name'
+		dataType: string
+		lineageTag: becb160c-7f23-42a1-ab15-1c8ba920615e
+		summarizeBy: none
+		sourceColumn: Zone Director Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Zone Director Email'
+		dataType: string
+		lineageTag: eb22cfc1-02e8-4946-a7d3-5a29af515e58
+		summarizeBy: none
+		sourceColumn: Zone Director Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Code'
+		dataType: string
+		lineageTag: 82f392ea-726b-4175-9c89-64684423faa2
+		summarizeBy: none
+		sourceColumn: Region Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Description'
+		dataType: string
+		lineageTag: 5a3d1475-f2ab-4f4f-83d2-b34a2fb67ca0
+		summarizeBy: none
+		sourceColumn: Region Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Manager ID'
+		dataType: string
+		lineageTag: 636d9ea9-f62e-4269-a969-05b3cf781202
+		summarizeBy: none
+		sourceColumn: Region Manager ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Manager Name'
+		dataType: string
+		lineageTag: 0bdd9b4f-1f65-4084-a650-6501d5ab6b38
+		summarizeBy: none
+		sourceColumn: Region Manager Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Manager Email'
+		dataType: string
+		lineageTag: c46d5b5b-6915-4676-85de-fd6cc27c7f76
+		summarizeBy: none
+		sourceColumn: Region Manager Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Code'
+		dataType: string
+		lineageTag: 33c66102-bdb6-4eec-bfd7-a8417b1d5b1b
+		summarizeBy: none
+		sourceColumn: Territory Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Description'
+		dataType: string
+		lineageTag: 1e3af299-70d9-4e08-b00e-92875313bf64
+		summarizeBy: none
+		sourceColumn: Territory Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Manager ID'
+		dataType: string
+		lineageTag: 8f34f6fd-93f9-4f95-ab1a-7272cf6304c5
+		summarizeBy: none
+		sourceColumn: Territory Manager ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Manager Name'
+		dataType: string
+		lineageTag: 98e5c2b8-5fbf-4381-81a1-bd0c03560ead
+		summarizeBy: none
+		sourceColumn: Territory Manager Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Territory Manager Email'
+		dataType: string
+		lineageTag: 0bc96cce-eeb2-4dd7-b780-c639506e5bf5
+		summarizeBy: none
+		sourceColumn: Territory Manager Email
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Source System Name'
+		dataType: string
+		isHidden
+		lineageTag: 31286ac7-6f17-4b78-acde-1e79e8f18054
+		summarizeBy: none
+		sourceColumn: Source System Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Process ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: adde4927-aebd-4fa7-89d3-1a48921efbf7
+		summarizeBy: count
+		sourceColumn: Process ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Delete Indicator'
+		dataType: string
+		isHidden
+		lineageTag: d16dc28a-2af5-4427-8ed8-08bdf9b51eb6
+		summarizeBy: none
+		sourceColumn: Customer Delete Indicator
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Insert Date'
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: d90cf7cb-f84b-4980-a572-fcc662465e4e
+		summarizeBy: none
+		sourceColumn: Customer Insert Date
+
+		variation Variation
+			isDefault
+			relationship: 6315760b-e2fd-486c-8f4c-dbce8f270736
+			defaultHierarchy: LocalDateTable_8f8226ce-51df-4919-b0c5-7c0a78c34503.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Update Date'
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 51c31570-2a62-42c0-af3d-4efa5ded7644
+		summarizeBy: none
+		sourceColumn: Customer Update Date
+
+		variation Variation
+			isDefault
+			relationship: c242b9ce-d2f3-43ff-81b2-e9fad23c71b2
+			defaultHierarchy: LocalDateTable_5c12ee41-998c-41ea-8307-88ced2e59bb0.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Group Name'
+		dataType: string
+		isHidden
+		lineageTag: 2500a416-9c62-4c3b-8249-f37ec36f7dae
+		summarizeBy: none
+		sourceColumn: Customer Group Name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Customer Hierarchy' = m
+		mode: import
+		source =
+				let
+				    Source = Customer
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,1202 @@
+table 'Date - Global'
+	lineageTag: 1f023809-9e4e-4c28-a20c-32b2cfa709cf
+
+	column fiscal_first_day_of_year_flag
+		dataType: string
+		isHidden
+		lineageTag: 34df1396-e451-4690-8fa5-cfd4b62b55ed
+		summarizeBy: none
+		sourceColumn: fiscal_first_day_of_year_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_last_day_of_year_flag
+		dataType: string
+		isHidden
+		lineageTag: 9d9e19ab-f675-4adf-96ea-ae05a96d40ac
+		summarizeBy: none
+		sourceColumn: fiscal_last_day_of_year_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_current_year_flag
+		dataType: string
+		isHidden
+		lineageTag: 703f04a1-faba-40ad-97c4-41c73b9ccb45
+		summarizeBy: none
+		sourceColumn: fiscal_current_year_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_first_day_of_qtr_flag
+		dataType: string
+		isHidden
+		lineageTag: c0640db4-8c20-42cf-b159-5fef5fd47839
+		summarizeBy: none
+		sourceColumn: fiscal_first_day_of_qtr_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_last_day_of_qtr_flag
+		dataType: string
+		isHidden
+		lineageTag: 2cd60bc9-010f-4d92-98bc-6447a38ee5df
+		summarizeBy: none
+		sourceColumn: fiscal_last_day_of_qtr_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_first_day_of_month_flag
+		dataType: string
+		isHidden
+		lineageTag: e9c35b08-2173-412f-b0ac-6c757d67b6f5
+		summarizeBy: none
+		sourceColumn: fiscal_first_day_of_month_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_last_day_of_month_flag
+		dataType: string
+		isHidden
+		lineageTag: f560f240-43fb-4543-92bc-e231e7b9f264
+		summarizeBy: none
+		sourceColumn: fiscal_last_day_of_month_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_first_day_of_week_flag
+		dataType: string
+		isHidden
+		lineageTag: 66060904-92ee-4354-a0e3-364d2b45e397
+		summarizeBy: none
+		sourceColumn: fiscal_first_day_of_week_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column fiscal_last_day_of_week_flag
+		dataType: string
+		isHidden
+		lineageTag: 23df00db-58be-4a64-8519-21bb8cad4bee
+		summarizeBy: none
+		sourceColumn: fiscal_last_day_of_week_flag
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_Year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 730a62af-8944-4ac0-a1e1-f76fdd14d802
+		summarizeBy: sum
+		sourceColumn: Calendar_Year
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_Quarter
+		dataType: string
+		isHidden
+		lineageTag: 3e81ab3f-77d4-42a5-9af9-d34561b6691b
+		summarizeBy: none
+		sourceColumn: Calendar_Quarter
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_Quarter_Number
+		dataType: string
+		isHidden
+		lineageTag: 43d589bf-4b82-4540-85c7-9e2170cfc323
+		summarizeBy: none
+		sourceColumn: Calendar_Quarter_Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_Month_Number
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 11d2b08f-a08d-4c14-86bf-df6ac1fdfde7
+		summarizeBy: sum
+		sourceColumn: Calendar_Month_Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_MonthName
+		dataType: string
+		isHidden
+		lineageTag: e95653b8-199b-4544-a4e7-e18d1c48e264
+		summarizeBy: none
+		sourceColumn: Calendar_MonthName
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calendar_Week_Number
+		dataType: string
+		isHidden
+		lineageTag: 0f98a3fd-257e-4aea-bb7d-d8f8490fbdee
+		summarizeBy: none
+		sourceColumn: Calendar_Week_Number
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2248b92a-4bfa-4e08-b541-f9373ede5cb3
+		summarizeBy: sum
+		sourceColumn: IsCurrentFY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFY_YTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b3df60a7-bffa-449c-8701-9ba79d71ee3d
+		summarizeBy: sum
+		sourceColumn: IsCurrentFY_YTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFYCurrentQTR
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 076ee09f-6074-44a9-b74c-36b825f31932
+		summarizeBy: sum
+		sourceColumn: IsCurrentFYCurrentQTR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFYCurrentQTR_QTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ecd4abc6-8e67-4527-8da9-431e09872d15
+		summarizeBy: sum
+		sourceColumn: IsCurrentFYCurrentQTR_QTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFYCurrentMonth
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 43417791-eeb7-4308-9c11-e608f6af2427
+		summarizeBy: sum
+		sourceColumn: IsCurrentFYCurrentMonth
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentFYCurrentMonth_MTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: adb5001a-5aaa-4e92-af59-8440f74310e8
+		summarizeBy: sum
+		sourceColumn: IsCurrentFYCurrentMonth_MTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFY
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 451435b2-f639-4cb0-8494-071a50bf65c0
+		summarizeBy: sum
+		sourceColumn: IsPreviousFY
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFY_YTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: be658cfb-9543-429b-b4ec-92110fee6d3d
+		summarizeBy: sum
+		sourceColumn: IsPreviousFY_YTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentCAL
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2027beea-efb3-4648-93e3-012b4eb7dde4
+		summarizeBy: sum
+		sourceColumn: IsCurrentCAL
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentCAL_YTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a974e223-d0b3-4747-b794-0b308bcae65b
+		summarizeBy: sum
+		sourceColumn: IsCurrentCAL_YTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentCALCurrentMonth
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 242ac6d0-e745-4ad3-a845-ec94d66f92fe
+		summarizeBy: sum
+		sourceColumn: IsCurrentCALCurrentMonth
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentCALCurrentMonth_MTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 094e1977-9c43-4b62-82e4-529bc317bd6e
+		summarizeBy: sum
+		sourceColumn: IsCurrentCALCurrentMonth_MTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentCALCurrentQTR
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e9280dc5-3229-4ceb-be70-b3b39eb1bd2d
+		summarizeBy: sum
+		sourceColumn: IsCurrentCALCurrentQTR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentCALCurrentQTR_QTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b56db29f-8093-48bc-a3cb-0ea49e7ab809
+		summarizeBy: sum
+		sourceColumn: IsCurrentCALCurrentQTR_QTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousCAL
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 215c1eb0-8ded-4684-b73e-35229cd18315
+		summarizeBy: sum
+		sourceColumn: IsPreviousCAL
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousCAL_YTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 837cb8ec-120b-4b16-9f1f-97ef79cc0df0
+		summarizeBy: sum
+		sourceColumn: IsPreviousCAL_YTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFiscalQTR
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3e314738-96fa-42cc-b965-d2236e87f802
+		summarizeBy: sum
+		sourceColumn: IsPreviousFiscalQTR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFY_FiscalQTR
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e49c135d-8a93-4ec4-8f3f-39bb67d376ac
+		summarizeBy: sum
+		sourceColumn: IsPreviousFY_FiscalQTR
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFiscalMTH
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0a952a40-44aa-48cd-a1f7-71ea816bd0ec
+		summarizeBy: sum
+		sourceColumn: IsPreviousFiscalMTH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFY_FiscalMTH
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0d40738a-3b40-4e30-9ea5-9fff86ff4a61
+		summarizeBy: sum
+		sourceColumn: IsPreviousFY_FiscalMTH
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFiscalMTH_MTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c7cf882d-a4f5-49ce-be39-f79898b1bd68
+		summarizeBy: sum
+		sourceColumn: IsPreviousFiscalMTH_MTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFiscalQTR_QTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 037037d9-37c8-4e62-af3a-d227d2e872f8
+		summarizeBy: sum
+		sourceColumn: IsPreviousFiscalQTR_QTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFY_FiscalMTH_MTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e97441e9-8b77-433b-8a4f-bffa6a6b6022
+		summarizeBy: sum
+		sourceColumn: IsPreviousFY_FiscalMTH_MTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsPreviousFY_FiscalQTR_QTD
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c80e0d1f-6d0a-4266-a86b-237a6fe045db
+		summarizeBy: sum
+		sourceColumn: IsPreviousFY_FiscalQTR_QTD
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Row ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: f1fadd69-36d7-4c1f-8499-1f466a80121d
+		summarizeBy: count
+		sourceColumn: Global Date Row ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 24b057bf-093c-4b24-a929-23e6615fa06c
+		summarizeBy: none
+		sourceColumn: Global Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 1b87d346-a656-441c-b9f5-d3ad2726fd23
+		summarizeBy: none
+		sourceColumn: Global Date
+
+		variation Variation
+			isDefault
+			relationship: c8945774-df29-48e0-98b2-816969bea74a
+			defaultHierarchy: LocalDateTable_fd6a951d-66e6-4cb8-b8b2-0d02ad477cd5.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Date Day of Month'
+		dataType: int64
+		formatString: 0
+		lineageTag: d38d05a8-d5fd-4b00-a8ed-c7d4aa32432d
+		summarizeBy: sum
+		sourceColumn: Global Date Day of Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Day of Week Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: df18b0aa-5b10-4c8d-91e2-6c641048a0a3
+		summarizeBy: sum
+		sourceColumn: Global Date Day of Week Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Day Name'
+		dataType: string
+		lineageTag: 718f3b3a-1db5-4ddf-9ad9-209af6d3b2a6
+		summarizeBy: none
+		sourceColumn: Global Date Day Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Day Abbreviation'
+		dataType: string
+		lineageTag: a0295ba2-ec2f-4c62-996a-1faefb284d8c
+		summarizeBy: none
+		sourceColumn: Global Date Day Abbreviation
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Day Code'
+		dataType: string
+		lineageTag: 3854c41f-7dbb-499e-bbca-da88dcd81547
+		summarizeBy: none
+		sourceColumn: Global Date Day Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Day of Quarter'
+		dataType: int64
+		formatString: 0
+		lineageTag: fc6d6539-357a-4b10-b787-f972c666a00b
+		summarizeBy: sum
+		sourceColumn: Global Date Day of Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Day of Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a70dc75-7961-4f3b-9af4-17edcf096b54
+		summarizeBy: sum
+		sourceColumn: Global Date Day of Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Julian Day Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 00430625-20c1-4a89-8e40-9e5a3f2cabcc
+		summarizeBy: sum
+		sourceColumn: Global Date Julian Day Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Day Ago Value'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ca150cb6-7680-4b94-b916-5fda94fde815
+		summarizeBy: none
+		sourceColumn: Global Fiscal Day Ago Value
+
+		variation Variation
+			isDefault
+			relationship: b9cf5028-6799-4f43-94b5-cbeecb6fe7ad
+			defaultHierarchy: LocalDateTable_ecf6c895-9e00-4c55-92ac-f8ea0c2b00d1.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Day Ago Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: f2db44b7-cc2d-49e5-8fc8-054d502edcaf
+		summarizeBy: count
+		sourceColumn: Global Fiscal Day Ago Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: eb7f4502-b52d-41fa-8af3-fd3ff2f32614
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Year Start Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e7a1b511-0b2e-4d74-a143-284490d6436b
+		summarizeBy: none
+		sourceColumn: Global Fiscal Year Start Date
+
+		variation Variation
+			isDefault
+			relationship: 602a172f-c3e4-4bae-8de1-66a27041e9a0
+			defaultHierarchy: LocalDateTable_24040d8f-e85a-4c7e-93d9-4058bfde6292.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Year End Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b2d8c543-3b96-4bad-bf62-7a90b0aed0b5
+		summarizeBy: none
+		sourceColumn: Global Fiscal Year End Date
+
+		variation Variation
+			isDefault
+			relationship: 1f537c2d-fe17-4a67-8ab1-9afdc09a335d
+			defaultHierarchy: LocalDateTable_b08f52c1-5593-40a0-8d01-93a40f6ca792.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Year Total Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6208ee95-9bff-4ba6-baf2-e1ea88e32b7d
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Year Total Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Year Total Weeks'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3dec3933-c021-46c3-b056-c6c3dc78adb1
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Year Total Weeks
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Prior Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5af92a73-3fe1-462b-98e1-ff233889e97b
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Prior Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Fiscal Quarter Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 91e07c9c-286d-4626-a65e-c42b9eedfc65
+		summarizeBy: sum
+		sourceColumn: Global Date Fiscal Quarter Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Quarter Name'
+		dataType: string
+		lineageTag: c9ed6e64-ed38-49a2-a4ae-ce1c2c35faf9
+		summarizeBy: none
+		sourceColumn: Global Fiscal Quarter Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Quarter Long Name'
+		dataType: string
+		lineageTag: c70c8eda-c832-48f9-9433-cb232e35f3c9
+		summarizeBy: none
+		sourceColumn: Global Fiscal Quarter Long Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Quarter Start Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 246fb8aa-cdc7-4b76-9177-24325b6892e8
+		summarizeBy: none
+		sourceColumn: Global Fiscal Quarter Start Date
+
+		variation Variation
+			isDefault
+			relationship: ccbbb07e-89be-4558-95f5-e0245c2d771c
+			defaultHierarchy: LocalDateTable_c09d5ea3-12ca-4139-88bf-9b08b45a495b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Quarter Start Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 44cf332c-d084-47d6-b404-d5d46b44ae22
+		summarizeBy: count
+		sourceColumn: Global Fiscal Quarter Start Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Quarter End Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f1ee6f4e-26ae-46b4-b846-acfeefb6f615
+		summarizeBy: none
+		sourceColumn: Global Fiscal Quarter End Date
+
+		variation Variation
+			isDefault
+			relationship: 7ca14bd5-de6e-4f96-b417-9e5a5c5f7214
+			defaultHierarchy: LocalDateTable_dc989054-63e7-4ef3-a054-ee5fc5e806c2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Quarter End Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f7948fc-c234-4fea-9a01-232d94e015e4
+		summarizeBy: count
+		sourceColumn: Global Fiscal Quarter End Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: de0f8a7f-1c2b-4cc2-bde9-d264f1ecb33c
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Month Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Name'
+		dataType: string
+		lineageTag: c5ef24d0-3f1a-4a0e-b3db-8e09fd5f3bcc
+		summarizeBy: none
+		sourceColumn: Global Fiscal Month Name
+		sortByColumn: 'Global Fiscal Month Number'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Abbreviation'
+		dataType: string
+		lineageTag: 53db757f-cabd-4f2c-a72e-456a9a49f729
+		summarizeBy: none
+		sourceColumn: Global Fiscal Month Abbreviation
+		sortByColumn: 'Global Fiscal Month Number'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Year Month'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7208788f-1dfc-44ba-bf8b-9c2427a70396
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Year Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Start Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5f49b168-5823-4800-b675-655e81d18ef0
+		summarizeBy: none
+		sourceColumn: Global Fiscal Month Start Date
+
+		variation Variation
+			isDefault
+			relationship: ad315127-f671-4cc6-ba54-d6cc6e61fb23
+			defaultHierarchy: LocalDateTable_a2350a3e-b052-41a8-a70d-edf4de1df7ee.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Month Start Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: c378a553-a317-4638-87d6-a6cc8635275d
+		summarizeBy: count
+		sourceColumn: Global Fiscal Month Start Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month End Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c935592d-37dc-482c-8ff4-66cbb4b8369f
+		summarizeBy: none
+		sourceColumn: Global Fiscal Month End Date
+
+		variation Variation
+			isDefault
+			relationship: 6b9d3bf4-7118-4b45-9399-20e247382e77
+			defaultHierarchy: LocalDateTable_37af286f-3ec8-4127-9785-64e9e8e4d76a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Month End Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1caa239e-35d2-45dd-a4b5-838db244b784
+		summarizeBy: count
+		sourceColumn: Global Fiscal Month End Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Week Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ee4a28a-ecda-432c-ae5b-6f4c89d665af
+		summarizeBy: sum
+		sourceColumn: Global Fiscal Week Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Week Start Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 21ca579a-9bf2-4efd-a1fc-05413c0b7b09
+		summarizeBy: none
+		sourceColumn: Global Fiscal Week Start Date
+
+		variation Variation
+			isDefault
+			relationship: 6882d853-86dc-40bb-952b-08b79bfb28b2
+			defaultHierarchy: LocalDateTable_4af8edde-3ee2-4708-bfba-4afb0f857009.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Week Start Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 16da0300-fb93-44d3-8010-cf7023c4a5c7
+		summarizeBy: count
+		sourceColumn: Global Fiscal Week Start Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Week End Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 2b3d6765-6fa8-4b48-8f1e-72101625c4be
+		summarizeBy: none
+		sourceColumn: Global Fiscal Week End Date
+
+		variation Variation
+			isDefault
+			relationship: fc8c4da5-c7fd-4913-bd09-10f0e0ecf78e
+			defaultHierarchy: LocalDateTable_2e7bbd89-6f58-4d28-8c6c-19efd201e41d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Global Fiscal Week End Date Key'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8fc1b158-3dbe-4891-8f4e-d7ed1b432fbb
+		summarizeBy: count
+		sourceColumn: Global Fiscal Week End Date Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Insert Date'
+		dataType: string
+		lineageTag: e323537d-9925-437a-ad56-44bdde492b4a
+		summarizeBy: none
+		sourceColumn: Global Date Insert Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Date Update Date'
+		dataType: string
+		lineageTag: 74ea546f-d578-4ba8-bef4-34c431cd9ecb
+		summarizeBy: none
+		sourceColumn: Global Date Update Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Day Number In Year'
+		dataType: string
+		lineageTag: db31d213-bba0-4929-bf24-23b7aa7bc4f9
+		summarizeBy: none
+		sourceColumn: Global Day Number In Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Elapsed Days'
+		dataType: string
+		lineageTag: 6b9c8cd1-0390-403b-8f39-d8c0846434a1
+		summarizeBy: none
+		sourceColumn: Global Elapsed Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Month Workdays'
+		dataType: string
+		lineageTag: 0960cc5b-f3c1-4d7b-84d7-2f3dd206a8bd
+		summarizeBy: none
+		sourceColumn: Global Month Workdays
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Year Elapsed Days'
+		dataType: string
+		lineageTag: bf63a514-d000-4d26-ac25-9141fd70e9a9
+		summarizeBy: none
+		sourceColumn: Global Year Elapsed Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Year Workdays'
+		dataType: string
+		lineageTag: c519bf7d-db5f-4613-a12d-948ab1a5995d
+		summarizeBy: none
+		sourceColumn: Global Year Workdays
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Weekday Number'
+		dataType: string
+		lineageTag: 553b2f5c-498b-4156-87e2-b6f43a7175be
+		summarizeBy: none
+		sourceColumn: Global Weekday Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Weekday Name'
+		dataType: string
+		lineageTag: 3f7133f8-9ce7-4412-8a0f-6d33cded38c2
+		summarizeBy: none
+		sourceColumn: Global Weekday Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Julian Date'
+		dataType: string
+		lineageTag: c2f23043-9d14-492d-be87-1ecf02db12f2
+		summarizeBy: none
+		sourceColumn: Global Julian Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Elapsed Days'
+		dataType: string
+		lineageTag: d6d228dd-172c-4738-b5b3-52005190505b
+		summarizeBy: none
+		sourceColumn: Global Fiscal Month Elapsed Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Workdays'
+		dataType: string
+		lineageTag: ec1f3518-f6ed-4f92-a004-6bfc743a2549
+		summarizeBy: none
+		sourceColumn: Global Fiscal Month Workdays
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Quarter Elapsed Days'
+		dataType: string
+		lineageTag: 17f5da0b-0a3a-468b-b3b6-b96175014964
+		summarizeBy: none
+		sourceColumn: Global Fiscal Quarter Elapsed Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Quarter Workdays'
+		dataType: string
+		lineageTag: 81e92acb-ad83-4747-b5bd-e8b698b6de5c
+		summarizeBy: none
+		sourceColumn: Global Fiscal Quarter Workdays
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Year Elapsed Days'
+		dataType: string
+		lineageTag: 5a392dfd-65c3-49b5-9ccf-7c80581fed81
+		summarizeBy: none
+		sourceColumn: Global Fiscal Year Elapsed Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Year Workdays'
+		dataType: string
+		lineageTag: c43e85c8-20f2-4a08-b496-82631e204f47
+		summarizeBy: none
+		sourceColumn: Global Fiscal Year Workdays
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Year' =
+			
+			FORMAT(
+			    'Date - Global'[Global Date],
+			    "MMM yyyy"
+			)
+		lineageTag: 2c69172a-d179-4b7d-ba11-ca184c3d8b16
+		summarizeBy: none
+		sortByColumn: 'Global Fiscal Month Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Fiscal Month Sort' =
+			
+			YEAR('Date - Global'[Global Date]) * 100
+			    + MONTH('Date - Global'[Global Date])
+		formatString: 0
+		lineageTag: f64844e7-9f37-43c0-ba8f-95d8c0539a4d
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Selected Fiscal Year' =
+			
+			SELECTEDVALUE ( 'Date - Global'[Global Fiscal Year] )
+		formatString: 0
+		lineageTag: c2cf092a-bb7a-4da0-a24c-b767593b7aee
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Fiscal Year' =
+			
+			CALCULATE ( MIN ( 'Date - Global'[Global Fiscal Year] ), ALL ( 'Date - Global' ) )
+		formatString: 0
+		lineageTag: f57c8db9-a90b-44ef-9427-b337f686be48
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Date - Global' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Databases("y5c6zmchiwaupjon54gawwbbua-iimms65txfnezjacjgn5xwzzyy.datawarehouse.fabric.microsoft.com"),
+				    DWH = Source{[Name = "DWH"]}[Data],
+				    calender_d = DWH{[Schema = "dbo", Item = "D_CALENDER"]}[Data],
+				
+				    #"Renamed Columns" = Table.RenameColumns(calender_d,{
+				        {"date_value", "Global Date"},
+				        {"date_key", "Global Date Key"},
+				        {"RowWid", "Global Date Row ID"},
+				        {"insert_date", "Global Date Insert Date"},
+				        {"update_date", "Global Date Update Date"},
+				        {"date_day_code", "Global Date Day Code"},
+				        {"date_day_name", "Global Date Day Name"},
+				        {"date_day_abbr", "Global Date Day Abbreviation"},
+				        {"date_day_of_month", "Global Date Day of Month"},
+				        {"date_day_of_quarter", "Global Date Day of Quarter"},
+				        {"date_day_of_year", "Global Date Day of Year"},
+				        {"date_day_of_week_num", "Global Date Day of Week Number"},
+				        {"date_julian_day_num", "Global Date Julian Day Number"},
+				        {"Global_Year", "Global Year"},
+				        {"Global_Quarter", "Global Quarter Name"},
+				        {"Global_Quarter_Number", "Global Quarter Number"},
+				        {"Global_Month_Number", "Global Month Number"},
+				        {"Global_MonthName", "Global Month Name"},
+				        {"Day_Number_In_Year", "Global Day Number In Year"},
+				        {"Week_Day_Number", "Global Weekday Number"},
+				        {"Week_Day", "Global Weekday Name"},
+				        {"Julian_Date", "Global Julian Date"},
+				        {"Global_Week_Number", "Global Week Number"},
+				        {"Elapsed_Days", "Global Elapsed Days"},
+				        {"fiscal_month_start_date", "Global Fiscal Month Start Date"},
+				        {"fiscal_month_end_date", "Global Fiscal Month End Date"},
+				        {"fiscal_month_name", "Global Fiscal Month Name"},
+				        {"fiscal_month_of_year", "Global Fiscal Month Number"},
+				        {"fiscal_month_abbr", "Global Fiscal Month Abbreviation"},
+				        {"fiscal_year_month", "Global Fiscal Year Month"},
+				        {"Mth_Wrk_Days", "Global Month Workdays"},
+				        {"fiscal_quarter_start_date", "Global Fiscal Quarter Start Date"},
+				        {"fiscal_quarter_end_date", "Global Fiscal Quarter End Date"},
+				        {"fiscal_quarter", "Global Date Fiscal Quarter Number"},
+				        {"fiscal_quarter_name", "Global Fiscal Quarter Name"},
+				        {"fiscal_quarter_long_name", "Global Fiscal Quarter Long Name"},
+				        {"fiscal_prior_year", "Global Fiscal Prior Year"},
+				        {"fiscal_week_start_date", "Global Fiscal Week Start Date"},
+				        {"fiscal_week_end_date", "Global Fiscal Week End Date"},
+				        {"fiscal_week_of_year", "Global Fiscal Week Number"},
+				        {"fiscal_year", "Global Fiscal Year"},
+				        {"fiscal_year_start_date", "Global Fiscal Year Start Date"},
+				        {"fiscal_year_end_date", "Global Fiscal Year End Date"},
+				        {"fiscal_year_total_days", "Global Fiscal Year Total Days"},
+				        {"fiscal_year_total_weeks", "Global Fiscal Year Total Weeks"},
+				        {"Yr_Elapsed_Days", "Global Year Elapsed Days"},
+				        {"Yr_Wrk_Days", "Global Year Workdays"},
+				        {"date_day_ago_value", "Global Fiscal Day Ago Value"},
+				        {"date_day_ago_key", "Global Fiscal Day Ago Key"},
+				        {"fiscal_day_of_year", "Global Fiscal Day Number"},
+				        {"fiscal_quarter_start_date_key", "Global Fiscal Quarter Start Date Key"},
+				        {"fiscal_quarter_end_date_key", "Global Fiscal Quarter End Date Key"},
+				        {"fiscal_month_start_date_key", "Global Fiscal Month Start Date Key"},
+				        {"fiscal_month_end_date_key", "Global Fiscal Month End Date Key"},
+				        {"fiscal_week_start_date_key", "Global Fiscal Week Start Date Key"},
+				        {"fiscal_week_end_date_key", "Global Fiscal Week End Date Key"},
+				        {"TN_IsWorkday", "Global TN Is Workday"},
+				        {"EMEA_IsWorkday", "Global EMEA Is Workday"},
+				        {"Fis_Mth_Elapsed_Days", "Global Fiscal Month Elapsed Days"},
+				        {"Fis_Mth_Wrk_Days", "Global Fiscal Month Workdays"},
+				        {"Fis_Qtr_Elapsed_Days", "Global Fiscal Quarter Elapsed Days"},
+				        {"Fis_Qtr_Wrk_Days", "Global Fiscal Quarter Workdays"},
+				        {"Fis_Yr_Elapsed_Days", "Global Fiscal Year Elapsed Days"},
+				        {"Fis_Yr_Wrk_Days", "Global Fiscal Year Workdays"},
+				        {"MV_Is_Business_Day", "Global MV Is Business Day"},
+				        {"MV_Fis_Mth_Elapsed_Days", "Global MV Fiscal Month Elapsed Days"},
+				        {"MV_Fis_Mth_Wrk_Days", "Global MV Fiscal Month Workdays"},
+				        {"MV_Fis_Qtr_Elapsed_Days", "Global MV Fiscal Quarter Elapsed Days"},
+				        {"MV_Fis_Qtr_Wrk_Days", "Global Date MV Fiscal Quarter Workdays"},
+				        {"MV_Fis_Yr_Wrk_Days", "Global MV Fiscal Year Workdays"},
+				        {"MV_Fis_Yr_Elapsed_Days", "Global MV Fiscal Year Elapsed Days"},
+				        {"MV_Fis_Mth_Elapsed_Percent", "Global MV Fiscal Month Elapsed Percent"},
+				        {"MV_Fis_Qtr_Elapsed_Percent", "Global MV Fiscal Quarter Elapsed Percent"},
+				        {"MV_Fis_Yr_Elapsed_Percent", "Global MV Fiscal Year Elapsed Percent"},
+				        {"Fis_Mth_Wrk_Days_1201", "Global Fiscal Month Workdays 1201"},
+				        {"Fis_Mth_Elapsed_Days_1201", "Global Fiscal Month Elapsed Days 1201"},
+				        {"Fis_Mth_Remaining_Days_1201", "Global Fiscal Month Remaining Days 1201"},
+				        {"Fis_Qtr_Wrk_Days_1201", "Global Fiscal Quarter Workdays 1201"},
+				        {"Fis_Qtr_Elapsed_Days_1201", "Global Fiscal Quarter Elapsed Days 1201"},
+				        {"Fis_Qtr_Remaining_Days_1201", "Global Fiscal Quarter Remaining Days 1201"},
+				        {"Fis_Yr_Wrk_Days_1201", "Global Fiscal Year Workdays 1201"},
+				        {"Fis_Yr_Elapsed_Days_1201", "Global Fiscal Year Elapsed Days 1201"},
+				        {"Fis_Yr_Remaining_Days_1201", "Global Fiscal Year Remaining Days 1201"},
+				        {"Fis_Mth_Wrk_Days_1202", "Global Fiscal Month Workdays 1202"},
+				        {"Fis_Mth_Elapsed_Days_1202", "Global Fiscal Month Elapsed Days 1202"},
+				        {"Fis_Mth_Remaining_Days_1202", "Global Fiscal Month Remaining Days 1202"},
+				        {"Fis_Qtr_Wrk_Days_1202", "Global Fiscal Quarter Workdays 1202"},
+				        {"Fis_Qtr_Elapsed_Days_1202", "Global Fiscal Quarter Elapsed Days 1202"},
+				        {"Fis_Qtr_Remaining_Days_1202", "Global Fiscal Quarter Remaining Days 1202"},
+				        {"Fis_Yr_Wrk_Days_1202", "Global Fiscal Year Workdays 1202"},
+				        {"Fis_Yr_Elapsed_Days_1202", "Global Fiscal Year Elapsed Days 1202"},
+				        {"Fis_Yr_Remaining_Days_1202", "Global Fiscal Year Remaining Days 1202"},
+				        {"Fis_Mth_Wrk_Days_1203", "Global Fiscal Month Workdays 1203"},
+				        {"Fis_Mth_Elapsed_Days_1203", "Global Fiscal Month Elapsed Days 1203"},
+				        {"Fis_Mth_Remaining_Days_1203", "Global Fiscal Month Remaining Days 1203"},
+				        {"Fis_Qtr_Wrk_Days_1203", "Global Fiscal Quarter Workdays 1203"},
+				        {"Fis_Qtr_Elapsed_Days_1203", "Global Fiscal Quarter Elapsed Days 1203"},
+				        {"Fis_Qtr_Remaining_Days_1203", "Global Fiscal Quarter Remaining Days 1203"},
+				        {"Fis_Yr_Wrk_Days_1203", "Global Fiscal Year Workdays 1203"},
+				        {"Fis_Yr_Elapsed_Days_1203", "Global Fiscal Year Elapsed Days 1203"},
+				        {"Fis_Yr_Remaining_Days_1203", "Global Fiscal Year Remaining Days 1203"},
+				        {"Fis_Mth_Wrk_Days_1204", "Global Fiscal Month Workdays 1204"},
+				        {"Fis_Mth_Elapsed_Days_1204", "Global Fiscal Month Elapsed Days 1204"},
+				        {"Fis_Mth_Remaining_Days_1204", "Global Fiscal Month Remaining Days 1204"},
+				        {"Fis_Qtr_Wrk_Days_1204", "Global Fiscal Quarter Workdays 1204"},
+				        {"Fis_Qtr_Elapsed_Days_1204", "Global Fiscal Quarter Elapsed Days 1204"},
+				        {"Fis_Qtr_Remaining_Days_1204", "Global Fiscal Quarter Remaining Days 1204"},
+				        {"Fis_Yr_Wrk_Days_1204", "Global Fiscal Year Workdays 1204"},
+				        {"Fis_Yr_Elapsed_Days_1204", "Global Fiscal Year Elapsed Days 1204"},
+				        {"Fis_Yr_Remaining_Days_1204", "Global Fiscal Year Remaining Days 1204"},
+				        {"Fis_Mth_Wrk_Days_1206", "Global Fiscal Month Workdays 1206"},
+				        {"Fis_Mth_Elapsed_Days_1206", "Global Fiscal Month Elapsed Days 1206"},
+				        {"Fis_Mth_Remaining_Days_1206", "Global Fiscal Month Remaining Days 1206"},
+				        {"Fis_Qtr_Wrk_Days_1206", "Global Fiscal Quarter Workdays 1206"},
+				        {"Fis_Qtr_Elapsed_Days_1206", "Global Fiscal Quarter Elapsed Days 1206"},
+				        {"Fis_Qtr_Remaining_Days_1206", "Global Fiscal Quarter Remaining Days 1206"},
+				        {"Fis_Yr_Wrk_Days_1206", "Global Fiscal Year Workdays 1206"},
+				        {"Fis_Yr_Elapsed_Days_1206", "Global Fiscal Year Elapsed Days 1206"},
+				        {"Fis_Yr_Remaining_Days_1206", "Global Fiscal Year Remaining Days 1206"},
+				        {"Fis_Mth_Wrk_Days_1209", "Global Fiscal Month Workdays 1209"},
+				        {"Fis_Mth_Elapsed_Days_1209", "Global Fiscal Month Elapsed Days 1209"},
+				        {"Fis_Mth_Remaining_Days_1209", "Global Fiscal Month Remaining Days 1209"},
+				        {"Fis_Qtr_Wrk_Days_1209", "Global Fiscal Quarter Workdays 1209"},
+				        {"Fis_Qtr_Elapsed_Days_1209", "Global Fiscal Quarter Elapsed Days 1209"},
+				        {"Fis_Qtr_Remaining_Days_1209", "Global Fiscal Quarter Remaining Days 1209"},
+				        {"Fis_Yr_Wrk_Days_1209", "Global Fiscal Year Workdays 1209"},
+				        {"Fis_Yr_Elapsed_Days_1209", "Global Fiscal Year Elapsed Days 1209"},
+				        {"Fis_Yr_Remaining_Days_1209", "Global Fiscal Year Remaining Days 1209"},
+				        {"Fis_Mth_Wrk_Days_JAP", "Global Fiscal Month Workdays Japan"},
+				        {"Fis_Mth_Elapsed_Days_JAP", "Global Fiscal Month Elapsed Days Japan"},
+				        {"Fis_Mth_Remaining_Days_JAP", "Global Fiscal Month Remaining Days Japan"},
+				        {"Fis_Qtr_Wrk_Days_JAP", "Global Fiscal Quarter Workdays Japan"},
+				        {"Fis_Qtr_Elapsed_Days_JAP", "Global Fiscal Quarter Elapsed Days Japan"},
+				        {"Fis_Qtr_Remaining_Days_JAP", "Global Fiscal Quarter Remaining Days Japan"},
+				        {"Fis_Yr_Wrk_Days_JAP", "Global Fiscal Year Workdays Japan"},
+				        {"Fis_Yr_Elapsed_Days_JAP", "Global Fiscal Year Elapsed Days Japan"}
+				    }, MissingField.Ignore)
+				
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+
